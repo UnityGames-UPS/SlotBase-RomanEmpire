@@ -1,0 +1,780 @@
+fileFormatVersion: 2
+guid: a285f28816bfc554aa963cf0ab9c7b1d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1579125084146637210
+    second: combo_board_0
+  - first:
+      213: 4169953992211603144
+    second: combo_board_1
+  - first:
+      213: -6048419255026484880
+    second: combo_board_2
+  - first:
+      213: -4867327531005915317
+    second: combo_board_3
+  - first:
+      213: -2721930507566169171
+    second: combo_board_4
+  - first:
+      213: 2731940326572793160
+    second: combo_board_5
+  - first:
+      213: -3853843140845912842
+    second: combo_board_6
+  - first:
+      213: -4426545756965058826
+    second: combo_board_7
+  - first:
+      213: 5989471436206904893
+    second: combo_board_8
+  - first:
+      213: 4496072258524835067
+    second: combo_board_9
+  - first:
+      213: -4611797038692454216
+    second: combo_board_10
+  - first:
+      213: -3407855208802066779
+    second: combo_board_11
+  - first:
+      213: 8828465179080057537
+    second: combo_board_12
+  - first:
+      213: 9169073827026466590
+    second: combo_board_13
+  - first:
+      213: -6203129752486557519
+    second: combo_board_14
+  - first:
+      213: 9128109113334587162
+    second: combo_board_15
+  - first:
+      213: 2134591096561228127
+    second: combo_board_16
+  - first:
+      213: -6032331233283753562
+    second: combo_board_17
+  - first:
+      213: -4840669106171225213
+    second: combo_board_18
+  - first:
+      213: -789834393898485562
+    second: combo_board_19
+  - first:
+      213: -1807158861903403004
+    second: combo_board_20
+  - first:
+      213: -9174580730192329210
+    second: combo_board_21
+  - first:
+      213: 6516513765098789407
+    second: combo_board_22
+  - first:
+      213: -1114164303240271886
+    second: combo_board_23
+  - first:
+      213: 2829823644280818140
+    second: combo_board_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 0
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: combo_board_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 626
+        width: 132
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a991870c5ed2ae510800000000000000
+      internalID: 1579125084146637210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: combo_board_1
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 636
+        width: 150
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ce9e730017aed930800000000000000
+      internalID: 4169953992211603144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: combo_board_2
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 536
+        width: 196
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0797383cbb2bf0ca0800000000000000
+      internalID: -6048419255026484880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: combo_board_3
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 534
+        width: 180
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4fc9e41667c37cb0800000000000000
+      internalID: -4867327531005915317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: combo_board_4
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 447
+        width: 211
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da34831ff92c93ad0800000000000000
+      internalID: -2721930507566169171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: combo_board_5
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 566
+        width: 100
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84d9fe8a04dc9e520800000000000000
+      internalID: 2731940326572793160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: combo_board_6
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 451
+        width: 206
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fcbdc9f416648ac0800000000000000
+      internalID: -3853843140845912842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: combo_board_7
+      rect:
+        serializedVersion: 2
+        x: 494
+        y: 565
+        width: 101
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f6c51e3610c192c0800000000000000
+      internalID: -4426545756965058826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: combo_board_8
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 454
+        width: 200
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d361673a980ee1350800000000000000
+      internalID: 5989471436206904893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: combo_board_9
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 451
+        width: 96
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfc6cddd5e1456e30800000000000000
+      internalID: 4496072258524835067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: combo_board_10
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 451
+        width: 100
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b0b984170b9fffb0800000000000000
+      internalID: -4611797038692454216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: combo_board_11
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 370
+        width: 122
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ae53614ebdd4b0d0800000000000000
+      internalID: -3407855208802066779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: combo_board_12
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 370
+        width: 112
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c2e8fe1e42058a70800000000000000
+      internalID: 8828465179080057537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: combo_board_13
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 370
+        width: 102
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e177e3bd0181f3f70800000000000000
+      internalID: 9169073827026466590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: combo_board_14
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 344
+        width: 53
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b8c16f0b5e0ae9a0800000000000000
+      internalID: -6203129752486557519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: combo_board_15
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 331
+        width: 217
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1f505330ee8dae70800000000000000
+      internalID: 9128109113334587162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: combo_board_16
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 334
+        width: 169
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f595e33fa479f9d10800000000000000
+      internalID: 2134591096561228127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: combo_board_17
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 92
+        width: 627
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a9b0a834bad84ca0800000000000000
+      internalID: -6032331233283753562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: combo_board_18
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 138
+        width: 225
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38bd47b481d72dcb0800000000000000
+      internalID: -4840669106171225213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: combo_board_19
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 256
+        width: 132
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c87b40bdc1f905f0800000000000000
+      internalID: -789834393898485562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: combo_board_20
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 256
+        width: 99
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4086c8ff69eabe6e0800000000000000
+      internalID: -1807158861903403004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: combo_board_21
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 473
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6060eb55f675da080800000000000000
+      internalID: -9174580730192329210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: combo_board_22
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 1
+        width: 388
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1a18ae4ebe4f6a50800000000000000
+      internalID: 6516513765098789407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: combo_board_23
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 61
+        width: 141
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f761f32871b980f0800000000000000
+      internalID: -1114164303240271886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: combo_board_24
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 1
+        width: 113
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd90c568c9d854720800000000000000
+      internalID: 2829823644280818140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      combo_board_0: 1579125084146637210
+      combo_board_1: 4169953992211603144
+      combo_board_10: -4611797038692454216
+      combo_board_11: -3407855208802066779
+      combo_board_12: 8828465179080057537
+      combo_board_13: 9169073827026466590
+      combo_board_14: -6203129752486557519
+      combo_board_15: 9128109113334587162
+      combo_board_16: 2134591096561228127
+      combo_board_17: -6032331233283753562
+      combo_board_18: -4840669106171225213
+      combo_board_19: -789834393898485562
+      combo_board_2: -6048419255026484880
+      combo_board_20: -1807158861903403004
+      combo_board_21: -9174580730192329210
+      combo_board_22: 6516513765098789407
+      combo_board_23: -1114164303240271886
+      combo_board_24: 2829823644280818140
+      combo_board_3: -4867327531005915317
+      combo_board_4: -2721930507566169171
+      combo_board_5: 2731940326572793160
+      combo_board_6: -3853843140845912842
+      combo_board_7: -4426545756965058826
+      combo_board_8: 5989471436206904893
+      combo_board_9: 4496072258524835067
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

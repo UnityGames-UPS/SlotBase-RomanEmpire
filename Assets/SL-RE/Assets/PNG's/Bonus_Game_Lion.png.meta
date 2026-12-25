@@ -1,0 +1,1118 @@
+fileFormatVersion: 2
+guid: 8fe04b3b4c5c24b49a713918b42f0aee
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -967626114956559527
+    second: Bonus_Game_Lion_0
+  - first:
+      213: 968462636863695476
+    second: Bonus_Game_Lion_1
+  - first:
+      213: 8564169529805197256
+    second: Bonus_Game_Lion_2
+  - first:
+      213: 4616946572191078066
+    second: Bonus_Game_Lion_3
+  - first:
+      213: -1917799693110887552
+    second: Bonus_Game_Lion_4
+  - first:
+      213: -4714601456493623095
+    second: Bonus_Game_Lion_5
+  - first:
+      213: -1768743546305693557
+    second: Bonus_Game_Lion_6
+  - first:
+      213: -3162131160942450376
+    second: Bonus_Game_Lion_7
+  - first:
+      213: -786783685374712592
+    second: Bonus_Game_Lion_8
+  - first:
+      213: -9016082482110250339
+    second: Bonus_Game_Lion_9
+  - first:
+      213: -1747477192675696036
+    second: Bonus_Game_Lion_10
+  - first:
+      213: 5131330874584020634
+    second: Bonus_Game_Lion_11
+  - first:
+      213: -2257960433446454680
+    second: Bonus_Game_Lion_12
+  - first:
+      213: 2401041121903399348
+    second: Bonus_Game_Lion_13
+  - first:
+      213: 2554088327669627339
+    second: Bonus_Game_Lion_14
+  - first:
+      213: -385212187756125152
+    second: Bonus_Game_Lion_15
+  - first:
+      213: 3067608915309279330
+    second: Bonus_Game_Lion_16
+  - first:
+      213: -4315469190024310096
+    second: Bonus_Game_Lion_17
+  - first:
+      213: 2963378599992985203
+    second: Bonus_Game_Lion_18
+  - first:
+      213: 3950996409171522272
+    second: Bonus_Game_Lion_19
+  - first:
+      213: 2956827332169056946
+    second: Bonus_Game_Lion_20
+  - first:
+      213: -927042711112190815
+    second: Bonus_Game_Lion_21
+  - first:
+      213: 6175375770784858352
+    second: Bonus_Game_Lion_22
+  - first:
+      213: -5258945809452466270
+    second: Bonus_Game_Lion_23
+  - first:
+      213: 5030061706567500165
+    second: Bonus_Game_Lion_24
+  - first:
+      213: 6448377716091166380
+    second: Bonus_Game_Lion_25
+  - first:
+      213: 4355838687539854403
+    second: Bonus_Game_Lion_26
+  - first:
+      213: 6903285230350611522
+    second: Bonus_Game_Lion_27
+  - first:
+      213: -2307047681153850226
+    second: Bonus_Game_Lion_28
+  - first:
+      213: -1607091444413748725
+    second: Bonus_Game_Lion_29
+  - first:
+      213: 6187848532320890693
+    second: Bonus_Game_Lion_30
+  - first:
+      213: 2596836608704670625
+    second: Bonus_Game_Lion_31
+  - first:
+      213: 7044822426597031695
+    second: Bonus_Game_Lion_32
+  - first:
+      213: -406216582750921129
+    second: Bonus_Game_Lion_33
+  - first:
+      213: -5251488697718703820
+    second: Bonus_Game_Lion_34
+  - first:
+      213: 36353122037347073
+    second: Bonus_Game_Lion_35
+  - first:
+      213: -4622024230574833271
+    second: Bonus_Game_Lion_36
+  - first:
+      213: 2297461269887992596
+    second: Bonus_Game_Lion_37
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Bonus_Game_Lion_0
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 91
+        width: 1565
+        height: 989
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95b7f96dc2d4292f0800000000000000
+      internalID: -967626114956559527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bonus_Game_Lion_1
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 1073
+        width: 18
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47aaf7813aba07d00800000000000000
+      internalID: 968462636863695476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bonus_Game_Lion_2
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 1070
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cf434cffca0ad670800000000000000
+      internalID: 8564169529805197256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bonus_Game_Lion_3
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 1058
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b6186e1270b21040800000000000000
+      internalID: 4616946572191078066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bonus_Game_Lion_4
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 1023
+        width: 69
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08bb5cd075b9265e0800000000000000
+      internalID: -1917799693110887552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bonus_Game_Lion_5
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 1072
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c8882054fe529eb0800000000000000
+      internalID: -4714601456493623095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bonus_Game_Lion_6
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 1069
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b883fa7ad192477e0800000000000000
+      internalID: -1768743546305693557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bonus_Game_Lion_7
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 1051
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 839e4da767add14d0800000000000000
+      internalID: -3162131160942450376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bonus_Game_Lion_8
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 1058
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f4ea2e1868c415f0800000000000000
+      internalID: -786783685374712592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bonus_Game_Lion_9
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 1050
+        width: 28
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d92423470c070e280800000000000000
+      internalID: -9016082482110250339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bonus_Game_Lion_10
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 1055
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c52e77570c6bfb7e0800000000000000
+      internalID: -1747477192675696036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bonus_Game_Lion_11
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 1062
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9633945e36263740800000000000000
+      internalID: 5131330874584020634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bonus_Game_Lion_12
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 1049
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86a798fe2fc1aa0e0800000000000000
+      internalID: -2257960433446454680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bonus_Game_Lion_13
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 1049
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b1582add26325120800000000000000
+      internalID: 2401041121903399348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bonus_Game_Lion_14
+      rect:
+        serializedVersion: 2
+        x: 740
+        y: 1040
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc938b74dc1f17320800000000000000
+      internalID: 2554088327669627339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bonus_Game_Lion_15
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 1044
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02425a16e8377aaf0800000000000000
+      internalID: -385212187756125152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bonus_Game_Lion_16
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 1041
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 268b4da3e06529a20800000000000000
+      internalID: 3067608915309279330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bonus_Game_Lion_17
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 1034
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b25571d2af5c14c0800000000000000
+      internalID: -4315469190024310096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bonus_Game_Lion_18
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 1027
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3768393d229002920800000000000000
+      internalID: 2963378599992985203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bonus_Game_Lion_19
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 1040
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e233850d42c4d630800000000000000
+      internalID: 3950996409171522272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bonus_Game_Lion_20
+      rect:
+        serializedVersion: 2
+        x: 718
+        y: 1028
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b24a1ceac2c80920800000000000000
+      internalID: 2956827332169056946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bonus_Game_Lion_21
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 1026
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a4fa80e09b7223f0800000000000000
+      internalID: -927042711112190815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bonus_Game_Lion_22
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 1019
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f08f248b8753b550800000000000000
+      internalID: 6175375770784858352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bonus_Game_Lion_23
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 1029
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2af7e8e36a87407b0800000000000000
+      internalID: -5258945809452466270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bonus_Game_Lion_24
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 1017
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5814042c87e5ec540800000000000000
+      internalID: 5030061706567500165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bonus_Game_Lion_25
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 1017
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cae98292e5d3d7950800000000000000
+      internalID: 6448377716091166380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bonus_Game_Lion_26
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 1012
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34c77b5453c037c30800000000000000
+      internalID: 4355838687539854403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bonus_Game_Lion_27
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 1012
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 244bf3287556dcf50800000000000000
+      internalID: 6903285230350611522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bonus_Game_Lion_28
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 1020
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e84afe47b58bbffd0800000000000000
+      internalID: -2307047681153850226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bonus_Game_Lion_29
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 1016
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0a262698d672b9e0800000000000000
+      internalID: -1607091444413748725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bonus_Game_Lion_30
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 1011
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54fa8ec9477afd550800000000000000
+      internalID: 6187848532320890693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bonus_Game_Lion_31
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 1005
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ab62911321d90420800000000000000
+      internalID: 2596836608704670625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bonus_Game_Lion_32
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 1005
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0f75030cac34c160800000000000000
+      internalID: 7044822426597031695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bonus_Game_Lion_33
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 1011
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75e12439b24dc5af0800000000000000
+      internalID: -406216582750921129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bonus_Game_Lion_34
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 1006
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4397f7e5ad6fe17b0800000000000000
+      internalID: -5251488697718703820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bonus_Game_Lion_35
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 999
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 103338dc8f6218000800000000000000
+      internalID: 36353122037347073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bonus_Game_Lion_36
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 1002
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 981c65963754bdfb0800000000000000
+      internalID: -4622024230574833271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Bonus_Game_Lion_37
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 391
+        width: 10
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41344ec3ad832ef10800000000000000
+      internalID: 2297461269887992596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Bonus_Game_Lion_0: -967626114956559527
+      Bonus_Game_Lion_1: 968462636863695476
+      Bonus_Game_Lion_10: -1747477192675696036
+      Bonus_Game_Lion_11: 5131330874584020634
+      Bonus_Game_Lion_12: -2257960433446454680
+      Bonus_Game_Lion_13: 2401041121903399348
+      Bonus_Game_Lion_14: 2554088327669627339
+      Bonus_Game_Lion_15: -385212187756125152
+      Bonus_Game_Lion_16: 3067608915309279330
+      Bonus_Game_Lion_17: -4315469190024310096
+      Bonus_Game_Lion_18: 2963378599992985203
+      Bonus_Game_Lion_19: 3950996409171522272
+      Bonus_Game_Lion_2: 8564169529805197256
+      Bonus_Game_Lion_20: 2956827332169056946
+      Bonus_Game_Lion_21: -927042711112190815
+      Bonus_Game_Lion_22: 6175375770784858352
+      Bonus_Game_Lion_23: -5258945809452466270
+      Bonus_Game_Lion_24: 5030061706567500165
+      Bonus_Game_Lion_25: 6448377716091166380
+      Bonus_Game_Lion_26: 4355838687539854403
+      Bonus_Game_Lion_27: 6903285230350611522
+      Bonus_Game_Lion_28: -2307047681153850226
+      Bonus_Game_Lion_29: -1607091444413748725
+      Bonus_Game_Lion_3: 4616946572191078066
+      Bonus_Game_Lion_30: 6187848532320890693
+      Bonus_Game_Lion_31: 2596836608704670625
+      Bonus_Game_Lion_32: 7044822426597031695
+      Bonus_Game_Lion_33: -406216582750921129
+      Bonus_Game_Lion_34: -5251488697718703820
+      Bonus_Game_Lion_35: 36353122037347073
+      Bonus_Game_Lion_36: -4622024230574833271
+      Bonus_Game_Lion_37: 2297461269887992596
+      Bonus_Game_Lion_4: -1917799693110887552
+      Bonus_Game_Lion_5: -4714601456493623095
+      Bonus_Game_Lion_6: -1768743546305693557
+      Bonus_Game_Lion_7: -3162131160942450376
+      Bonus_Game_Lion_8: -786783685374712592
+      Bonus_Game_Lion_9: -9016082482110250339
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

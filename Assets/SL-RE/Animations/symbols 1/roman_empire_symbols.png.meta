@@ -1,0 +1,7202 @@
+fileFormatVersion: 2
+guid: 9cf4327ae80648e4097da97e2232aa08
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7588462996024856364
+    second: roman_empire_symbols_0
+  - first:
+      213: -1170400901712290156
+    second: roman_empire_symbols_1
+  - first:
+      213: -7913170001101381078
+    second: roman_empire_symbols_2
+  - first:
+      213: -9155231541960967473
+    second: roman_empire_symbols_3
+  - first:
+      213: -4173679404556372130
+    second: roman_empire_symbols_4
+  - first:
+      213: 7345558080776138336
+    second: roman_empire_symbols_5
+  - first:
+      213: -5683276545707934590
+    second: roman_empire_symbols_6
+  - first:
+      213: -2033862057406967378
+    second: roman_empire_symbols_7
+  - first:
+      213: -9009729277489146278
+    second: roman_empire_symbols_8
+  - first:
+      213: 6038670439430349558
+    second: roman_empire_symbols_9
+  - first:
+      213: -4848100579948698787
+    second: roman_empire_symbols_10
+  - first:
+      213: -4597536481771391958
+    second: roman_empire_symbols_11
+  - first:
+      213: 2399433051031243068
+    second: roman_empire_symbols_12
+  - first:
+      213: -9046215506777495645
+    second: roman_empire_symbols_13
+  - first:
+      213: -2940804789951059737
+    second: roman_empire_symbols_14
+  - first:
+      213: 4866923003131506106
+    second: roman_empire_symbols_15
+  - first:
+      213: -3399350478554732852
+    second: roman_empire_symbols_16
+  - first:
+      213: -6680131251323974192
+    second: roman_empire_symbols_17
+  - first:
+      213: -1110884737240784327
+    second: roman_empire_symbols_18
+  - first:
+      213: -614362120448468101
+    second: roman_empire_symbols_19
+  - first:
+      213: -4525412830467725086
+    second: roman_empire_symbols_20
+  - first:
+      213: -4220234053682451766
+    second: roman_empire_symbols_21
+  - first:
+      213: -6773509644787318128
+    second: roman_empire_symbols_22
+  - first:
+      213: 7436805776686796144
+    second: roman_empire_symbols_23
+  - first:
+      213: 3703945005144302853
+    second: roman_empire_symbols_24
+  - first:
+      213: 2432798853572349343
+    second: roman_empire_symbols_25
+  - first:
+      213: -4661756027363862274
+    second: roman_empire_symbols_26
+  - first:
+      213: -4564280650942158399
+    second: roman_empire_symbols_27
+  - first:
+      213: 1280157176429919568
+    second: roman_empire_symbols_28
+  - first:
+      213: -4684650324502271009
+    second: roman_empire_symbols_29
+  - first:
+      213: -3014237218984242540
+    second: roman_empire_symbols_30
+  - first:
+      213: 1322118349755616707
+    second: roman_empire_symbols_31
+  - first:
+      213: -8603484931103093959
+    second: roman_empire_symbols_32
+  - first:
+      213: -8303693141809717163
+    second: roman_empire_symbols_33
+  - first:
+      213: 7402653969342419343
+    second: roman_empire_symbols_34
+  - first:
+      213: -4989055767895610082
+    second: roman_empire_symbols_35
+  - first:
+      213: 7876510043397451929
+    second: roman_empire_symbols_36
+  - first:
+      213: 540453237336032272
+    second: roman_empire_symbols_37
+  - first:
+      213: -3271918320872372542
+    second: roman_empire_symbols_38
+  - first:
+      213: 2514915279411751330
+    second: roman_empire_symbols_39
+  - first:
+      213: 7098738610535370419
+    second: roman_empire_symbols_40
+  - first:
+      213: -2648157433586427167
+    second: roman_empire_symbols_41
+  - first:
+      213: -5201625670244612222
+    second: roman_empire_symbols_42
+  - first:
+      213: -6466763152540542166
+    second: roman_empire_symbols_43
+  - first:
+      213: -1654135032981535071
+    second: roman_empire_symbols_44
+  - first:
+      213: 3496878739722800181
+    second: roman_empire_symbols_45
+  - first:
+      213: 6940315875926647682
+    second: roman_empire_symbols_46
+  - first:
+      213: -4393112555111020033
+    second: roman_empire_symbols_47
+  - first:
+      213: 1930080093323944869
+    second: roman_empire_symbols_48
+  - first:
+      213: -238270624262315463
+    second: roman_empire_symbols_49
+  - first:
+      213: -1431200629684870488
+    second: roman_empire_symbols_50
+  - first:
+      213: 170826497408733383
+    second: roman_empire_symbols_51
+  - first:
+      213: 25811018924620273
+    second: roman_empire_symbols_52
+  - first:
+      213: 8239289690721226927
+    second: roman_empire_symbols_53
+  - first:
+      213: 1944730787898781347
+    second: roman_empire_symbols_54
+  - first:
+      213: -1438462483473199625
+    second: roman_empire_symbols_55
+  - first:
+      213: 8652419673879270019
+    second: roman_empire_symbols_56
+  - first:
+      213: -3121917969761787934
+    second: roman_empire_symbols_57
+  - first:
+      213: -1937793243894388413
+    second: roman_empire_symbols_58
+  - first:
+      213: 5246264215188856622
+    second: roman_empire_symbols_59
+  - first:
+      213: 8637805893211937035
+    second: roman_empire_symbols_60
+  - first:
+      213: 4366990597850867718
+    second: roman_empire_symbols_61
+  - first:
+      213: 4667510495779316817
+    second: roman_empire_symbols_62
+  - first:
+      213: 5581632770432749277
+    second: roman_empire_symbols_63
+  - first:
+      213: 6409253241685722169
+    second: roman_empire_symbols_64
+  - first:
+      213: 3730933802173413086
+    second: roman_empire_symbols_65
+  - first:
+      213: -7279222426710708967
+    second: roman_empire_symbols_66
+  - first:
+      213: -4816039960590891632
+    second: roman_empire_symbols_67
+  - first:
+      213: 5300281456403571213
+    second: roman_empire_symbols_68
+  - first:
+      213: -7903423106160138135
+    second: roman_empire_symbols_69
+  - first:
+      213: 1767457911325423732
+    second: roman_empire_symbols_70
+  - first:
+      213: -1703921527124799568
+    second: roman_empire_symbols_71
+  - first:
+      213: 3872784512360122175
+    second: roman_empire_symbols_72
+  - first:
+      213: -7382700572920966094
+    second: roman_empire_symbols_73
+  - first:
+      213: -5823906963346822498
+    second: roman_empire_symbols_74
+  - first:
+      213: 6692235841626753430
+    second: roman_empire_symbols_75
+  - first:
+      213: -1187299764920127324
+    second: roman_empire_symbols_76
+  - first:
+      213: 5499175739507016597
+    second: roman_empire_symbols_77
+  - first:
+      213: -2270007692066551647
+    second: roman_empire_symbols_78
+  - first:
+      213: -7544180235918748155
+    second: roman_empire_symbols_79
+  - first:
+      213: -4241069397656590268
+    second: roman_empire_symbols_80
+  - first:
+      213: -2948038957387174917
+    second: roman_empire_symbols_81
+  - first:
+      213: -4784187065035353962
+    second: roman_empire_symbols_82
+  - first:
+      213: -2374504583909528615
+    second: roman_empire_symbols_83
+  - first:
+      213: -1327500472472043325
+    second: roman_empire_symbols_84
+  - first:
+      213: 9036204406497952204
+    second: roman_empire_symbols_85
+  - first:
+      213: -6169712156808496647
+    second: roman_empire_symbols_86
+  - first:
+      213: -5134739516116206431
+    second: roman_empire_symbols_87
+  - first:
+      213: -2692523256136137398
+    second: roman_empire_symbols_88
+  - first:
+      213: 7191294008529086549
+    second: roman_empire_symbols_89
+  - first:
+      213: -7785306214130663850
+    second: roman_empire_symbols_90
+  - first:
+      213: 1190365633085800762
+    second: roman_empire_symbols_91
+  - first:
+      213: -7660530369476870135
+    second: roman_empire_symbols_92
+  - first:
+      213: 4967339054904775162
+    second: roman_empire_symbols_93
+  - first:
+      213: -1427209391030560716
+    second: roman_empire_symbols_94
+  - first:
+      213: -2840419298105739553
+    second: roman_empire_symbols_95
+  - first:
+      213: 8245973650328324747
+    second: roman_empire_symbols_96
+  - first:
+      213: 918184189523292304
+    second: roman_empire_symbols_97
+  - first:
+      213: -6083353977082680919
+    second: roman_empire_symbols_98
+  - first:
+      213: -4306833247116292940
+    second: roman_empire_symbols_99
+  - first:
+      213: -2265326636412534096
+    second: roman_empire_symbols_100
+  - first:
+      213: 4734446774116219652
+    second: roman_empire_symbols_101
+  - first:
+      213: -5020127388452404892
+    second: roman_empire_symbols_102
+  - first:
+      213: 2902251197300901588
+    second: roman_empire_symbols_103
+  - first:
+      213: -2333460806639510965
+    second: roman_empire_symbols_104
+  - first:
+      213: -7496221693680641748
+    second: roman_empire_symbols_105
+  - first:
+      213: 894470908249218600
+    second: roman_empire_symbols_106
+  - first:
+      213: -894008404312659093
+    second: roman_empire_symbols_107
+  - first:
+      213: -8278149967185092461
+    second: roman_empire_symbols_108
+  - first:
+      213: -1814769610338929467
+    second: roman_empire_symbols_109
+  - first:
+      213: -8482473671961322022
+    second: roman_empire_symbols_110
+  - first:
+      213: 6404003059256618212
+    second: roman_empire_symbols_111
+  - first:
+      213: -7118384478743436638
+    second: roman_empire_symbols_112
+  - first:
+      213: 3819938518181899320
+    second: roman_empire_symbols_113
+  - first:
+      213: -8387306227085143334
+    second: roman_empire_symbols_114
+  - first:
+      213: -6592587700536597957
+    second: roman_empire_symbols_115
+  - first:
+      213: -3759038734127425554
+    second: roman_empire_symbols_116
+  - first:
+      213: -1745747777890230573
+    second: roman_empire_symbols_117
+  - first:
+      213: -4537773627312768785
+    second: roman_empire_symbols_118
+  - first:
+      213: 5117366250689907524
+    second: roman_empire_symbols_119
+  - first:
+      213: 3068030929451958042
+    second: roman_empire_symbols_120
+  - first:
+      213: -2533981646597251455
+    second: roman_empire_symbols_121
+  - first:
+      213: -289105084559407674
+    second: roman_empire_symbols_122
+  - first:
+      213: -3186304797642755382
+    second: roman_empire_symbols_123
+  - first:
+      213: -7488970769812981364
+    second: roman_empire_symbols_124
+  - first:
+      213: -1853545853618340067
+    second: roman_empire_symbols_125
+  - first:
+      213: 2963450098379965387
+    second: roman_empire_symbols_126
+  - first:
+      213: 6468509457647586016
+    second: roman_empire_symbols_127
+  - first:
+      213: 7793657971865332400
+    second: roman_empire_symbols_128
+  - first:
+      213: 8877854386433135581
+    second: roman_empire_symbols_129
+  - first:
+      213: 2412391688219430900
+    second: roman_empire_symbols_130
+  - first:
+      213: 1697109120779204646
+    second: roman_empire_symbols_131
+  - first:
+      213: 8477855866934521149
+    second: roman_empire_symbols_132
+  - first:
+      213: -2623463930779948904
+    second: roman_empire_symbols_133
+  - first:
+      213: -7007956453801351904
+    second: roman_empire_symbols_134
+  - first:
+      213: -6689863384738639897
+    second: roman_empire_symbols_135
+  - first:
+      213: 5746557596085363945
+    second: roman_empire_symbols_136
+  - first:
+      213: -6032990453315174279
+    second: roman_empire_symbols_137
+  - first:
+      213: 5497448236138013594
+    second: roman_empire_symbols_138
+  - first:
+      213: 3727942815375546656
+    second: roman_empire_symbols_139
+  - first:
+      213: 5346818396435404321
+    second: roman_empire_symbols_140
+  - first:
+      213: 212695868310909454
+    second: roman_empire_symbols_141
+  - first:
+      213: -6233659094620756581
+    second: roman_empire_symbols_142
+  - first:
+      213: 621954190838140913
+    second: roman_empire_symbols_143
+  - first:
+      213: -7479211882640434547
+    second: roman_empire_symbols_144
+  - first:
+      213: 889076146511610268
+    second: roman_empire_symbols_145
+  - first:
+      213: 800344158079345731
+    second: roman_empire_symbols_146
+  - first:
+      213: 6654993813513266063
+    second: roman_empire_symbols_147
+  - first:
+      213: -8266093828309816959
+    second: roman_empire_symbols_148
+  - first:
+      213: 6399538214771160780
+    second: roman_empire_symbols_149
+  - first:
+      213: 2569095156252755446
+    second: roman_empire_symbols_150
+  - first:
+      213: 7532027030695607094
+    second: roman_empire_symbols_151
+  - first:
+      213: -1960904742855863117
+    second: roman_empire_symbols_152
+  - first:
+      213: 8273512347549926474
+    second: roman_empire_symbols_153
+  - first:
+      213: -9124804715723713397
+    second: roman_empire_symbols_154
+  - first:
+      213: 6991199553031122147
+    second: roman_empire_symbols_155
+  - first:
+      213: -5827290965474333590
+    second: roman_empire_symbols_156
+  - first:
+      213: -350791815868148864
+    second: roman_empire_symbols_157
+  - first:
+      213: -6286952013301163560
+    second: roman_empire_symbols_158
+  - first:
+      213: 7593822035834327830
+    second: roman_empire_symbols_159
+  - first:
+      213: -4673473911433859609
+    second: roman_empire_symbols_160
+  - first:
+      213: -3598432255855864114
+    second: roman_empire_symbols_161
+  - first:
+      213: 5323366386512567339
+    second: roman_empire_symbols_162
+  - first:
+      213: 1085299576904831272
+    second: roman_empire_symbols_163
+  - first:
+      213: -2060514222305420039
+    second: roman_empire_symbols_164
+  - first:
+      213: -6730613112831517647
+    second: roman_empire_symbols_165
+  - first:
+      213: -7048056801284140062
+    second: roman_empire_symbols_166
+  - first:
+      213: 2921659079246812896
+    second: roman_empire_symbols_167
+  - first:
+      213: -1578678542404410456
+    second: roman_empire_symbols_168
+  - first:
+      213: 4855536368071911331
+    second: roman_empire_symbols_169
+  - first:
+      213: 8907738293993141645
+    second: roman_empire_symbols_170
+  - first:
+      213: -5465118742402393169
+    second: roman_empire_symbols_171
+  - first:
+      213: -8550142745997552683
+    second: roman_empire_symbols_172
+  - first:
+      213: -7602716825332107119
+    second: roman_empire_symbols_173
+  - first:
+      213: -7679347603031874282
+    second: roman_empire_symbols_174
+  - first:
+      213: 5307019805157199874
+    second: roman_empire_symbols_175
+  - first:
+      213: -2135767705867067020
+    second: roman_empire_symbols_176
+  - first:
+      213: 8234006179493596889
+    second: roman_empire_symbols_177
+  - first:
+      213: 9159779667405247848
+    second: roman_empire_symbols_178
+  - first:
+      213: 4855737430808429326
+    second: roman_empire_symbols_179
+  - first:
+      213: -9105908545196296123
+    second: roman_empire_symbols_180
+  - first:
+      213: 3878347923547138010
+    second: roman_empire_symbols_181
+  - first:
+      213: 839720756882714035
+    second: roman_empire_symbols_182
+  - first:
+      213: 8336421364510471351
+    second: roman_empire_symbols_183
+  - first:
+      213: 3555314892372639034
+    second: roman_empire_symbols_184
+  - first:
+      213: -166805956953528161
+    second: roman_empire_symbols_185
+  - first:
+      213: -478613619976184527
+    second: roman_empire_symbols_186
+  - first:
+      213: 1966346687400357228
+    second: roman_empire_symbols_187
+  - first:
+      213: 3247276464721278722
+    second: roman_empire_symbols_188
+  - first:
+      213: 3552864325611273095
+    second: roman_empire_symbols_189
+  - first:
+      213: -4922276349618626512
+    second: roman_empire_symbols_190
+  - first:
+      213: -5135848826080085510
+    second: roman_empire_symbols_191
+  - first:
+      213: -4883323273654891797
+    second: roman_empire_symbols_192
+  - first:
+      213: 4766394585720930728
+    second: roman_empire_symbols_193
+  - first:
+      213: 4385584159075393546
+    second: roman_empire_symbols_194
+  - first:
+      213: -870176039341796540
+    second: roman_empire_symbols_195
+  - first:
+      213: 3914425966863207248
+    second: roman_empire_symbols_196
+  - first:
+      213: -6928712631869275154
+    second: roman_empire_symbols_197
+  - first:
+      213: 8200915405602256973
+    second: roman_empire_symbols_198
+  - first:
+      213: -4532576610112869690
+    second: roman_empire_symbols_199
+  - first:
+      213: -3694037966116476286
+    second: roman_empire_symbols_200
+  - first:
+      213: -6590148302949906529
+    second: roman_empire_symbols_201
+  - first:
+      213: -6154581339257289478
+    second: roman_empire_symbols_202
+  - first:
+      213: 4890929877665652471
+    second: roman_empire_symbols_203
+  - first:
+      213: -3852027150624271481
+    second: roman_empire_symbols_204
+  - first:
+      213: 6493516867556442437
+    second: roman_empire_symbols_205
+  - first:
+      213: -5361873260004169024
+    second: roman_empire_symbols_206
+  - first:
+      213: 9089568652620150618
+    second: roman_empire_symbols_207
+  - first:
+      213: -1695969778791184838
+    second: roman_empire_symbols_208
+  - first:
+      213: -4063556583853185776
+    second: roman_empire_symbols_209
+  - first:
+      213: 6590286073898149550
+    second: roman_empire_symbols_210
+  - first:
+      213: -1510869633302847613
+    second: roman_empire_symbols_211
+  - first:
+      213: -810317317822684706
+    second: roman_empire_symbols_212
+  - first:
+      213: 8833151330973961418
+    second: roman_empire_symbols_213
+  - first:
+      213: 3673054365828756659
+    second: roman_empire_symbols_214
+  - first:
+      213: -5682261675985341676
+    second: roman_empire_symbols_215
+  - first:
+      213: -4897040237580267757
+    second: roman_empire_symbols_216
+  - first:
+      213: 1265929965052226517
+    second: roman_empire_symbols_217
+  - first:
+      213: -2155112212103225606
+    second: roman_empire_symbols_218
+  - first:
+      213: -4626411396851423726
+    second: roman_empire_symbols_219
+  - first:
+      213: 652298985203002224
+    second: roman_empire_symbols_220
+  - first:
+      213: -658885126764288035
+    second: roman_empire_symbols_221
+  - first:
+      213: -4297714982158266902
+    second: roman_empire_symbols_222
+  - first:
+      213: 2147774421072012958
+    second: roman_empire_symbols_223
+  - first:
+      213: 2445840451291518662
+    second: roman_empire_symbols_224
+  - first:
+      213: 4658869608110655521
+    second: roman_empire_symbols_225
+  - first:
+      213: 8663811104773944014
+    second: roman_empire_symbols_226
+  - first:
+      213: 3390537619259420083
+    second: roman_empire_symbols_227
+  - first:
+      213: 4674274819732981491
+    second: roman_empire_symbols_228
+  - first:
+      213: 715592530017045094
+    second: roman_empire_symbols_229
+  - first:
+      213: -3160926015065846221
+    second: roman_empire_symbols_230
+  - first:
+      213: 9174728037913327295
+    second: roman_empire_symbols_231
+  - first:
+      213: 1176368188155883380
+    second: roman_empire_symbols_232
+  - first:
+      213: -3389493504181508486
+    second: roman_empire_symbols_233
+  - first:
+      213: 7543554275044670242
+    second: roman_empire_symbols_234
+  - first:
+      213: -4176535447059352466
+    second: roman_empire_symbols_235
+  - first:
+      213: 8788581830757353991
+    second: roman_empire_symbols_236
+  - first:
+      213: -3510715716649443135
+    second: roman_empire_symbols_237
+  - first:
+      213: -2701497632524837769
+    second: roman_empire_symbols_238
+  - first:
+      213: 1406624701231219002
+    second: roman_empire_symbols_239
+  - first:
+      213: -1940306050490806191
+    second: roman_empire_symbols_240
+  - first:
+      213: -5788115151081379060
+    second: roman_empire_symbols_241
+  - first:
+      213: 7507054882662110110
+    second: roman_empire_symbols_242
+  - first:
+      213: -8912215387862154654
+    second: roman_empire_symbols_243
+  - first:
+      213: -4342960352321731243
+    second: roman_empire_symbols_244
+  - first:
+      213: 5725884673544403078
+    second: roman_empire_symbols_245
+  - first:
+      213: -8233058657686896652
+    second: roman_empire_symbols_246
+  - first:
+      213: -572806408443072599
+    second: roman_empire_symbols_247
+  - first:
+      213: 5012412369562051219
+    second: roman_empire_symbols_248
+  - first:
+      213: 5664192103427730282
+    second: roman_empire_symbols_249
+  - first:
+      213: -7340942360142907755
+    second: roman_empire_symbols_250
+  - first:
+      213: 3790578271621423680
+    second: roman_empire_symbols_251
+  - first:
+      213: -6597854817836450766
+    second: roman_empire_symbols_252
+  - first:
+      213: -4171157624347504478
+    second: roman_empire_symbols_253
+  - first:
+      213: -6429836484121636687
+    second: roman_empire_symbols_254
+  - first:
+      213: 1695249156017802167
+    second: roman_empire_symbols_255
+  - first:
+      213: 8829692208549371110
+    second: roman_empire_symbols_256
+  - first:
+      213: -5790632323080661075
+    second: roman_empire_symbols_257
+  - first:
+      213: -1121672041127945644
+    second: roman_empire_symbols_258
+  - first:
+      213: 2953879538652234070
+    second: roman_empire_symbols_259
+  - first:
+      213: -46002730298705880
+    second: roman_empire_symbols_260
+  - first:
+      213: -2367229605525849670
+    second: roman_empire_symbols_261
+  - first:
+      213: -8255564283397615744
+    second: roman_empire_symbols_262
+  - first:
+      213: 5265821131956694142
+    second: roman_empire_symbols_263
+  - first:
+      213: -6584068426293175803
+    second: roman_empire_symbols_264
+  - first:
+      213: -5388830394553675371
+    second: roman_empire_symbols_265
+  - first:
+      213: -6085915643359565246
+    second: roman_empire_symbols_266
+  - first:
+      213: -6141980192451023058
+    second: roman_empire_symbols_267
+  - first:
+      213: -7611409889660176380
+    second: roman_empire_symbols_268
+  - first:
+      213: -6703039978343443792
+    second: roman_empire_symbols_269
+  - first:
+      213: -2302934314689119481
+    second: roman_empire_symbols_270
+  - first:
+      213: 662830788120300260
+    second: roman_empire_symbols_271
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 0
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: roman_empire_symbols_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 2321
+        width: 91
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2f0245b3e2af4960800000000000000
+      internalID: 7588462996024856364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_1
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 2321
+        width: 99
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49e54a8b496e1cfe0800000000000000
+      internalID: -1170400901712290156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_2
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 2321
+        width: 60
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a22231d4fc5ce2290800000000000000
+      internalID: -7913170001101381078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_3
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 2314
+        width: 107
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcaf6f84b6512f080800000000000000
+      internalID: -9155231541960967473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_4
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 2314
+        width: 108
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e57bd05d1bc1416c0800000000000000
+      internalID: -4173679404556372130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_5
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 2283
+        width: 80
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06e69a1f72aa0f560800000000000000
+      internalID: 7345558080776138336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_6
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 2283
+        width: 97
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28cf4ccc712f021b0800000000000000
+      internalID: -5683276545707934590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_7
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 2283
+        width: 99
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea1dc121c3546c3e0800000000000000
+      internalID: -2033862057406967378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_8
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 2270
+        width: 152
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5692dc25f207f280800000000000000
+      internalID: -9009729277489146278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_9
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 2293
+        width: 101
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f2e5e935caadc350800000000000000
+      internalID: 6038670439430349558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_10
+      rect:
+        serializedVersion: 2
+        x: 1219
+        y: 2308
+        width: 107
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d53eac8753618bcb0800000000000000
+      internalID: -4848100579948698787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_11
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 2308
+        width: 111
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a24fd1abde44230c0800000000000000
+      internalID: -4597536481771391958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_12
+      rect:
+        serializedVersion: 2
+        x: 1493
+        y: 2282
+        width: 192
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c398c0da5af7c4120800000000000000
+      internalID: 2399433051031243068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_13
+      rect:
+        serializedVersion: 2
+        x: 1685
+        y: 2282
+        width: 115
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a7a5ecece2657280800000000000000
+      internalID: -9046215506777495645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_14
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 2312
+        width: 104
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e82335ef992037d0800000000000000
+      internalID: -2940804789951059737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_15
+      rect:
+        serializedVersion: 2
+        x: 1904
+        y: 2312
+        width: 95
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abda4de6fa8ca8340800000000000000
+      internalID: 4866923003131506106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_16
+      rect:
+        serializedVersion: 2
+        x: 2006
+        y: 2288
+        width: 66
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc6e0b210c413d0d0800000000000000
+      internalID: -3399350478554732852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_17
+      rect:
+        serializedVersion: 2
+        x: 2095
+        y: 2288
+        width: 66
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dd49df05086b43a0800000000000000
+      internalID: -6680131251323974192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_18
+      rect:
+        serializedVersion: 2
+        x: 2161
+        y: 2288
+        width: 96
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9322c5a97385590f0800000000000000
+      internalID: -1110884737240784327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_19
+      rect:
+        serializedVersion: 2
+        x: 2280
+        y: 2338
+        width: 72
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7b963f08e85977f0800000000000000
+      internalID: -614362120448468101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_20
+      rect:
+        serializedVersion: 2
+        x: 2352
+        y: 2322
+        width: 85
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e8e9f1e1018231c0800000000000000
+      internalID: -4525412830467725086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_21
+      rect:
+        serializedVersion: 2
+        x: 2437
+        y: 2322
+        width: 89
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aca2049ec77be65c0800000000000000
+      internalID: -4220234053682451766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_22
+      rect:
+        serializedVersion: 2
+        x: 2526
+        y: 2348
+        width: 91
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09205cb9dd8aff1a0800000000000000
+      internalID: -6773509644787318128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_23
+      rect:
+        serializedVersion: 2
+        x: 2712
+        y: 2313
+        width: 107
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07d4df6b377d43760800000000000000
+      internalID: 7436805776686796144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_24
+      rect:
+        serializedVersion: 2
+        x: 2769
+        y: 2362
+        width: 53
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 505653b9b5e076330800000000000000
+      internalID: 3703945005144302853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_25
+      rect:
+        serializedVersion: 2
+        x: 2822
+        y: 2313
+        width: 106
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9d4825faa903c120800000000000000
+      internalID: 2432798853572349343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_26
+      rect:
+        serializedVersion: 2
+        x: 2935
+        y: 2285
+        width: 80
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef8d077979d1e4fb0800000000000000
+      internalID: -4661756027363862274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_27
+      rect:
+        serializedVersion: 2
+        x: 3018
+        y: 2285
+        width: 97
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c967693eea68a0c0800000000000000
+      internalID: -4564280650942158399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_28
+      rect:
+        serializedVersion: 2
+        x: 3115
+        y: 2289
+        width: 168
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05db5cd5b2804c110800000000000000
+      internalID: 1280157176429919568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_29
+      rect:
+        serializedVersion: 2
+        x: 3283
+        y: 2296
+        width: 106
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdbaf17a957ccfeb0800000000000000
+      internalID: -4684650324502271009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_30
+      rect:
+        serializedVersion: 2
+        x: 3530
+        y: 2296
+        width: 58
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 492dead28374b26d0800000000000000
+      internalID: -3014237218984242540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_31
+      rect:
+        serializedVersion: 2
+        x: 3588
+        y: 2362
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cd853c52ab195210800000000000000
+      internalID: 1322118349755616707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_32
+      rect:
+        serializedVersion: 2
+        x: 3596
+        y: 2338
+        width: 87
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93b8c23d9084a9880800000000000000
+      internalID: -8603484931103093959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_33
+      rect:
+        serializedVersion: 2
+        x: 3683
+        y: 2338
+        width: 93
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 550a596151b53cc80800000000000000
+      internalID: -8303693141809717163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_34
+      rect:
+        serializedVersion: 2
+        x: 3814
+        y: 2344
+        width: 63
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f815acd60928bb660800000000000000
+      internalID: 7402653969342419343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_35
+      rect:
+        serializedVersion: 2
+        x: 3877
+        y: 2327
+        width: 60
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1de7f5563053cab0800000000000000
+      internalID: -4989055767895610082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_36
+      rect:
+        serializedVersion: 2
+        x: 3999
+        y: 2285
+        width: 84
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9907086272cfe4d60800000000000000
+      internalID: 7876510043397451929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_37
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 2293
+        width: 185
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 014cf1d1b53108700800000000000000
+      internalID: 540453237336032272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_38
+      rect:
+        serializedVersion: 2
+        x: 3389
+        y: 2296
+        width: 58
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c64f4e5f9fc792d0800000000000000
+      internalID: -3271918320872372542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_39
+      rect:
+        serializedVersion: 2
+        x: 3426
+        y: 2353
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a92a8d3f16c6e220800000000000000
+      internalID: 2514915279411751330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_40
+      rect:
+        serializedVersion: 2
+        x: 3473
+        y: 2296
+        width: 57
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3be8f42d729c38260800000000000000
+      internalID: 7098738610535370419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_41
+      rect:
+        serializedVersion: 2
+        x: 3474
+        y: 2354
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ea55cd38dadf3bd0800000000000000
+      internalID: -2648157433586427167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_42
+      rect:
+        serializedVersion: 2
+        x: 3483
+        y: 2353
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2874486230d10d7b0800000000000000
+      internalID: -5201625670244612222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_43
+      rect:
+        serializedVersion: 2
+        x: 2257
+        y: 2322
+        width: 34
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2b5c36dc217146a0800000000000000
+      internalID: -6466763152540542166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_44
+      rect:
+        serializedVersion: 2
+        x: 2530
+        y: 2244
+        width: 182
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a64b9493f45b09e0800000000000000
+      internalID: -1654135032981535071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_45
+      rect:
+        serializedVersion: 2
+        x: 3598
+        y: 2197
+        width: 194
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53c0bcfbfa8678030800000000000000
+      internalID: 3496878739722800181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_46
+      rect:
+        serializedVersion: 2
+        x: 3792
+        y: 2327
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 283ac9d8484f05060800000000000000
+      internalID: 6940315875926647682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_47
+      rect:
+        serializedVersion: 2
+        x: 3804
+        y: 2334
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff98c4628678803c0800000000000000
+      internalID: -4393112555111020033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_48
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 2227
+        width: 261
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a360ae6e9509ca10800000000000000
+      internalID: 1930080093323944869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_49
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 2227
+        width: 223
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9322f60312e71bcf0800000000000000
+      internalID: -238270624262315463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_50
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 2233
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a261513c9a532ce0800000000000000
+      internalID: -1431200629684870488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_51
+      rect:
+        serializedVersion: 2
+        x: 781
+        y: 2137
+        width: 271
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c095485bc5ee5200800000000000000
+      internalID: 170826497408733383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_52
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 2143
+        width: 235
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f9fa462cf2bb5000800000000000000
+      internalID: 25811018924620273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_53
+      rect:
+        serializedVersion: 2
+        x: 1287
+        y: 2143
+        width: 206
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa01af0f156d75270800000000000000
+      internalID: 8239289690721226927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_54
+      rect:
+        serializedVersion: 2
+        x: 1493
+        y: 2173
+        width: 296
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aee87419521dfa10800000000000000
+      internalID: 1944730787898781347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_55
+      rect:
+        serializedVersion: 2
+        x: 1805
+        y: 2167
+        width: 201
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fd8ad91efd890ce0800000000000000
+      internalID: -1438462483473199625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_56
+      rect:
+        serializedVersion: 2
+        x: 2006
+        y: 2178
+        width: 252
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 382dc25d9d1931870800000000000000
+      internalID: 8652419673879270019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_57
+      rect:
+        serializedVersion: 2
+        x: 2258
+        y: 2244
+        width: 144
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ef907aa528bca4d0800000000000000
+      internalID: -3121917969761787934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_58
+      rect:
+        serializedVersion: 2
+        x: 2400
+        y: 2245
+        width: 130
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 349e581cf439b15e0800000000000000
+      internalID: -1937793243894388413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_59
+      rect:
+        serializedVersion: 2
+        x: 2723
+        y: 2154
+        width: 212
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2fdc2002897ec840800000000000000
+      internalID: 5246264215188856622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_60
+      rect:
+        serializedVersion: 2
+        x: 2935
+        y: 2197
+        width: 227
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b095cafd1b6afd770800000000000000
+      internalID: 8637805893211937035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_61
+      rect:
+        serializedVersion: 2
+        x: 3181
+        y: 2065
+        width: 184
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6082f5abfcaaa9c30800000000000000
+      internalID: 4366990597850867718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_62
+      rect:
+        serializedVersion: 2
+        x: 3365
+        y: 2132
+        width: 233
+        height: 164
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 154655ef01456c040800000000000000
+      internalID: 4667510495779316817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_63
+      rect:
+        serializedVersion: 2
+        x: 3792
+        y: 2197
+        width: 207
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddec2549e61f57d40800000000000000
+      internalID: 5581632770432749277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_64
+      rect:
+        serializedVersion: 2
+        x: 3999
+        y: 2173
+        width: 88
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 934c23a9ddd32f850800000000000000
+      internalID: 6409253241685722169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_65
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 2015
+        width: 234
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed63b079680f6c330800000000000000
+      internalID: 3730933802173413086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_66
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 2070
+        width: 285
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91de9d615c10bfa90800000000000000
+      internalID: -7279222426710708967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_67
+      rect:
+        serializedVersion: 2
+        x: 1547
+        y: 1981
+        width: 258
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 095c4ec1c2df92db0800000000000000
+      internalID: -4816039960590891632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_68
+      rect:
+        serializedVersion: 2
+        x: 2078
+        y: 1959
+        width: 237
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d02668a07e16e8940800000000000000
+      internalID: 5300281456403571213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_69
+      rect:
+        serializedVersion: 2
+        x: 2315
+        y: 2026
+        width: 218
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 968e5bf1f86615290800000000000000
+      internalID: -7903423106160138135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_70
+      rect:
+        serializedVersion: 2
+        x: 2533
+        y: 2026
+        width: 190
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47871002b95478810800000000000000
+      internalID: 1767457911325423732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_71
+      rect:
+        serializedVersion: 2
+        x: 2935
+        y: 2170
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bfc59a16647a58e0800000000000000
+      internalID: -1703921527124799568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_72
+      rect:
+        serializedVersion: 2
+        x: 2951
+        y: 2154
+        width: 65
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f370cdebef4eeb530800000000000000
+      internalID: 3872784512360122175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_73
+      rect:
+        serializedVersion: 2
+        x: 3018
+        y: 1920
+        width: 163
+        height: 277
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23419f3b1f06b8990800000000000000
+      internalID: -7382700572920966094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_74
+      rect:
+        serializedVersion: 2
+        x: 3669
+        y: 2051
+        width: 309
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9ae9c429735d2fa0800000000000000
+      internalID: -5823906963346822498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_75
+      rect:
+        serializedVersion: 2
+        x: 3978
+        y: 2051
+        width: 113
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 699cc4d7a099fdc50800000000000000
+      internalID: 6692235841626753430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_76
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 1885
+        width: 242
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a0f706872dd58fe0800000000000000
+      internalID: -1187299764920127324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_77
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 2118
+        width: 39
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59303cef23ff05c40800000000000000
+      internalID: 5499175739507016597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_78
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 1960
+        width: 311
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a808f4f7005f70e0800000000000000
+      internalID: -2270007692066551647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_79
+      rect:
+        serializedVersion: 2
+        x: 1260
+        y: 1964
+        width: 287
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5065a84db00bd4790800000000000000
+      internalID: -7544180235918748155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_80
+      rect:
+        serializedVersion: 2
+        x: 1805
+        y: 2097
+        width: 66
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44826ec5ad1b425c0800000000000000
+      internalID: -4241069397656590268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_81
+      rect:
+        serializedVersion: 2
+        x: 2779
+        y: 1920
+        width: 239
+        height: 234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfbace800367617d0800000000000000
+      internalID: -2948038957387174917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_82
+      rect:
+        serializedVersion: 2
+        x: 3400
+        y: 2043
+        width: 77
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6909c8946372b9db0800000000000000
+      internalID: -4784187065035353962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_83
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 2102
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9db298e59a01c0fd0800000000000000
+      internalID: -2374504583909528615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_84
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 2070
+        width: 89
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c0042b8a55c39de0800000000000000
+      internalID: -1327500472472043325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_85
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 2070
+        width: 85
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc14127280c076d70800000000000000
+      internalID: 9036204406497952204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_86
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 2015
+        width: 97
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f9350f5b77c06aa0800000000000000
+      internalID: -6169712156808496647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_87
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 1861
+        width: 154
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ac7bb77d9dbdb8b0800000000000000
+      internalID: -5134739516116206431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_88
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 1885
+        width: 306
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4507883d5c32aad0800000000000000
+      internalID: -2692523256136137398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_89
+      rect:
+        serializedVersion: 2
+        x: 2014
+        y: 1981
+        width: 56
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55865c5bccb9cc360800000000000000
+      internalID: 7191294008529086549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_90
+      rect:
+        serializedVersion: 2
+        x: 2647
+        y: 1889
+        width: 132
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65eb91f1f3905f390800000000000000
+      internalID: -7785306214130663850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_91
+      rect:
+        serializedVersion: 2
+        x: 3205
+        y: 1765
+        width: 195
+        height: 300
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3189e88c37058010800000000000000
+      internalID: 1190365633085800762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_92
+      rect:
+        serializedVersion: 2
+        x: 3739
+        y: 1939
+        width: 101
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9004d38573450b590800000000000000
+      internalID: -7660530369476870135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_93
+      rect:
+        serializedVersion: 2
+        x: 2315
+        y: 1987
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af116866d888fe440800000000000000
+      internalID: 4967339054904775162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_94
+      rect:
+        serializedVersion: 2
+        x: 2332
+        y: 1959
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 438958bde98813ce0800000000000000
+      internalID: -1427209391030560716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_95
+      rect:
+        serializedVersion: 2
+        x: 3602
+        y: 1925
+        width: 67
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd63e3392bdc498d0800000000000000
+      internalID: -2840419298105739553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_96
+      rect:
+        serializedVersion: 2
+        x: 3669
+        y: 1925
+        width: 65
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8a0d0f88559f6270800000000000000
+      internalID: 8245973650328324747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_97
+      rect:
+        serializedVersion: 2
+        x: 3858
+        y: 1856
+        width: 196
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0907ae6d7ab0ebc00800000000000000
+      internalID: 918184189523292304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_98
+      rect:
+        serializedVersion: 2
+        x: 1581
+        y: 1738
+        width: 243
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a9e601f9c5939ba0800000000000000
+      internalID: -6083353977082680919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_99
+      rect:
+        serializedVersion: 2
+        x: 1825
+        y: 1729
+        width: 253
+        height: 251
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bc8ac6fafd0b34c0800000000000000
+      internalID: -4306833247116292940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_100
+      rect:
+        serializedVersion: 2
+        x: 2328
+        y: 1966
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b286682d61ff80e0800000000000000
+      internalID: -2265326636412534096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_101
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1861
+        width: 84
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40bf033c14224b140800000000000000
+      internalID: 4734446774116219652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_102
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 1885
+        width: 68
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 461c51cecbce45ab0800000000000000
+      internalID: -5020127388452404892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_103
+      rect:
+        serializedVersion: 2
+        x: 1022
+        y: 1737
+        width: 284
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d68210561ed64820800000000000000
+      internalID: 2902251197300901588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_104
+      rect:
+        serializedVersion: 2
+        x: 1306
+        y: 1855
+        width: 88
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4a94f272c1ed9fd0800000000000000
+      internalID: -2333460806639510965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_105
+      rect:
+        serializedVersion: 2
+        x: 2078
+        y: 1751
+        width: 300
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c299696161218f790800000000000000
+      internalID: -7496221693680641748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_106
+      rect:
+        serializedVersion: 2
+        x: 2378
+        y: 1878
+        width: 73
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82e9d1c4d8cc96c00800000000000000
+      internalID: 894470908249218600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_107
+      rect:
+        serializedVersion: 2
+        x: 3031
+        y: 1764
+        width: 174
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6beabac718d793f0800000000000000
+      internalID: -894008404312659093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_108
+      rect:
+        serializedVersion: 2
+        x: 3400
+        y: 1896
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3906580e67a1e1d80800000000000000
+      internalID: -8278149967185092461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_109
+      rect:
+        serializedVersion: 2
+        x: 3416
+        y: 1883
+        width: 49
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c4f29a87a4a0d6e0800000000000000
+      internalID: -1814769610338929467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_110
+      rect:
+        serializedVersion: 2
+        x: 3481
+        y: 1672
+        width: 258
+        height: 253
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: add542e2323384a80800000000000000
+      internalID: -8482473671961322022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_111
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1569
+        width: 230
+        height: 292
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ec618f3ad69fd850800000000000000
+      internalID: 6404003059256618212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_112
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 1823
+        width: 163
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a2e7d9080b663d90800000000000000
+      internalID: -7118384478743436638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_113
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 1823
+        width: 50
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83c6018e7d5230530800000000000000
+      internalID: 3819938518181899320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_114
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 1824
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad21b20ac6d4a9b80800000000000000
+      internalID: -8387306227085143334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_115
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 1724
+        width: 129
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3228e65a6c6284a0800000000000000
+      internalID: -6592587700536597957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_116
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 1724
+        width: 195
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee79663003635dbc0800000000000000
+      internalID: -3759038734127425554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_117
+      rect:
+        serializedVersion: 2
+        x: 2418
+        y: 1711
+        width: 389
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dedc6735abd5c7e0800000000000000
+      internalID: -1745747777890230573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_118
+      rect:
+        serializedVersion: 2
+        x: 2807
+        y: 1764
+        width: 116
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe8f2e89de69601c0800000000000000
+      internalID: -4537773627312768785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_119
+      rect:
+        serializedVersion: 2
+        x: 3400
+        y: 1765
+        width: 79
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44bc1f5fd79840740800000000000000
+      internalID: 5117366250689907524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_120
+      rect:
+        serializedVersion: 2
+        x: 3739
+        y: 1672
+        width: 349
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1f35ed00e5d39a20800000000000000
+      internalID: 3068030929451958042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_121
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 1657
+        width: 142
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18e16373e1d75dcd0800000000000000
+      internalID: -2533981646597251455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_122
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 1657
+        width: 213
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c5c3141574ecfbf0800000000000000
+      internalID: -289105084559407674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_123
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 1492
+        width: 284
+        height: 245
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac271661ba8f7c3d0800000000000000
+      internalID: -3186304797642755382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_124
+      rect:
+        serializedVersion: 2
+        x: 1505
+        y: 1737
+        width: 76
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c89730c53c4d11890800000000000000
+      internalID: -7488970769812981364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_125
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 1505
+        width: 298
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1f3e2cddd1e646e0800000000000000
+      internalID: -1853545853618340067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_126
+      rect:
+        serializedVersion: 2
+        x: 2350
+        y: 1682
+        width: 68
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc3c887d92a402920800000000000000
+      internalID: 2963450098379965387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_127
+      rect:
+        serializedVersion: 2
+        x: 2822
+        y: 1627
+        width: 108
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eac6518413c4c950800000000000000
+      internalID: 6468509457647586016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_128
+      rect:
+        serializedVersion: 2
+        x: 3102
+        y: 1587
+        width: 379
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0baace102a2a82c60800000000000000
+      internalID: 7793657971865332400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_129
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 1464
+        width: 379
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd39dfe0789743b70800000000000000
+      internalID: 8877854386433135581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_130
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 1464
+        width: 272
+        height: 260
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ff8c6385798a7120800000000000000
+      internalID: 2412391688219430900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_131
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 1567
+        width: 133
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 628be11f0c75d8710800000000000000
+      internalID: 1697109120779204646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_132
+      rect:
+        serializedVersion: 2
+        x: 1826
+        y: 1506
+        width: 310
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3de79d4ef467a570800000000000000
+      internalID: 8477855866934521149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_133
+      rect:
+        serializedVersion: 2
+        x: 2418
+        y: 1506
+        width: 108
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 898afc46475979bd0800000000000000
+      internalID: -2623463930779948904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_134
+      rect:
+        serializedVersion: 2
+        x: 2536
+        y: 1457
+        width: 286
+        height: 254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 025a3c92cbcbebe90800000000000000
+      internalID: -7007956453801351904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_135
+      rect:
+        serializedVersion: 2
+        x: 3493
+        y: 1484
+        width: 379
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7efc2cc22b4d823a0800000000000000
+      internalID: -6689863384738639897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_136
+      rect:
+        serializedVersion: 2
+        x: 3872
+        y: 1616
+        width: 48
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e4adf3efafdfbf40800000000000000
+      internalID: 5746557596085363945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_137
+      rect:
+        serializedVersion: 2
+        x: 3970
+        y: 1616
+        width: 47
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97083d89523864ca0800000000000000
+      internalID: -6032990453315174279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_138
+      rect:
+        serializedVersion: 2
+        x: 4017
+        y: 1616
+        width: 53
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a93aa164b0cda4c40800000000000000
+      internalID: 5497448236138013594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_139
+      rect:
+        serializedVersion: 2
+        x: 4069
+        y: 1617
+        width: 16
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 029dd653d305cb330800000000000000
+      internalID: 3727942815375546656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_140
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1281
+        width: 262
+        height: 288
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1265e0eb007b33a40800000000000000
+      internalID: 5346818396435404321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_141
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 1450
+        width: 93
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e027ddbe3c5a3f200800000000000000
+      internalID: 212695868310909454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_142
+      rect:
+        serializedVersion: 2
+        x: 2136
+        y: 1506
+        width: 68
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b952f3ea4189d79a0800000000000000
+      internalID: -6233659094620756581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_143
+      rect:
+        serializedVersion: 2
+        x: 2890
+        y: 1341
+        width: 175
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ff09739a00a1a800800000000000000
+      internalID: 621954190838140913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_144
+      rect:
+        serializedVersion: 2
+        x: 3019
+        y: 1508
+        width: 83
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8a16575b60843890800000000000000
+      internalID: -7479211882640434547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_145
+      rect:
+        serializedVersion: 2
+        x: 3102
+        y: 1508
+        width: 80
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9109137b02a65c00800000000000000
+      internalID: 889076146511610268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_146
+      rect:
+        serializedVersion: 2
+        x: 3183
+        y: 1337
+        width: 310
+        height: 250
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 344e06875c46b1b00800000000000000
+      internalID: 800344158079345731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_147
+      rect:
+        serializedVersion: 2
+        x: 3885
+        y: 1235
+        width: 204
+        height: 381
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8361ec1d994b5c50800000000000000
+      internalID: 6654993813513266063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_148
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 1245
+        width: 357
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1896b83757fe84d80800000000000000
+      internalID: -8266093828309816959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_149
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 1207
+        width: 222
+        height: 257
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc6f8f1a91abfc850800000000000000
+      internalID: 6399538214771160780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_150
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 1207
+        width: 130
+        height: 257
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f54f96de6247a320800000000000000
+      internalID: 2569095156252755446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_151
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 1450
+        width: 89
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63b70439da2278860800000000000000
+      internalID: 7532027030695607094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_152
+      rect:
+        serializedVersion: 2
+        x: 1334
+        y: 1235
+        width: 313
+        height: 257
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b492b3968779c4e0800000000000000
+      internalID: -1960904742855863117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_153
+      rect:
+        serializedVersion: 2
+        x: 1647
+        y: 1349
+        width: 154
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a44858825ab61d270800000000000000
+      internalID: 8273512347549926474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_154
+      rect:
+        serializedVersion: 2
+        x: 2129
+        y: 1414
+        width: 101
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b849a72d47e2e5180800000000000000
+      internalID: -9124804715723713397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_155
+      rect:
+        serializedVersion: 2
+        x: 2230
+        y: 1252
+        width: 306
+        height: 254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ec2a48d3fab50160800000000000000
+      internalID: 6991199553031122147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_156
+      rect:
+        serializedVersion: 2
+        x: 2574
+        y: 1191
+        width: 316
+        height: 266
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6c2f00cdbd412fa0800000000000000
+      internalID: -5827290965474333590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_157
+      rect:
+        serializedVersion: 2
+        x: 2822
+        y: 1457
+        width: 64
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0839019b3bcb12bf0800000000000000
+      internalID: -350791815868148864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_158
+      rect:
+        serializedVersion: 2
+        x: 3493
+        y: 1416
+        width: 54
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d9d14f147240c8a0800000000000000
+      internalID: -6286952013301163560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_159
+      rect:
+        serializedVersion: 2
+        x: 3564
+        y: 1235
+        width: 321
+        height: 249
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 613507568eca26960800000000000000
+      internalID: 7593822035834327830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_160
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 1234
+        width: 376
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7edede91d3c742fb0800000000000000
+      internalID: -4673473911433859609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_161
+      rect:
+        serializedVersion: 2
+        x: 1828
+        y: 1233
+        width: 108
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec65769bdeccf0ec0800000000000000
+      internalID: -3598432255855864114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_162
+      rect:
+        serializedVersion: 2
+        x: 1939
+        y: 1219
+        width: 157
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2c165d268560e940800000000000000
+      internalID: 5323366386512567339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_163
+      rect:
+        serializedVersion: 2
+        x: 3059
+        y: 1226
+        width: 124
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8215b4c0732cf0f00800000000000000
+      internalID: 1085299576904831272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_164
+      rect:
+        serializedVersion: 2
+        x: 3334
+        y: 960
+        width: 230
+        height: 377
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fc58dc5b359763e0800000000000000
+      internalID: -2060514222305420039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_165
+      rect:
+        serializedVersion: 2
+        x: 3493
+        y: 1337
+        width: 69
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13c5711c80f0892a0800000000000000
+      internalID: -6730613112831517647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_166
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 962
+        width: 264
+        height: 319
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e3dea27ea5403e90800000000000000
+      internalID: -7048056801284140062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_167
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 1196
+        width: 29
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e61d45f371db8820800000000000000
+      internalID: 2921659079246812896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_168
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 1091
+        width: 145
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a32479da38671ae0800000000000000
+      internalID: -1578678542404410456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_169
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 927
+        width: 314
+        height: 299
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a7aaecd994526340800000000000000
+      internalID: 4855536368071911331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_170
+      rect:
+        serializedVersion: 2
+        x: 1443
+        y: 1022
+        width: 192
+        height: 213
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d85fa9d78c4ae9b70800000000000000
+      internalID: 8907738293993141645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_171
+      rect:
+        serializedVersion: 2
+        x: 1635
+        y: 1043
+        width: 179
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fab96cf857ff724b0800000000000000
+      internalID: -5465118742402393169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_172
+      rect:
+        serializedVersion: 2
+        x: 2277
+        y: 1074
+        width: 195
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d3deed197ac75980800000000000000
+      internalID: -8550142745997552683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_173
+      rect:
+        serializedVersion: 2
+        x: 3007
+        y: 949
+        width: 327
+        height: 277
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 198b13a0459bd7690800000000000000
+      internalID: -7602716825332107119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_174
+      rect:
+        serializedVersion: 2
+        x: 3183
+        y: 1226
+        width: 58
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 615a98eba0a7d6590800000000000000
+      internalID: -7679347603031874282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_175
+      rect:
+        serializedVersion: 2
+        x: 3268
+        y: 1226
+        width: 59
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2009b5e156256a940800000000000000
+      internalID: 5307019805157199874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_176
+      rect:
+        serializedVersion: 2
+        x: 3564
+        y: 1140
+        width: 131
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 471ea09569a3c52e0800000000000000
+      internalID: -2135767705867067020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_177
+      rect:
+        serializedVersion: 2
+        x: 3702
+        y: 959
+        width: 315
+        height: 276
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9de461f9ef0154270800000000000000
+      internalID: 8234006179493596889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_178
+      rect:
+        serializedVersion: 2
+        x: 1939
+        y: 965
+        width: 335
+        height: 254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8651980b3131e1f70800000000000000
+      internalID: 9159779667405247848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_179
+      rect:
+        serializedVersion: 2
+        x: 2890
+        y: 1191
+        width: 40
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0387ed677b036340800000000000000
+      internalID: 4855737430808429326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_180
+      rect:
+        serializedVersion: 2
+        x: 4017
+        y: 1215
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 548716e5c6051a180800000000000000
+      internalID: -9105908545196296123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_181
+      rect:
+        serializedVersion: 2
+        x: 4025
+        y: 1183
+        width: 66
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad7a66a53e8a2d530800000000000000
+      internalID: 3878347923547138010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_182
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 1157
+        width: 39
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bd2480549947ab00800000000000000
+      internalID: 839720756882714035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_183
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 1196
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b4bf91101be0b370800000000000000
+      internalID: 8336421364510471351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_184
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 937
+        width: 342
+        height: 270
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3df688ce04075130800000000000000
+      internalID: 3555314892372639034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_185
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 1141
+        width: 25
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f98ad5dadd26fadf0800000000000000
+      internalID: -166805956953528161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_186
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 955
+        width: 231
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13dd7acc27f9b59f0800000000000000
+      internalID: -478613619976184527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_187
+      rect:
+        serializedVersion: 2
+        x: 2574
+        y: 1123
+        width: 45
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6da3cfd4edd94b10800000000000000
+      internalID: 1966346687400357228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_188
+      rect:
+        serializedVersion: 2
+        x: 2628
+        y: 948
+        width: 379
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 207b2376db4a01d20800000000000000
+      internalID: 3247276464721278722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_189
+      rect:
+        serializedVersion: 2
+        x: 4017
+        y: 1077
+        width: 64
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78bb73fb74f4e4130800000000000000
+      internalID: 3552864325611273095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_190
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 1124
+        width: 24
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 030eca64dbf80bbb0800000000000000
+      internalID: -4922276349618626512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_191
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 1073
+        width: 48
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af9b36d14bcc9b8b0800000000000000
+      internalID: -5135848826080085510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_192
+      rect:
+        serializedVersion: 2
+        x: 3564
+        y: 960
+        width: 114
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bea07660b53fa3cb0800000000000000
+      internalID: -4883323273654891797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_193
+      rect:
+        serializedVersion: 2
+        x: 1327
+        y: 934
+        width: 172
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a1cd3d4f92a52240800000000000000
+      internalID: 4766394585720930728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_194
+      rect:
+        serializedVersion: 2
+        x: 2437
+        y: 958
+        width: 137
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a00e44e8e89bcdc30800000000000000
+      internalID: 4385584159075393546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_195
+      rect:
+        serializedVersion: 2
+        x: 2574
+        y: 1080
+        width: 49
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 443d9faa0838ce3f0800000000000000
+      internalID: -870176039341796540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_196
+      rect:
+        serializedVersion: 2
+        x: 2574
+        y: 1028
+        width: 48
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05b42766da5d25630800000000000000
+      internalID: 3914425966863207248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_197
+      rect:
+        serializedVersion: 2
+        x: 4067
+        y: 1074
+        width: 25
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee38baa329448df90800000000000000
+      internalID: -6928712631869275154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_198
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 1018
+        width: 49
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4873ff6c118fc170800000000000000
+      internalID: 8200915405602256973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_199
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 962
+        width: 52
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ca6af4769d0911c0800000000000000
+      internalID: -4532576610112869690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_200
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 992
+        width: 36
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28a22daaa042cbcc0800000000000000
+      internalID: -3694037966116476286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_201
+      rect:
+        serializedVersion: 2
+        x: 1843
+        y: 934
+        width: 96
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f970789d8071b84a0800000000000000
+      internalID: -6590148302949906529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_202
+      rect:
+        serializedVersion: 2
+        x: 2574
+        y: 958
+        width: 52
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af4425c51e8869aa0800000000000000
+      internalID: -6154581339257289478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_203
+      rect:
+        serializedVersion: 2
+        x: 4017
+        y: 959
+        width: 73
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fe1b9b7fc210e340800000000000000
+      internalID: 4890929877665652471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_204
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 745
+        width: 207
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78351e527b9da8ac0800000000000000
+      internalID: -3852027150624271481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_205
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 730
+        width: 215
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54185b9df2b9d1a50800000000000000
+      internalID: 6493516867556442437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_206
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 955
+        width: 34
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ca29ceadacc695b0800000000000000
+      internalID: -5361873260004169024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_207
+      rect:
+        serializedVersion: 2
+        x: 1967
+        y: 757
+        width: 193
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5733fce782a42e70800000000000000
+      internalID: 9089568652620150618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_208
+      rect:
+        serializedVersion: 2
+        x: 2465
+        y: 777
+        width: 163
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a368a59c874b678e0800000000000000
+      internalID: -1695969778791184838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_209
+      rect:
+        serializedVersion: 2
+        x: 3382
+        y: 659
+        width: 218
+        height: 298
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0152bbe01d85b97c0800000000000000
+      internalID: -4063556583853185776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_210
+      rect:
+        serializedVersion: 2
+        x: 3540
+        y: 738
+        width: 162
+        height: 222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea627e27446657b50800000000000000
+      internalID: 6590286073898149550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_211
+      rect:
+        serializedVersion: 2
+        x: 3730
+        y: 657
+        width: 321
+        height: 302
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38f1f0dc210580be0800000000000000
+      internalID: -1510869633302847613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_212
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 659
+        width: 294
+        height: 278
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed1e4d351bc21c4f0800000000000000
+      internalID: -810317317822684706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_213
+      rect:
+        serializedVersion: 2
+        x: 1013
+        y: 668
+        width: 363
+        height: 259
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: accc8f1e558a59a70800000000000000
+      internalID: 8833151330973961418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_214
+      rect:
+        serializedVersion: 2
+        x: 1376
+        y: 669
+        width: 228
+        height: 254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b4bbeb2c7f49f230800000000000000
+      internalID: 3673054365828756659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_215
+      rect:
+        serializedVersion: 2
+        x: 1614
+        y: 663
+        width: 353
+        height: 271
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 413f3129c1d8421b0800000000000000
+      internalID: -5682261675985341676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_216
+      rect:
+        serializedVersion: 2
+        x: 2311
+        y: 650
+        width: 212
+        height: 264
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31fcb3c79d73a0cb0800000000000000
+      internalID: -4897040237580267757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_217
+      rect:
+        serializedVersion: 2
+        x: 2628
+        y: 888
+        width: 97
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dbe575989c719110800000000000000
+      internalID: 1265929965052226517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_218
+      rect:
+        serializedVersion: 2
+        x: 2842
+        y: 721
+        width: 207
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afe1b728cd08712e0800000000000000
+      internalID: -2155112212103225606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_219
+      rect:
+        serializedVersion: 2
+        x: 3049
+        y: 658
+        width: 333
+        height: 291
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2162ad9a85fabcfb0800000000000000
+      internalID: -4626411396851423726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_220
+      rect:
+        serializedVersion: 2
+        x: 4051
+        y: 911
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07b6f54987e6d0900800000000000000
+      internalID: 652298985203002224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_221
+      rect:
+        serializedVersion: 2
+        x: 4051
+        y: 866
+        width: 37
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd72d67d77b2bd6f0800000000000000
+      internalID: -658885126764288035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_222
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 659
+        width: 99
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aed05967ef27b54c0800000000000000
+      internalID: -4297714982158266902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_223
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 652
+        width: 99
+        height: 240
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e96eaa1e47d6ecd10800000000000000
+      internalID: 2147774421072012958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_224
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 713
+        width: 51
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c6138c8eee51f120800000000000000
+      internalID: 2445840451291518662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_225
+      rect:
+        serializedVersion: 2
+        x: 2180
+        y: 662
+        width: 97
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1288c4e8931a7a040800000000000000
+      internalID: 4658869608110655521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_226
+      rect:
+        serializedVersion: 2
+        x: 2628
+        y: 769
+        width: 84
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec2b2250c4a0c3870800000000000000
+      internalID: 8663811104773944014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_227
+      rect:
+        serializedVersion: 2
+        x: 4051
+        y: 826
+        width: 42
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bd6e89300c9d0f20800000000000000
+      internalID: 3390537619259420083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_228
+      rect:
+        serializedVersion: 2
+        x: 4051
+        y: 782
+        width: 42
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f6ccb4ee2c5ed040800000000000000
+      internalID: 4674274819732981491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_229
+      rect:
+        serializedVersion: 2
+        x: 2628
+        y: 650
+        width: 87
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66ac69b5d9b4ee900800000000000000
+      internalID: 715592530017045094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_230
+      rect:
+        serializedVersion: 2
+        x: 2726
+        y: 644
+        width: 186
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33e85be59822224d0800000000000000
+      internalID: -3160926015065846221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_231
+      rect:
+        serializedVersion: 2
+        x: 4051
+        y: 735
+        width: 41
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb6f3aa6a8e235f70800000000000000
+      internalID: 9174728037913327295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_232
+      rect:
+        serializedVersion: 2
+        x: 4051
+        y: 657
+        width: 41
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47fe91c62ac435010800000000000000
+      internalID: 1176368188155883380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_233
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 348
+        width: 345
+        height: 311
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7664c2cd9916f0d0800000000000000
+      internalID: -3389493504181508486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_234
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 349
+        width: 338
+        height: 303
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22bbaeb45a610b860800000000000000
+      internalID: 7543554275044670242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_235
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 346
+        width: 344
+        height: 314
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e64333e9327f906c0800000000000000
+      internalID: -4176535447059352466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_236
+      rect:
+        serializedVersion: 2
+        x: 1271
+        y: 345
+        width: 343
+        height: 324
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70a8eb57c9057f970800000000000000
+      internalID: 8788581830757353991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_237
+      rect:
+        serializedVersion: 2
+        x: 1614
+        y: 345
+        width: 348
+        height: 318
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c0aab108ae674fc0800000000000000
+      internalID: -3510715716649443135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_238
+      rect:
+        serializedVersion: 2
+        x: 1962
+        y: 345
+        width: 349
+        height: 317
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77c5cc3673a528ad0800000000000000
+      internalID: -2701497632524837769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_239
+      rect:
+        serializedVersion: 2
+        x: 2311
+        y: 637
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a314d2196b5558310800000000000000
+      internalID: 1406624701231219002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_240
+      rect:
+        serializedVersion: 2
+        x: 2376
+        y: 331
+        width: 350
+        height: 319
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15054f06de5a215e0800000000000000
+      internalID: -1940306050490806191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_241
+      rect:
+        serializedVersion: 2
+        x: 2726
+        y: 351
+        width: 339
+        height: 293
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0becb4dfeb7cafa0800000000000000
+      internalID: -5788115151081379060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_242
+      rect:
+        serializedVersion: 2
+        x: 3065
+        y: 352
+        width: 322
+        height: 306
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e93df6644aa6e2860800000000000000
+      internalID: 7507054882662110110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_243
+      rect:
+        serializedVersion: 2
+        x: 3404
+        y: 414
+        width: 223
+        height: 245
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 262c4bcd253715480800000000000000
+      internalID: -8912215387862154654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_244
+      rect:
+        serializedVersion: 2
+        x: 3733
+        y: 348
+        width: 335
+        height: 309
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 555024ec194bab3c0800000000000000
+      internalID: -4342960352321731243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_245
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 349
+        width: 214
+        height: 281
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 688b77706cd667f40800000000000000
+      internalID: 5725884673544403078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_246
+      rect:
+        serializedVersion: 2
+        x: 2311
+        y: 451
+        width: 63
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ff3e9d75cc4ebd80800000000000000
+      internalID: -8233058657686896652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_247
+      rect:
+        serializedVersion: 2
+        x: 2329
+        y: 553
+        width: 43
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9afeeab3b9bfc08f0800000000000000
+      internalID: -572806408443072599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_248
+      rect:
+        serializedVersion: 2
+        x: 3621
+        y: 349
+        width: 109
+        height: 266
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39225834e7aaf8540800000000000000
+      internalID: 5012412369562051219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_249
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 1
+        width: 372
+        height: 347
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6be16835b04b9e40800000000000000
+      internalID: 5664192103427730282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_250
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 1
+        width: 369
+        height: 348
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 596701341dbbf1a90800000000000000
+      internalID: -7340942360142907755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_251
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 1
+        width: 369
+        height: 345
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0422f4dcad6da9430800000000000000
+      internalID: 3790578271621423680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_252
+      rect:
+        serializedVersion: 2
+        x: 1271
+        y: 1
+        width: 369
+        height: 344
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23c32470006bf64a0800000000000000
+      internalID: -6597854817836450766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_253
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 1
+        width: 368
+        height: 344
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a0da9a8d321d16c0800000000000000
+      internalID: -4171157624347504478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_254
+      rect:
+        serializedVersion: 2
+        x: 2008
+        y: 1
+        width: 368
+        height: 344
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b05510d8c1a4c6a0800000000000000
+      internalID: -6429836484121636687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_255
+      rect:
+        serializedVersion: 2
+        x: 2311
+        y: 345
+        width: 62
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bbc836202cb68710800000000000000
+      internalID: 1695249156017802167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_256
+      rect:
+        serializedVersion: 2
+        x: 2743
+        y: 1
+        width: 331
+        height: 350
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ec9e9e284e598a70800000000000000
+      internalID: 8829692208549371110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_257
+      rect:
+        serializedVersion: 2
+        x: 3074
+        y: 1
+        width: 330
+        height: 351
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da7d1ed059a83afa0800000000000000
+      internalID: -5790632323080661075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_258
+      rect:
+        serializedVersion: 2
+        x: 3404
+        y: 1
+        width: 329
+        height: 348
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45ad412b8350f60f0800000000000000
+      internalID: -1121672041127945644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_259
+      rect:
+        serializedVersion: 2
+        x: 3733
+        y: 1
+        width: 329
+        height: 347
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65149a24ac94ef820800000000000000
+      internalID: 2953879538652234070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_260
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 279
+        width: 90
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 828f8d1b2c09c5ff0800000000000000
+      internalID: -46002730298705880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_261
+      rect:
+        serializedVersion: 2
+        x: 2376
+        y: 1
+        width: 367
+        height: 330
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab9f7d44739e52fd0800000000000000
+      internalID: -2367229605525849670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_262
+      rect:
+        serializedVersion: 2
+        x: 4062
+        y: 119
+        width: 20
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08fceab26085e6d80800000000000000
+      internalID: -8255564283397615744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_263
+      rect:
+        serializedVersion: 2
+        x: 4062
+        y: 100
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7c26058b64f31940800000000000000
+      internalID: 5265821131956694142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_264
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 25
+        width: 123
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50a1ee176a0b0a4a0800000000000000
+      internalID: -6584068426293175803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_265
+      rect:
+        serializedVersion: 2
+        x: 4062
+        y: 70
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 591dcc1be470735b0800000000000000
+      internalID: -5388830394553675371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_266
+      rect:
+        serializedVersion: 2
+        x: 4076
+        y: 100
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24a6f8887fb7a8ba0800000000000000
+      internalID: -6085915643359565246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_267
+      rect:
+        serializedVersion: 2
+        x: 4062
+        y: 40
+        width: 23
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2fa87b7e8d43caa0800000000000000
+      internalID: -6141980192451023058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_268
+      rect:
+        serializedVersion: 2
+        x: 4062
+        y: 1
+        width: 24
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 408f8e64807de5690800000000000000
+      internalID: -7611409889660176380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_269
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 1
+        width: 29
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b2d89767a40af2a0800000000000000
+      internalID: -6703039978343443792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_270
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 1
+        width: 30
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70bb5e731755a00e0800000000000000
+      internalID: -2302934314689119481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: roman_empire_symbols_271
+      rect:
+        serializedVersion: 2
+        x: 4086
+        y: 1
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ea4a180719d23900800000000000000
+      internalID: 662830788120300260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      roman_empire_symbols_0: 7588462996024856364
+      roman_empire_symbols_1: -1170400901712290156
+      roman_empire_symbols_10: -4848100579948698787
+      roman_empire_symbols_100: -2265326636412534096
+      roman_empire_symbols_101: 4734446774116219652
+      roman_empire_symbols_102: -5020127388452404892
+      roman_empire_symbols_103: 2902251197300901588
+      roman_empire_symbols_104: -2333460806639510965
+      roman_empire_symbols_105: -7496221693680641748
+      roman_empire_symbols_106: 894470908249218600
+      roman_empire_symbols_107: -894008404312659093
+      roman_empire_symbols_108: -8278149967185092461
+      roman_empire_symbols_109: -1814769610338929467
+      roman_empire_symbols_11: -4597536481771391958
+      roman_empire_symbols_110: -8482473671961322022
+      roman_empire_symbols_111: 6404003059256618212
+      roman_empire_symbols_112: -7118384478743436638
+      roman_empire_symbols_113: 3819938518181899320
+      roman_empire_symbols_114: -8387306227085143334
+      roman_empire_symbols_115: -6592587700536597957
+      roman_empire_symbols_116: -3759038734127425554
+      roman_empire_symbols_117: -1745747777890230573
+      roman_empire_symbols_118: -4537773627312768785
+      roman_empire_symbols_119: 5117366250689907524
+      roman_empire_symbols_12: 2399433051031243068
+      roman_empire_symbols_120: 3068030929451958042
+      roman_empire_symbols_121: -2533981646597251455
+      roman_empire_symbols_122: -289105084559407674
+      roman_empire_symbols_123: -3186304797642755382
+      roman_empire_symbols_124: -7488970769812981364
+      roman_empire_symbols_125: -1853545853618340067
+      roman_empire_symbols_126: 2963450098379965387
+      roman_empire_symbols_127: 6468509457647586016
+      roman_empire_symbols_128: 7793657971865332400
+      roman_empire_symbols_129: 8877854386433135581
+      roman_empire_symbols_13: -9046215506777495645
+      roman_empire_symbols_130: 2412391688219430900
+      roman_empire_symbols_131: 1697109120779204646
+      roman_empire_symbols_132: 8477855866934521149
+      roman_empire_symbols_133: -2623463930779948904
+      roman_empire_symbols_134: -7007956453801351904
+      roman_empire_symbols_135: -6689863384738639897
+      roman_empire_symbols_136: 5746557596085363945
+      roman_empire_symbols_137: -6032990453315174279
+      roman_empire_symbols_138: 5497448236138013594
+      roman_empire_symbols_139: 3727942815375546656
+      roman_empire_symbols_14: -2940804789951059737
+      roman_empire_symbols_140: 5346818396435404321
+      roman_empire_symbols_141: 212695868310909454
+      roman_empire_symbols_142: -6233659094620756581
+      roman_empire_symbols_143: 621954190838140913
+      roman_empire_symbols_144: -7479211882640434547
+      roman_empire_symbols_145: 889076146511610268
+      roman_empire_symbols_146: 800344158079345731
+      roman_empire_symbols_147: 6654993813513266063
+      roman_empire_symbols_148: -8266093828309816959
+      roman_empire_symbols_149: 6399538214771160780
+      roman_empire_symbols_15: 4866923003131506106
+      roman_empire_symbols_150: 2569095156252755446
+      roman_empire_symbols_151: 7532027030695607094
+      roman_empire_symbols_152: -1960904742855863117
+      roman_empire_symbols_153: 8273512347549926474
+      roman_empire_symbols_154: -9124804715723713397
+      roman_empire_symbols_155: 6991199553031122147
+      roman_empire_symbols_156: -5827290965474333590
+      roman_empire_symbols_157: -350791815868148864
+      roman_empire_symbols_158: -6286952013301163560
+      roman_empire_symbols_159: 7593822035834327830
+      roman_empire_symbols_16: -3399350478554732852
+      roman_empire_symbols_160: -4673473911433859609
+      roman_empire_symbols_161: -3598432255855864114
+      roman_empire_symbols_162: 5323366386512567339
+      roman_empire_symbols_163: 1085299576904831272
+      roman_empire_symbols_164: -2060514222305420039
+      roman_empire_symbols_165: -6730613112831517647
+      roman_empire_symbols_166: -7048056801284140062
+      roman_empire_symbols_167: 2921659079246812896
+      roman_empire_symbols_168: -1578678542404410456
+      roman_empire_symbols_169: 4855536368071911331
+      roman_empire_symbols_17: -6680131251323974192
+      roman_empire_symbols_170: 8907738293993141645
+      roman_empire_symbols_171: -5465118742402393169
+      roman_empire_symbols_172: -8550142745997552683
+      roman_empire_symbols_173: -7602716825332107119
+      roman_empire_symbols_174: -7679347603031874282
+      roman_empire_symbols_175: 5307019805157199874
+      roman_empire_symbols_176: -2135767705867067020
+      roman_empire_symbols_177: 8234006179493596889
+      roman_empire_symbols_178: 9159779667405247848
+      roman_empire_symbols_179: 4855737430808429326
+      roman_empire_symbols_18: -1110884737240784327
+      roman_empire_symbols_180: -9105908545196296123
+      roman_empire_symbols_181: 3878347923547138010
+      roman_empire_symbols_182: 839720756882714035
+      roman_empire_symbols_183: 8336421364510471351
+      roman_empire_symbols_184: 3555314892372639034
+      roman_empire_symbols_185: -166805956953528161
+      roman_empire_symbols_186: -478613619976184527
+      roman_empire_symbols_187: 1966346687400357228
+      roman_empire_symbols_188: 3247276464721278722
+      roman_empire_symbols_189: 3552864325611273095
+      roman_empire_symbols_19: -614362120448468101
+      roman_empire_symbols_190: -4922276349618626512
+      roman_empire_symbols_191: -5135848826080085510
+      roman_empire_symbols_192: -4883323273654891797
+      roman_empire_symbols_193: 4766394585720930728
+      roman_empire_symbols_194: 4385584159075393546
+      roman_empire_symbols_195: -870176039341796540
+      roman_empire_symbols_196: 3914425966863207248
+      roman_empire_symbols_197: -6928712631869275154
+      roman_empire_symbols_198: 8200915405602256973
+      roman_empire_symbols_199: -4532576610112869690
+      roman_empire_symbols_2: -7913170001101381078
+      roman_empire_symbols_20: -4525412830467725086
+      roman_empire_symbols_200: -3694037966116476286
+      roman_empire_symbols_201: -6590148302949906529
+      roman_empire_symbols_202: -6154581339257289478
+      roman_empire_symbols_203: 4890929877665652471
+      roman_empire_symbols_204: -3852027150624271481
+      roman_empire_symbols_205: 6493516867556442437
+      roman_empire_symbols_206: -5361873260004169024
+      roman_empire_symbols_207: 9089568652620150618
+      roman_empire_symbols_208: -1695969778791184838
+      roman_empire_symbols_209: -4063556583853185776
+      roman_empire_symbols_21: -4220234053682451766
+      roman_empire_symbols_210: 6590286073898149550
+      roman_empire_symbols_211: -1510869633302847613
+      roman_empire_symbols_212: -810317317822684706
+      roman_empire_symbols_213: 8833151330973961418
+      roman_empire_symbols_214: 3673054365828756659
+      roman_empire_symbols_215: -5682261675985341676
+      roman_empire_symbols_216: -4897040237580267757
+      roman_empire_symbols_217: 1265929965052226517
+      roman_empire_symbols_218: -2155112212103225606
+      roman_empire_symbols_219: -4626411396851423726
+      roman_empire_symbols_22: -6773509644787318128
+      roman_empire_symbols_220: 652298985203002224
+      roman_empire_symbols_221: -658885126764288035
+      roman_empire_symbols_222: -4297714982158266902
+      roman_empire_symbols_223: 2147774421072012958
+      roman_empire_symbols_224: 2445840451291518662
+      roman_empire_symbols_225: 4658869608110655521
+      roman_empire_symbols_226: 8663811104773944014
+      roman_empire_symbols_227: 3390537619259420083
+      roman_empire_symbols_228: 4674274819732981491
+      roman_empire_symbols_229: 715592530017045094
+      roman_empire_symbols_23: 7436805776686796144
+      roman_empire_symbols_230: -3160926015065846221
+      roman_empire_symbols_231: 9174728037913327295
+      roman_empire_symbols_232: 1176368188155883380
+      roman_empire_symbols_233: -3389493504181508486
+      roman_empire_symbols_234: 7543554275044670242
+      roman_empire_symbols_235: -4176535447059352466
+      roman_empire_symbols_236: 8788581830757353991
+      roman_empire_symbols_237: -3510715716649443135
+      roman_empire_symbols_238: -2701497632524837769
+      roman_empire_symbols_239: 1406624701231219002
+      roman_empire_symbols_24: 3703945005144302853
+      roman_empire_symbols_240: -1940306050490806191
+      roman_empire_symbols_241: -5788115151081379060
+      roman_empire_symbols_242: 7507054882662110110
+      roman_empire_symbols_243: -8912215387862154654
+      roman_empire_symbols_244: -4342960352321731243
+      roman_empire_symbols_245: 5725884673544403078
+      roman_empire_symbols_246: -8233058657686896652
+      roman_empire_symbols_247: -572806408443072599
+      roman_empire_symbols_248: 5012412369562051219
+      roman_empire_symbols_249: 5664192103427730282
+      roman_empire_symbols_25: 2432798853572349343
+      roman_empire_symbols_250: -7340942360142907755
+      roman_empire_symbols_251: 3790578271621423680
+      roman_empire_symbols_252: -6597854817836450766
+      roman_empire_symbols_253: -4171157624347504478
+      roman_empire_symbols_254: -6429836484121636687
+      roman_empire_symbols_255: 1695249156017802167
+      roman_empire_symbols_256: 8829692208549371110
+      roman_empire_symbols_257: -5790632323080661075
+      roman_empire_symbols_258: -1121672041127945644
+      roman_empire_symbols_259: 2953879538652234070
+      roman_empire_symbols_26: -4661756027363862274
+      roman_empire_symbols_260: -46002730298705880
+      roman_empire_symbols_261: -2367229605525849670
+      roman_empire_symbols_262: -8255564283397615744
+      roman_empire_symbols_263: 5265821131956694142
+      roman_empire_symbols_264: -6584068426293175803
+      roman_empire_symbols_265: -5388830394553675371
+      roman_empire_symbols_266: -6085915643359565246
+      roman_empire_symbols_267: -6141980192451023058
+      roman_empire_symbols_268: -7611409889660176380
+      roman_empire_symbols_269: -6703039978343443792
+      roman_empire_symbols_27: -4564280650942158399
+      roman_empire_symbols_270: -2302934314689119481
+      roman_empire_symbols_271: 662830788120300260
+      roman_empire_symbols_28: 1280157176429919568
+      roman_empire_symbols_29: -4684650324502271009
+      roman_empire_symbols_3: -9155231541960967473
+      roman_empire_symbols_30: -3014237218984242540
+      roman_empire_symbols_31: 1322118349755616707
+      roman_empire_symbols_32: -8603484931103093959
+      roman_empire_symbols_33: -8303693141809717163
+      roman_empire_symbols_34: 7402653969342419343
+      roman_empire_symbols_35: -4989055767895610082
+      roman_empire_symbols_36: 7876510043397451929
+      roman_empire_symbols_37: 540453237336032272
+      roman_empire_symbols_38: -3271918320872372542
+      roman_empire_symbols_39: 2514915279411751330
+      roman_empire_symbols_4: -4173679404556372130
+      roman_empire_symbols_40: 7098738610535370419
+      roman_empire_symbols_41: -2648157433586427167
+      roman_empire_symbols_42: -5201625670244612222
+      roman_empire_symbols_43: -6466763152540542166
+      roman_empire_symbols_44: -1654135032981535071
+      roman_empire_symbols_45: 3496878739722800181
+      roman_empire_symbols_46: 6940315875926647682
+      roman_empire_symbols_47: -4393112555111020033
+      roman_empire_symbols_48: 1930080093323944869
+      roman_empire_symbols_49: -238270624262315463
+      roman_empire_symbols_5: 7345558080776138336
+      roman_empire_symbols_50: -1431200629684870488
+      roman_empire_symbols_51: 170826497408733383
+      roman_empire_symbols_52: 25811018924620273
+      roman_empire_symbols_53: 8239289690721226927
+      roman_empire_symbols_54: 1944730787898781347
+      roman_empire_symbols_55: -1438462483473199625
+      roman_empire_symbols_56: 8652419673879270019
+      roman_empire_symbols_57: -3121917969761787934
+      roman_empire_symbols_58: -1937793243894388413
+      roman_empire_symbols_59: 5246264215188856622
+      roman_empire_symbols_6: -5683276545707934590
+      roman_empire_symbols_60: 8637805893211937035
+      roman_empire_symbols_61: 4366990597850867718
+      roman_empire_symbols_62: 4667510495779316817
+      roman_empire_symbols_63: 5581632770432749277
+      roman_empire_symbols_64: 6409253241685722169
+      roman_empire_symbols_65: 3730933802173413086
+      roman_empire_symbols_66: -7279222426710708967
+      roman_empire_symbols_67: -4816039960590891632
+      roman_empire_symbols_68: 5300281456403571213
+      roman_empire_symbols_69: -7903423106160138135
+      roman_empire_symbols_7: -2033862057406967378
+      roman_empire_symbols_70: 1767457911325423732
+      roman_empire_symbols_71: -1703921527124799568
+      roman_empire_symbols_72: 3872784512360122175
+      roman_empire_symbols_73: -7382700572920966094
+      roman_empire_symbols_74: -5823906963346822498
+      roman_empire_symbols_75: 6692235841626753430
+      roman_empire_symbols_76: -1187299764920127324
+      roman_empire_symbols_77: 5499175739507016597
+      roman_empire_symbols_78: -2270007692066551647
+      roman_empire_symbols_79: -7544180235918748155
+      roman_empire_symbols_8: -9009729277489146278
+      roman_empire_symbols_80: -4241069397656590268
+      roman_empire_symbols_81: -2948038957387174917
+      roman_empire_symbols_82: -4784187065035353962
+      roman_empire_symbols_83: -2374504583909528615
+      roman_empire_symbols_84: -1327500472472043325
+      roman_empire_symbols_85: 9036204406497952204
+      roman_empire_symbols_86: -6169712156808496647
+      roman_empire_symbols_87: -5134739516116206431
+      roman_empire_symbols_88: -2692523256136137398
+      roman_empire_symbols_89: 7191294008529086549
+      roman_empire_symbols_9: 6038670439430349558
+      roman_empire_symbols_90: -7785306214130663850
+      roman_empire_symbols_91: 1190365633085800762
+      roman_empire_symbols_92: -7660530369476870135
+      roman_empire_symbols_93: 4967339054904775162
+      roman_empire_symbols_94: -1427209391030560716
+      roman_empire_symbols_95: -2840419298105739553
+      roman_empire_symbols_96: 8245973650328324747
+      roman_empire_symbols_97: 918184189523292304
+      roman_empire_symbols_98: -6083353977082680919
+      roman_empire_symbols_99: -4306833247116292940
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

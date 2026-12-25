@@ -1,0 +1,858 @@
+fileFormatVersion: 2
+guid: 9f0001c0d4c296949b20d20df9601662
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3902853391452434708
+    second: Lion_Emblem_0
+  - first:
+      213: -999204914669469485
+    second: Lion_Emblem_1
+  - first:
+      213: -6284482928890949260
+    second: Lion_Emblem_2
+  - first:
+      213: 6156697868635025209
+    second: Lion_Emblem_3
+  - first:
+      213: -1902128624994095381
+    second: Lion_Emblem_4
+  - first:
+      213: 2429672088530877728
+    second: Lion_Emblem_5
+  - first:
+      213: -8654715003929810643
+    second: Lion_Emblem_6
+  - first:
+      213: -6468914422526264398
+    second: Lion_Emblem_7
+  - first:
+      213: 5390957385074099303
+    second: Lion_Emblem_8
+  - first:
+      213: -307230851797968346
+    second: Lion_Emblem_9
+  - first:
+      213: -8891329221672076920
+    second: Lion_Emblem_10
+  - first:
+      213: -8284189769873108645
+    second: Lion_Emblem_11
+  - first:
+      213: -8758182184469121430
+    second: Lion_Emblem_12
+  - first:
+      213: -1614976923915877540
+    second: Lion_Emblem_13
+  - first:
+      213: -4441075603308095454
+    second: Lion_Emblem_14
+  - first:
+      213: -5484011987402281350
+    second: Lion_Emblem_15
+  - first:
+      213: -3254938254980980351
+    second: Lion_Emblem_16
+  - first:
+      213: 922018159162741603
+    second: Lion_Emblem_17
+  - first:
+      213: -3732852599312636591
+    second: Lion_Emblem_18
+  - first:
+      213: -3869358612632152672
+    second: Lion_Emblem_19
+  - first:
+      213: -3115795953570139945
+    second: Lion_Emblem_20
+  - first:
+      213: -4090613055513061043
+    second: Lion_Emblem_21
+  - first:
+      213: -2659436768663972817
+    second: Lion_Emblem_22
+  - first:
+      213: -5130931165280885091
+    second: Lion_Emblem_23
+  - first:
+      213: 787910825446676686
+    second: Lion_Emblem_24
+  - first:
+      213: 959423113855024356
+    second: Lion_Emblem_25
+  - first:
+      213: 2271277610609068930
+    second: Lion_Emblem_26
+  - first:
+      213: -8118133216717849858
+    second: Lion_Emblem_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Lion_Emblem_0
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 128
+        width: 938
+        height: 739
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41173f73b78b92630800000000000000
+      internalID: 3902853391452434708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lion_Emblem_1
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 858
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d04d439c6c1222f0800000000000000
+      internalID: -999204914669469485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lion_Emblem_2
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 866
+        width: 13
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 471d272a21809c8a0800000000000000
+      internalID: -6284482928890949260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lion_Emblem_3
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 832
+        width: 41
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93f2569871cf07550800000000000000
+      internalID: 6156697868635025209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lion_Emblem_4
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 851
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beeef1ee7184a95e0800000000000000
+      internalID: -1902128624994095381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lion_Emblem_5
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 827
+        width: 34
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02d709d34ede7b120800000000000000
+      internalID: 2429672088530877728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lion_Emblem_6
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 833
+        width: 31
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d29258efe8644e780800000000000000
+      internalID: -8654715003929810643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lion_Emblem_7
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 850
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bbbbe24b9cc936a0800000000000000
+      internalID: -6468914422526264398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lion_Emblem_8
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 844
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7644c90ed2780da40800000000000000
+      internalID: 5390957385074099303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lion_Emblem_9
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 847
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62a9a860b2f7cbbf0800000000000000
+      internalID: -307230851797968346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lion_Emblem_10
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 828
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8897f216e27ab9480800000000000000
+      internalID: -8891329221672076920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lion_Emblem_11
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 839
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b51d9cabb45a80d80800000000000000
+      internalID: -8284189769873108645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lion_Emblem_12
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 839
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a663090c4bfa47680800000000000000
+      internalID: -8758182184469121430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lion_Emblem_13
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 825
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c538a815b037699e0800000000000000
+      internalID: -1614976923915877540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lion_Emblem_14
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 843
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 228da24c4412e52c0800000000000000
+      internalID: -4441075603308095454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lion_Emblem_15
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 835
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7e27ea2720e4e3b0800000000000000
+      internalID: -5484011987402281350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lion_Emblem_16
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 842
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 181670a07e224d2d0800000000000000
+      internalID: -3254938254980980351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lion_Emblem_17
+      rect:
+        serializedVersion: 2
+        x: 821
+        y: 839
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 363da5571aaabcc00800000000000000
+      internalID: 922018159162741603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lion_Emblem_18
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 839
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 155a313a65e323cc0800000000000000
+      internalID: -3732852599312636591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lion_Emblem_19
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 825
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a55671b7d64d4ac0800000000000000
+      internalID: -3869358612632152672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lion_Emblem_20
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 777
+        width: 51
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d03ad2a61872c4d0800000000000000
+      internalID: -3115795953570139945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lion_Emblem_21
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 820
+        width: 16
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d49919859193b37c0800000000000000
+      internalID: -4090613055513061043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lion_Emblem_22
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 825
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f24db256958c71bd0800000000000000
+      internalID: -2659436768663972817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lion_Emblem_23
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 779
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d96a37e3a454bc8b0800000000000000
+      internalID: -5130931165280885091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lion_Emblem_24
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 765
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec81f61a8b83fea00800000000000000
+      internalID: 787910825446676686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lion_Emblem_25
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 653
+        width: 29
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ecb0a22d3e805d00800000000000000
+      internalID: 959423113855024356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lion_Emblem_26
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 152
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28bc6aef3f2358f10800000000000000
+      internalID: 2271277610609068930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lion_Emblem_27
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 153
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efabb32e9d8965f80800000000000000
+      internalID: -8118133216717849858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Lion_Emblem_0: 3902853391452434708
+      Lion_Emblem_1: -999204914669469485
+      Lion_Emblem_10: -8891329221672076920
+      Lion_Emblem_11: -8284189769873108645
+      Lion_Emblem_12: -8758182184469121430
+      Lion_Emblem_13: -1614976923915877540
+      Lion_Emblem_14: -4441075603308095454
+      Lion_Emblem_15: -5484011987402281350
+      Lion_Emblem_16: -3254938254980980351
+      Lion_Emblem_17: 922018159162741603
+      Lion_Emblem_18: -3732852599312636591
+      Lion_Emblem_19: -3869358612632152672
+      Lion_Emblem_2: -6284482928890949260
+      Lion_Emblem_20: -3115795953570139945
+      Lion_Emblem_21: -4090613055513061043
+      Lion_Emblem_22: -2659436768663972817
+      Lion_Emblem_23: -5130931165280885091
+      Lion_Emblem_24: 787910825446676686
+      Lion_Emblem_25: 959423113855024356
+      Lion_Emblem_26: 2271277610609068930
+      Lion_Emblem_27: -8118133216717849858
+      Lion_Emblem_3: 6156697868635025209
+      Lion_Emblem_4: -1902128624994095381
+      Lion_Emblem_5: 2429672088530877728
+      Lion_Emblem_6: -8654715003929810643
+      Lion_Emblem_7: -6468914422526264398
+      Lion_Emblem_8: 5390957385074099303
+      Lion_Emblem_9: -307230851797968346
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

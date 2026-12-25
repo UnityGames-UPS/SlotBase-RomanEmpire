@@ -20,8 +20,15 @@ public class OCController : MonoBehaviour
     [Header("Background Toggle Settings")]
     [SerializeField] private GameObject landscapeBackground;
     [SerializeField] private GameObject portraitBackground;
+    [SerializeField] private GameObject freeSpinsLandscapeBackground;
+    [SerializeField] private GameObject freeSpinsPortraitBackground;
     [SerializeField] private GameObject wheelLandscapeBackground;
     [SerializeField] private GameObject wheelPortraitBackground;
+
+    [Header("Free Spins Visual Switching")]
+    [SerializeField] private Image slotObjectImage;
+    [SerializeField] private GameObject freeSpinsFrame;
+    [SerializeField] private GameObject curtains;
 
     [Header("Canvas Scaler Resolutions")]
     [SerializeField] private Vector2 landscapeReferenceResolution = new Vector2(1920f, 1080f);
@@ -57,9 +64,17 @@ public class OCController : MonoBehaviour
     [SerializeField] private float transitionDuration = 0.2f;
 
     private List<Tween> activeTweens = new List<Tween>();
+    private bool isFreeSpinsBackgroundActive;
+    private Vector2 savedLandscapeLogoPosition;
+    private Vector3 savedLandscapeLogoScale;
 
     private void Awake()
     {
+        if (gameLogo != null)
+        {
+            savedLandscapeLogoPosition = gameLogo.anchoredPosition;
+            savedLandscapeLogoScale = gameLogo.localScale;
+        }
         if (orientationChange == null)
         {
             orientationChange = GetComponent<OrientationChange>();
@@ -109,14 +124,7 @@ public class OCController : MonoBehaviour
         }
 
         // 2. Toggle Landscape vs Portrait Background Objects
-        if (landscapeBackground != null)
-        {
-            landscapeBackground.SetActive(!isMobilePortrait);
-        }
-        if (portraitBackground != null)
-        {
-            portraitBackground.SetActive(isMobilePortrait);
-        }
+        ApplyBackgroundVisibility(isMobilePortrait);
 
         // Toggle Wheel Landscape vs Portrait Background Objects
         if (wheelLandscapeBackground != null)
@@ -201,24 +209,24 @@ public class OCController : MonoBehaviour
         {
             Vector3 targetScale = isMobilePortrait
                 ? portraitGameLogoScale
-                : landscapeGameLogoScale;
+                : savedLandscapeLogoScale;
             Vector2 targetPosition = isMobilePortrait
                 ? portraitGameLogoPosition
-                : landscapeGameLogoPosition;
+                : savedLandscapeLogoPosition;
 
             if (transitionDuration > 0)
             {
-                activeTweens.Add(
-                    gameLogo.DOScale(targetScale, transitionDuration)
-                        .SetEase(Ease.OutCubic));
-                activeTweens.Add(
-                    gameLogo.DOAnchorPos(targetPosition, transitionDuration)
-                        .SetEase(Ease.OutCubic));
+                if ((gameLogo.localScale - targetScale).sqrMagnitude > 0.000001f)
+                    activeTweens.Add(gameLogo.DOScale(targetScale, transitionDuration).SetEase(Ease.OutCubic));
+                if ((gameLogo.anchoredPosition - targetPosition).sqrMagnitude > 0.000001f)
+                    activeTweens.Add(gameLogo.DOAnchorPos(targetPosition, transitionDuration).SetEase(Ease.OutCubic));
             }
             else
             {
-                gameLogo.localScale = targetScale;
-                gameLogo.anchoredPosition = targetPosition;
+                if ((gameLogo.localScale - targetScale).sqrMagnitude > 0.000001f)
+                    gameLogo.localScale = targetScale;
+                if ((gameLogo.anchoredPosition - targetPosition).sqrMagnitude > 0.000001f)
+                    gameLogo.anchoredPosition = targetPosition;
             }
         }
 
@@ -252,6 +260,46 @@ public class OCController : MonoBehaviour
             {
                 guideScrollObject.sizeDelta = targetScrollSize;
             }
+        }
+    }
+
+    public void SetFreeSpinsBackgroundActive(bool active)
+    {
+        isFreeSpinsBackgroundActive = active;
+        bool isMobilePortrait = orientationChange != null &&
+            orientationChange.CurrentMode == OrientationChange.OrientationMode.MobilePortrait;
+        ApplyBackgroundVisibility(isMobilePortrait);
+    }
+
+    private void ApplyBackgroundVisibility(bool isMobilePortrait)
+    {
+        if (landscapeBackground != null)
+        {
+            landscapeBackground.SetActive(!isFreeSpinsBackgroundActive && !isMobilePortrait);
+        }
+        if (portraitBackground != null)
+        {
+            portraitBackground.SetActive(!isFreeSpinsBackgroundActive && isMobilePortrait);
+        }
+        if (freeSpinsLandscapeBackground != null)
+        {
+            freeSpinsLandscapeBackground.SetActive(isFreeSpinsBackgroundActive && !isMobilePortrait);
+        }
+        if (freeSpinsPortraitBackground != null)
+        {
+            freeSpinsPortraitBackground.SetActive(isFreeSpinsBackgroundActive && isMobilePortrait);
+        }
+        if (slotObjectImage != null)
+        {
+            slotObjectImage.enabled = !isFreeSpinsBackgroundActive;
+        }
+        if (freeSpinsFrame != null)
+        {
+            freeSpinsFrame.SetActive(isFreeSpinsBackgroundActive);
+        }
+        if (curtains != null)
+        {
+            curtains.SetActive(!isFreeSpinsBackgroundActive);
         }
     }
 

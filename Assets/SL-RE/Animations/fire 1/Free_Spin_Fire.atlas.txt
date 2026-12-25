@@ -1,0 +1,11 @@
+Free_Spin_Fire.png
+size:1156,428
+filter:Linear,Linear
+pma:true
+Fire
+bounds:2,2,424,938
+offsets:0,7,424,945
+rotate:90
+Yellow
+bounds:942,22,404,212
+rotate:90

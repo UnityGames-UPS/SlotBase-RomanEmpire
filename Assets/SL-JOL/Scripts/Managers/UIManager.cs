@@ -5,6 +5,7 @@ using DG.Tweening;
 using System.Collections;
 using System.Collections.Generic;
 using System.Globalization;
+using System.Text;
 using System.Text.RegularExpressions;
 using UnityEngine.EventSystems;
 
@@ -14,6 +15,7 @@ public class UIManager : MonoBehaviour
     [SerializeField] private GameManager gameManager;
     [SerializeField] private PopupManager popupManager;
     [SerializeField] private JSFunctCalls jsFunctCalls;
+    [SerializeField] private OCController orientationController;
 
     [Header("Loading & Intro")]
     [SerializeField] private GameObject gameScreen;
@@ -57,6 +59,34 @@ public class UIManager : MonoBehaviour
     [SerializeField] private Button wheelSpinButtonPortrait;
     [SerializeField] private Button wheelSpinButtonPortrait2;
     [SerializeField] private Transform wheelTitleTransformPortrait;
+
+    [Header("Roman Bonus Game UI")]
+    [SerializeField] private GameObject romanBonusGameRoot;
+    [SerializeField] private Button romanBonusStartButton;
+    [SerializeField] private Image romanBonusStartButtonImage;
+    [SerializeField] private Sprite romanBonusOrangeStartSprite;
+    [SerializeField] private Sprite romanBonusGreyButtonSprite;
+    [SerializeField] private Image[] romanBonusMysteryOptionImages;
+    [SerializeField] private Button[] romanBonusMysteryOptionButtons;
+    [SerializeField] private Animator[] romanBonusQuestionMarkAnimators;
+    [SerializeField] private TMP_Text romanBonusMultiplierText;
+    [SerializeField] private TMP_Text romanBonusTotalWinAmountText;
+    private TMP_Text romanBonusThisWinText;
+    private double romanBonusPendingPrize;
+    private double romanBonusPendingTotal;
+    private bool romanBonusPendingPresentation;
+    [SerializeField] private Spine.Unity.SkeletonGraphic romanBonusCoinShower;
+    [SerializeField] private Sprite romanBonusSwordHalfSprite;
+    [SerializeField] private Sprite romanBonusSwordFullSprite;
+    [SerializeField] private Sprite romanBonusShieldHalfSprite;
+    [SerializeField] private Sprite romanBonusShieldFullSprite;
+
+    [Header("Roman Bonus Screen Transition")]
+    [SerializeField] private GameObject romanBonusLandscapeBackground;
+    [SerializeField] private GameObject romanBonusPortraitBackground;
+    [SerializeField] private GameObject romanBonusFreeSpinsLandscapeBackground;
+    [SerializeField] private GameObject romanBonusFreeSpinsPortraitBackground;
+    [SerializeField] private GameObject romanBonusCurtains;
     
     [Header("Universal Win Popup")]
     [SerializeField] private GameObject universalWinPopup;
@@ -196,8 +226,56 @@ public class UIManager : MonoBehaviour
     [SerializeField] private TMP_Text freeGamesGameWinSpriteText;
     [SerializeField] private TMP_Text freeGamesFeatureWinSpriteText;
     [SerializeField] private TMP_Text freeGamesTotalWinSpriteText;
+
+    [Header("Roman Free Spins Counter")]
+    [SerializeField] private TMP_Text romanFreeSpinsRemainingText;
+    [SerializeField] private Spine.Unity.SkeletonGraphic freeSpinTransitionGraphic;
+    [SerializeField] private Image freeSpinTransitionBackdrop;
+    [SerializeField] private Spine.Unity.SkeletonGraphic romanFreeSpinsTextGraphic;
+    [SerializeField] private Spine.Unity.SkeletonGraphic romanFreeSpinsCongratulationsGraphic;
+    [SerializeField] private TMP_Text romanFreeSpinsCongratulationsAmount;
+    private Spine.TrackEntry romanFreeSpinsCongratulationsEntry;
+    private Coroutine romanFreeSpinsEndCoroutine;
+    private bool romanFreeSpinsCongratulationsPending;
+    private bool romanFreeSpinsTakeReady;
+    private bool romanFreeSpinsScreenActive;
+    private double? romanFreeSpinsConfirmedTotal;
     [SerializeField] private float freeGamesAmountCountDuration = 2f;
     [SerializeField] private float freeGamesStartDisplayDuration = 3f;
+
+    [Header("Roman Cascade Jewels")]
+    [SerializeField] private GameObject cascadeJewelBar;
+    [SerializeField] private Image[] cascadeJewelSlots = new Image[7];
+    [SerializeField] private Spine.Unity.SkeletonGraphic cascadeJewelFire;
+    [SerializeField] private Spine.Unity.SkeletonGraphic cascadeComboBoard;
+    [SerializeField] private TMP_Text cascadeComboNumber;
+    [SerializeField] private TMP_Text cascadeComboAmount;
+    private Spine.TrackEntry cascadeFireEntry;
+    private Spine.TrackEntry cascadeComboEntry;
+    private bool cascadeComboFinished;
+    private Spine.TrackEntry freeSpinTransitionEntry;
+    private Tween freeSpinTransitionBackdropTween;
+    private System.Action freeSpinTransitionCompletion;
+
+    internal bool HasCascadeJewelPresentationReferences
+    {
+        get
+        {
+            if (cascadeJewelBar == null || cascadeJewelSlots == null || cascadeJewelSlots.Length == 0)
+                return false;
+
+            for (int index = 0; index < cascadeJewelSlots.Length; index++)
+            {
+                if (cascadeJewelSlots[index] == null)
+                    return false;
+            }
+
+            return true;
+        }
+    }
+
+    internal int CascadeJewelSlotCapacity =>
+        cascadeJewelSlots == null ? 0 : cascadeJewelSlots.Length;
 
     [Header("Ping Display")]
     [SerializeField] private TMP_Text pingText;
@@ -282,8 +360,57 @@ public class UIManager : MonoBehaviour
     private Tween uwpWinTween;
     [SerializeField] private float uwpAutoCloseDelay = 5f;
 
+    public enum RomanBonusGameUiState
+    {
+        Hidden,
+        Ready,
+        AwaitingSelection,
+        SelectionPending,
+        AwaitingBackendResult,
+        Revealing,
+        ReadyForNextRound,
+        AwaitingCollectConfirmation,
+        Completed
+    }
+
+    /// <summary>
+    /// UI-facing reveal artwork values. A future backend adapter must choose
+    /// one explicitly from its confirmed response; option index never implies
+    /// an outcome.
+    /// </summary>
+    public enum RomanBonusRevealArtwork
+    {
+        SwordHalf,
+        SwordFull,
+        ShieldHalf,
+        ShieldFull
+    }
+
+    public RomanBonusGameUiState RomanBonusState { get; private set; } = RomanBonusGameUiState.Hidden;
+    public int RomanBonusSelectedOptionIndex { get; private set; } = -1;
+    public int RomanBonusRemainingLives { get; private set; }
+    public double RomanBonusBackendConfirmedTotalWin { get; private set; }
+    public event System.Action<int> BonusGameSelectionRequested;
+    public event System.Action<int> BonusGameConfirmedSelectionApplied;
+    public event System.Action<int> BonusGameCollectContinueRequested;
+    public event System.Action<RomanBonusGameUiState> RomanBonusStateChanged;
+
+    private UnityEngine.Events.UnityAction[] romanBonusOptionClickHandlers;
+    private bool romanBonusListenersRegistered;
+    private Coroutine romanBonusUiSequenceCoroutine;
+    private readonly Dictionary<GameObject, bool> romanBonusVisibilitySnapshot =
+        new Dictionary<GameObject, bool>();
+    private bool romanBonusScreenTransitionActive;
+    private Sprite[] romanBonusQuestionMarkSprites;
+    private bool romanBonusCollectContinueRequested;
+
     private void Awake()
     {
+        if (orientationController == null)
+        {
+            orientationController = Object.FindFirstObjectByType<OCController>();
+        }
+
         if (jsFunctCalls != null)
         {
             jsFunctCalls.RegisterVisibilityListener(gameObject.name);
@@ -307,6 +434,7 @@ public class UIManager : MonoBehaviour
     {
         InitializeFreeGamesFeaturePanel();
         SetupButtons();
+        RegisterRomanBonusGameListeners();
         SetupAutoPlayPanel();
         SetupSettingsPanel();
         SetupGameRulesPanel();
@@ -324,17 +452,38 @@ public class UIManager : MonoBehaviour
     private void OnEnable()
     {
         OrientationChange.OnOrientationChanged += HandleOrientationChangedForWheelButtons;
+        if (romanFreeSpinsCongratulationsPending && romanFreeSpinsEndCoroutine == null)
+            romanFreeSpinsEndCoroutine = StartCoroutine(ShowRomanFreeSpinsCongratulations());
+        else if (gameManager != null && gameManager.isInFreeSpins && !gameManager.waitingForFreeSpinStart)
+            StartRomanFreeSpinsText();
     }
 
     private void OnDisable()
     {
+        if (romanFreeSpinsEndCoroutine != null) StopCoroutine(romanFreeSpinsEndCoroutine);
+        romanFreeSpinsEndCoroutine = null;
+        StopRomanFreeSpinsText();
+        StopRomanFreeSpinsCongratulations();
+        if (romanFreeSpinsCongratulationsPending)
+        {
+            romanFreeSpinsTakeReady = false;
+            SetButtonActive(uwpTakeButton, uwpTakeButtonPortrait, false);
+        }
+        StopFreeSpinTransition(true);
+        StopCascadeVisuals();
+        StopRomanBonusQuestionAnimations();
+        StopRomanBonusCoinShower();
         OrientationChange.OnOrientationChanged -= HandleOrientationChangedForWheelButtons;
+        StopRomanBonusUiSequence();
+        SetRomanBonusOptionButtonsInteractable(false);
+        RestoreRomanBonusScreenTransition();
     }
 
     private void HandleOrientationChangedForWheelButtons(OrientationChange.OrientationMode mode, int width, int height)
     {
         UpdateNewWheelSpinButtonsVisibility();
         UpdateFreeGamesActionButtonsVisibility();
+        if (romanFreeSpinsCongratulationsPending) UpdateRomanFreeSpinsTakeButtons();
 
         if (isFreeGamesFeatureActive && freeGamesFeaturePanel != null)
         {
@@ -346,6 +495,14 @@ public class UIManager : MonoBehaviour
                 startActive,
                 freeGamesMidPanel != null && freeGamesMidPanel.activeSelf,
                 freeGamesEndPanel != null && freeGamesEndPanel.activeSelf);
+        }
+
+        // OCController applies orientation-specific normal/Free Spins
+        // visibility first. Re-apply the captured Bonus presentation state so
+        // an orientation change cannot reveal normal UI over the Bonus screen.
+        if (romanBonusScreenTransitionActive)
+        {
+            HideCapturedRomanBonusScreenObjects();
         }
     }
 
@@ -417,12 +574,166 @@ public class UIManager : MonoBehaviour
         if (universalWinPopup) universalWinPopup.SetActive(false);
 
         SetFreeGamesPanelState(false, false, false, false);
+        orientationController?.SetFreeSpinsBackgroundActive(false);
         StopWheelBonusEffects();
         if (wheelScreen) wheelScreen.SetActive(false);
         SetButtonActive(wheelSpinButton, wheelSpinButtonPortrait, false);
         SetButtonActive(wheelSpinButton2, wheelSpinButtonPortrait2, false);
         if (transitionBackFilm) transitionBackFilm.gameObject.SetActive(false);
+        ResetCascadeJewels();
         UpdatePingDisplay("-- ms");
+    }
+
+    /// <summary>
+    /// Updates only the Roman cascade-Jewel presentation. It deliberately does
+    /// not award Free Spins, change backend state, or subscribe to gameplay.
+    /// </summary>
+    internal void SetCascadeJewelCount(int count)
+    {
+        if (cascadeJewelSlots == null) return;
+
+        int visibleCount = Mathf.Clamp(count, 0, cascadeJewelSlots.Length);
+        for (int index = 0; index < cascadeJewelSlots.Length; index++)
+        {
+            Image slot = cascadeJewelSlots[index];
+            if (slot != null)
+            {
+                slot.enabled = index < visibleCount;
+            }
+        }
+    }
+
+    /// <summary>
+    /// Clears the presentation-only Roman cascade-Jewel bar for a new paid spin.
+    /// </summary>
+    internal void ResetCascadeJewels()
+    {
+        SetCascadeJewelCount(0);
+    }
+
+    internal void PlayCascadeJewelFire(int jewelCount)
+    {
+        StopCascadeFire();
+        if (jewelCount <= 0 || cascadeJewelFire == null || !isActiveAndEnabled) return;
+        try
+        {
+            var graphic = cascadeJewelFire;
+            graphic.gameObject.SetActive(true);
+            graphic.Initialize(false);
+            FitCascadeGraphic(graphic);
+            string name = "win_" + Mathf.Clamp(jewelCount, 1, 5);
+            var animation = graphic.skeletonDataAsset != null ? graphic.skeletonDataAsset.GetSkeletonData(false)?.FindAnimation(name) : null;
+            if (!graphic.IsValid || animation == null) { StopCascadeFire(); return; }
+            graphic.Skeleton.SetToSetupPose();
+            cascadeFireEntry = graphic.AnimationState.SetAnimation(0, animation, false);
+            cascadeFireEntry.Complete += OnCascadeFireComplete;
+        }
+        catch (System.Exception e)
+        {
+            Debug.LogWarning("[CascadePresentation] Fire unavailable: " + e.Message, this);
+            StopCascadeFire();
+        }
+    }
+
+    private void OnCascadeFireComplete(Spine.TrackEntry entry) => StopCascadeFire();
+
+    private void StopCascadeFire()
+    {
+        if (cascadeFireEntry != null) cascadeFireEntry.Complete -= OnCascadeFireComplete;
+        cascadeFireEntry = null;
+        if (cascadeJewelFire != null && cascadeJewelFire.gameObject.activeSelf)
+        {
+            if (cascadeJewelFire.IsValid) cascadeJewelFire.AnimationState.ClearTracks();
+            cascadeJewelFire.gameObject.SetActive(false);
+        }
+    }
+
+    internal IEnumerator PlayCascadeCombo(int completedOrdinal, double? stepWin)
+    {
+        StopCascadeCombo();
+        if (!isActiveAndEnabled || cascadeComboBoard == null || cascadeComboNumber == null || cascadeComboAmount == null)
+            yield break;
+        float slashDelay = 0f;
+        try
+        {
+            cascadeComboBoard.gameObject.SetActive(true);
+            cascadeComboBoard.Initialize(false);
+            FitCascadeGraphic(cascadeComboBoard);
+            string name = completedOrdinal % 2 == 1 ? "combo_right" : "combo_left";
+            var animation = cascadeComboBoard.skeletonDataAsset != null
+                ? cascadeComboBoard.skeletonDataAsset.GetSkeletonData(false)?.FindAnimation(name) : null;
+            if (!cascadeComboBoard.IsValid || animation == null) { StopCascadeCombo(); yield break; }
+            cascadeComboNumber.text = FormatComboSpriteText(cascadeComboNumber,
+                completedOrdinal.ToString(CultureInfo.InvariantCulture));
+            cascadeComboAmount.gameObject.SetActive(stepWin.HasValue);
+            if (stepWin.HasValue) cascadeComboAmount.text = FormatComboSpriteText(cascadeComboAmount,
+                stepWin.Value.ToString("0.00###############", CultureInfo.InvariantCulture));
+            cascadeComboFinished = false;
+            cascadeComboBoard.Skeleton.SetToSetupPose();
+            cascadeComboEntry = cascadeComboBoard.AnimationState.SetAnimation(0, animation, false);
+            cascadeComboEntry.Complete += OnCascadeComboComplete;
+            slashDelay = animation.Duration * 0.85f;
+        }
+        catch (System.Exception e)
+        {
+            Debug.LogWarning("[CascadePresentation] Combo board unavailable: " + e.Message, this);
+            StopCascadeCombo();
+        }
+        if (!cascadeComboFinished && slashDelay > 0f)
+            yield return new WaitForSeconds(slashDelay);
+    }
+
+    private void OnCascadeComboComplete(Spine.TrackEntry entry)
+    {
+        if (entry == cascadeComboEntry) StopCascadeCombo();
+    }
+
+    private static string FormatComboSpriteText(TMP_Text target, string value)
+    {
+        if (target == null || target.spriteAsset == null) return value;
+        var result = new StringBuilder(value.Length * 18);
+        foreach (char character in value)
+        {
+            if (character >= '0' && character <= '9')
+                result.Append("<sprite name=\"").Append(character).Append("\">");
+            else if (character == '.')
+                result.Append("<sprite name=\"dot\">");
+            else
+                result.Append(character);
+        }
+        return result.ToString();
+    }
+
+    internal void StopCascadeCombo()
+    {
+        cascadeComboFinished = true;
+        if (cascadeComboEntry != null) cascadeComboEntry.Complete -= OnCascadeComboComplete;
+        cascadeComboEntry = null;
+        if (cascadeComboBoard != null && cascadeComboBoard.gameObject.activeSelf)
+        {
+            if (cascadeComboBoard.IsValid) cascadeComboBoard.AnimationState.ClearTracks();
+            cascadeComboBoard.gameObject.SetActive(false);
+        }
+    }
+
+    private void StopCascadeVisuals()
+    {
+        StopCascadeFire();
+        StopCascadeCombo();
+    }
+
+    private static void FitCascadeGraphic(Spine.Unity.SkeletonGraphic graphic)
+    {
+        if (graphic == null || !graphic.IsValid || graphic.skeletonDataAsset == null) return;
+        var data = graphic.skeletonDataAsset.GetSkeletonData(false);
+        Canvas canvas = graphic.canvas;
+        float ppu = canvas != null ? canvas.referencePixelsPerUnit : 100f;
+        float width = data != null ? data.Width * graphic.skeletonDataAsset.scale * ppu : 0f;
+        float height = data != null ? data.Height * graphic.skeletonDataAsset.scale * ppu : 0f;
+        if (width <= 0f || height <= 0f) return;
+        Rect rect = graphic.rectTransform.rect;
+        float fit = Mathf.Min(rect.width / width, rect.height / height);
+        graphic.Skeleton.ScaleX = graphic.Skeleton.ScaleY = fit;
     }
 
     private void StartPortraitJackpotIconAnimations()
@@ -725,10 +1036,17 @@ public class UIManager : MonoBehaviour
         UpdateBetDisplay();
         UpdateBalanceDisplay();
         UpdateWinDisplay(0);
+
+        if (gameManager != null && !gameManager.CanStartPaidSpin)
+        {
+            SetBetControlsEnabled(false);
+            SetSpinStopButtonStates(isSpinningState: false, isInteractable: false);
+        }
     }
 
     internal void OnSpinStarted()
     {
+        StopCascadeVisuals();
         AudioManager.Instance?.PlaySpinStart();
 
         if (gameManager.isInFreeSpins)
@@ -740,6 +1058,8 @@ public class UIManager : MonoBehaviour
             SetSpinStopButtonStates(isSpinningState: true, isInteractable: true);
             SetBetControlsEnabled(false);
             SetButtonInteractable(settingsOpenButton, settingsOpenButtonPortrait, true);
+            if (winTween != null) winTween.Kill();
+            winTween = null;
             UpdateWinDisplay(0);
         }
 
@@ -781,7 +1101,7 @@ public class UIManager : MonoBehaviour
             }
             else
             {
-                AnimateWinUpdate(result.winAmount);
+                AnimateWinUpdate(result.FinalWinAmountForDisplay);
             }
         }
     }
@@ -917,6 +1237,14 @@ public class UIManager : MonoBehaviour
 
     internal void SetSpinStopButtonStates(bool isSpinningState, bool isInteractable)
     {
+        if (romanFreeSpinsCongratulationsPending)
+        {
+            SetButtonActive(spinButton, spinButtonPortrait, false);
+            SetButtonActive(stopButton, stopButtonPortrait, false);
+            SetButtonActive(autoSpinStopButton, autoSpinStopButtonPortrait, false);
+            UpdateRomanFreeSpinsTakeButtons();
+            return;
+        }
         // Keep normal play controls locked through the final presentation.
         if (FreeSpinControlsLocked)
         {
@@ -980,7 +1308,7 @@ public class UIManager : MonoBehaviour
 
     private void UpdateBetButtonStates()
     {
-        SetBetControlsEnabled(true);
+        SetBetControlsEnabled(gameManager != null && gameManager.HasValidBetConfiguration);
     }
 
     #endregion
@@ -1405,13 +1733,115 @@ public class UIManager : MonoBehaviour
 
         if (gameLogo)
         {
-            gameLogo.SetActive(!(rootActive && midActive && isPortraitMode));
+            gameLogo.SetActive(!romanFreeSpinsScreenActive && !(rootActive && midActive && isPortraitMode));
         }
     }
 
     internal void OnFreeSpinsStarted(int spins, double triggeringGameWin, bool resumeExisting = false)
     {
-        OnFreeSpinsTriggered(spins, triggeringGameWin, resumeExisting);
+        romanFreeSpinsScreenActive = true;
+        if (gameLogo != null) gameLogo.SetActive(false);
+        orientationController?.SetFreeSpinsBackgroundActive(true);
+        StartRomanFreeSpinsText();
+        UpdateRomanFreeSpinsRemaining(spins);
+        SetBetControlsEnabled(false);
+        CloseAutoPlayPanelImmediate();
+        SetSpinStopButtonStates(isSpinningState: false, isInteractable: false);
+
+        // Roman Empire uses the shared reels with OCController's Roman
+        // background/frame switch. The legacy FreeGamesPanel is deliberately
+        // not activated and no template Start/Mid/End interaction is required.
+        gameManager?.StartFirstFreeSpin();
+    }
+
+    internal IEnumerator WaitForWinCountUp()
+    {
+        Tween current = winTween;
+        if (current != null && current.IsActive()) yield return current.WaitForCompletion();
+    }
+
+    internal void PlayFreeSpinTransition(System.Action onComplete)
+    {
+        if (freeSpinTransitionCompletion != null)
+        {
+            Debug.LogWarning("[FreeSpinTransition] Duplicate presentation request ignored.", this);
+            return;
+        }
+        if (!isActiveAndEnabled || freeSpinTransitionGraphic == null || freeSpinTransitionBackdrop == null ||
+            freeSpinTransitionGraphic.skeletonDataAsset == null)
+        {
+            Debug.LogWarning("[FreeSpinTransition] Transition references are missing or unavailable; continuing Free Spins entry.", this);
+            onComplete?.Invoke();
+            return;
+        }
+        freeSpinTransitionCompletion = onComplete;
+        try
+        {
+            freeSpinTransitionBackdropTween?.Kill();
+            freeSpinTransitionBackdropTween = null;
+            Color black = Color.black;
+            black.a = 0f;
+            freeSpinTransitionBackdrop.color = black;
+            freeSpinTransitionBackdrop.gameObject.SetActive(true);
+            freeSpinTransitionBackdrop.transform.SetAsLastSibling();
+            if (!freeSpinTransitionBackdrop.gameObject.activeInHierarchy || !freeSpinTransitionGraphic.isActiveAndEnabled ||
+                freeSpinTransitionGraphic.freeze || freeSpinTransitionGraphic.timeScale <= 0f)
+                throw new System.InvalidOperationException("Transition hierarchy or playback is inactive.");
+            freeSpinTransitionGraphic.Initialize(false);
+            var data = freeSpinTransitionGraphic.skeletonDataAsset.GetSkeletonData(false);
+            var animation = data?.FindAnimation("freespin_win");
+            if (!freeSpinTransitionGraphic.IsValid || animation == null || animation.Duration <= 0f)
+                throw new System.InvalidOperationException("freespin_win animation is unavailable.");
+            freeSpinTransitionGraphic.Skeleton.SetToSetupPose();
+            freeSpinTransitionEntry = freeSpinTransitionGraphic.AnimationState.SetAnimation(0, animation, false);
+            freeSpinTransitionEntry.Complete += OnFreeSpinTransitionComplete;
+            // Match the authored tint's fade-in while covering portrait edges too.
+            freeSpinTransitionBackdropTween = freeSpinTransitionBackdrop.DOFade(1f, Mathf.Min(0.6667f, animation.Duration));
+        }
+        catch (System.Exception exception)
+        {
+            Debug.LogWarning("[FreeSpinTransition] Cannot play transition; continuing Free Spins entry: " + exception.Message, this);
+            StopFreeSpinTransition(true);
+        }
+    }
+
+    private void OnFreeSpinTransitionComplete(Spine.TrackEntry entry)
+    {
+        if (entry != freeSpinTransitionEntry) return;
+        entry.Complete -= OnFreeSpinTransitionComplete;
+        freeSpinTransitionEntry = null;
+        freeSpinTransitionBackdropTween?.Kill();
+        freeSpinTransitionBackdropTween = null;
+        if (freeSpinTransitionBackdrop != null) freeSpinTransitionBackdrop.color = Color.black;
+        System.Action callback = freeSpinTransitionCompletion;
+        freeSpinTransitionCompletion = null;
+        try
+        {
+            callback?.Invoke();
+        }
+        finally
+        {
+            if (isActiveAndEnabled && freeSpinTransitionBackdrop != null && freeSpinTransitionBackdrop.gameObject.activeSelf)
+                freeSpinTransitionBackdropTween = freeSpinTransitionBackdrop.DOFade(0f, 0.15f).OnComplete(() => StopFreeSpinTransition(false));
+            else
+                StopFreeSpinTransition(false);
+        }
+    }
+
+    internal void CancelFreeSpinTransition() => StopFreeSpinTransition(false);
+
+    private void StopFreeSpinTransition(bool completePending)
+    {
+        freeSpinTransitionBackdropTween?.Kill();
+        freeSpinTransitionBackdropTween = null;
+        if (freeSpinTransitionEntry != null) freeSpinTransitionEntry.Complete -= OnFreeSpinTransitionComplete;
+        freeSpinTransitionEntry = null;
+        if (freeSpinTransitionGraphic != null && freeSpinTransitionGraphic.IsValid)
+            freeSpinTransitionGraphic.AnimationState.ClearTracks();
+        if (freeSpinTransitionBackdrop != null) freeSpinTransitionBackdrop.gameObject.SetActive(false);
+        System.Action callback = freeSpinTransitionCompletion;
+        freeSpinTransitionCompletion = null;
+        if (completePending) callback?.Invoke();
     }
 
     internal void OnFreeSpinsTriggered(int spinsAwarded, double triggeringGameWin = 0, bool resumeExisting = false)
@@ -1485,40 +1915,9 @@ public class UIManager : MonoBehaviour
     {
         SetBetControlsEnabled(false);
 
-        if (freeGamesFeaturePanel == null)
-        {
-            ShowUniversalWinPopup(WinPopupType.FreeSpinTrigger, 0, spinsAwarded, () =>
-            {
-                gameManager.ContinueFreeSpinsAfterRetrigger();
-            });
-            if (uwpAutoCloseCoroutine != null)
-            {
-                StopCoroutine(uwpAutoCloseCoroutine);
-                uwpAutoCloseCoroutine = null;
-            }
-            return;
-        }
-
-        pendingFreeSpins = spinsAwarded;
-        totalFreeSpinsAwarded += spinsAwarded;
-        isFreeGamesRetriggerStart = true;
-        isFreeGamesEndScreenActive = false;
-        isFreeGamesAwaitingStartButton = false;
-
-        // Preserve the held balance, cumulative WIN, feature awards, and all
-        // previously played free-game totals. Only switch the visible state.
-        SetFreeGamesPanelState(true, true, false, false);
-        Debug.Log($"[FreeGames] Retriggered {spinsAwarded} more games. Showing Start panel again.");
-
-        // Retriggers use the same disabled Spin during their announcement.
-        SetSpinStopButtonStates(isSpinningState: false, isInteractable: false);
-        SetButtonActive(wheelSpinButton2, wheelSpinButtonPortrait2, false);
-        UpdateFreeGamesActionButtonsVisibility();
-
-        // Do not reveal the server's increased remaining count yet. It is
-        // applied by ContinueFreeSpinsSequence after the player presses Start.
-        UpdateBalanceDisplay();
-        BeginFreeGamesStartAnnouncement();
+        // A retrigger keeps the Roman presentation active and resumes the
+        // backend-driven sequence without using legacy panel controls.
+        gameManager?.ContinueFreeSpinsAfterRetrigger();
     }
 
     private void BeginFreeGamesStartAnnouncement()
@@ -1624,27 +2023,160 @@ public class UIManager : MonoBehaviour
         gameManager.ContinueFreeSpinsAfterRetrigger();
     }
 
-    internal void OnFreeSpinsEnded(double serverTotalRoundWin, int serverTotalSpinsUsed)
+    private void StartRomanFreeSpinsText()
     {
-        SetBetControlsEnabled(false);
-        initialFreeSpins = 0;
-        totalFreeSpinsAwarded = 0;
-
-        if (freeGamesFeaturePanel == null)
+        StopRomanFreeSpinsText();
+        if (romanFreeSpinsTextGraphic == null || !isActiveAndEnabled)
         {
-            ShowUniversalWinPopup(WinPopupType.FreeSpinComplete, serverTotalRoundWin, 0, () =>
-            {
-                StartCoroutine(EndFreeSpinsTransitionSequence());
-            });
-            if (uwpAutoCloseCoroutine != null)
-            {
-                StopCoroutine(uwpAutoCloseCoroutine);
-                uwpAutoCloseCoroutine = null;
-            }
+            Debug.LogWarning("[RomanFreeSpins] Free Spins text graphic is not assigned.", this);
             return;
         }
+        try
+        {
+            var graphic = romanFreeSpinsTextGraphic;
+            graphic.gameObject.SetActive(true);
+            if (!graphic.isActiveAndEnabled || graphic.freeze || graphic.timeScale <= 0f)
+                throw new System.InvalidOperationException("Free Spins text playback is inactive.");
+            graphic.Initialize(false);
+            var animation = graphic.skeletonDataAsset != null
+                ? graphic.skeletonDataAsset.GetSkeletonData(false)?.FindAnimation("free_text_win") : null;
+            if (!graphic.IsValid || animation == null) throw new System.InvalidOperationException("free_text_win is unavailable.");
+            FitCascadeGraphic(graphic);
+            graphic.Skeleton.SetToSetupPose();
+            graphic.AnimationState.SetAnimation(0, animation, true);
+        }
+        catch (System.Exception exception)
+        {
+            Debug.LogWarning("[RomanFreeSpins] Cannot play Free Spins text: " + exception.Message, this);
+            StopRomanFreeSpinsText();
+        }
+    }
 
-        ShowFreeGamesEndScreen(serverTotalRoundWin);
+    private void StopRomanFreeSpinsText()
+    {
+        if (romanFreeSpinsTextGraphic == null) return;
+        if (romanFreeSpinsTextGraphic.IsValid) romanFreeSpinsTextGraphic.AnimationState.ClearTracks();
+        romanFreeSpinsTextGraphic.gameObject.SetActive(false);
+    }
+
+    private IEnumerator ShowRomanFreeSpinsCongratulations()
+    {
+        yield return WaitForWinCountUp();
+        romanFreeSpinsEndCoroutine = null;
+        if (!romanFreeSpinsCongratulationsPending || !isActiveAndEnabled) yield break;
+        StopRomanFreeSpinsText();
+        StopRomanFreeSpinsCongratulations();
+        if (romanFreeSpinsCongratulationsAmount != null)
+        {
+            bool hasAmount = romanFreeSpinsConfirmedTotal.HasValue;
+            romanFreeSpinsCongratulationsAmount.gameObject.SetActive(hasAmount);
+            if (hasAmount)
+                romanFreeSpinsCongratulationsAmount.text = FormatComboSpriteText(romanFreeSpinsCongratulationsAmount,
+                    romanFreeSpinsConfirmedTotal.Value.ToString("0.00###############", CultureInfo.InvariantCulture));
+        }
+        try
+        {
+            var graphic = romanFreeSpinsCongratulationsGraphic;
+            if (graphic == null) throw new System.InvalidOperationException("Congratulations graphic is not assigned.");
+            graphic.gameObject.SetActive(true);
+            if (!graphic.isActiveAndEnabled || graphic.freeze || graphic.timeScale <= 0f)
+                throw new System.InvalidOperationException("Congratulations playback is inactive.");
+            graphic.Initialize(false);
+            var data = graphic.skeletonDataAsset != null ? graphic.skeletonDataAsset.GetSkeletonData(false) : null;
+            var intro = data?.FindAnimation("in");
+            if (!graphic.IsValid || intro == null || data.FindAnimation("loop") == null)
+                throw new System.InvalidOperationException("Congratulations in/loop animations are unavailable.");
+            FitCascadeGraphic(graphic);
+            graphic.Skeleton.SetToSetupPose();
+            romanFreeSpinsCongratulationsEntry = graphic.AnimationState.SetAnimation(0, intro, false);
+            romanFreeSpinsCongratulationsEntry.Complete += OnRomanFreeSpinsCongratulationsIntroComplete;
+        }
+        catch (System.Exception exception)
+        {
+            Debug.LogWarning("[RomanFreeSpins] Congratulations unavailable; TAKE remains available: " + exception.Message, this);
+            StopRomanFreeSpinsCongratulations();
+            romanFreeSpinsTakeReady = true;
+            UpdateRomanFreeSpinsTakeButtons();
+        }
+    }
+
+    private void OnRomanFreeSpinsCongratulationsIntroComplete(Spine.TrackEntry entry)
+    {
+        if (entry != romanFreeSpinsCongratulationsEntry || !romanFreeSpinsCongratulationsPending) return;
+        entry.Complete -= OnRomanFreeSpinsCongratulationsIntroComplete;
+        romanFreeSpinsCongratulationsEntry = null;
+        try
+        {
+            romanFreeSpinsCongratulationsGraphic.AnimationState.SetAnimation(0, "loop", true);
+        }
+        catch (System.Exception exception)
+        {
+            Debug.LogWarning("[RomanFreeSpins] Congratulations loop unavailable: " + exception.Message, this);
+        }
+        romanFreeSpinsTakeReady = true;
+        UpdateRomanFreeSpinsTakeButtons();
+    }
+
+    private void StopRomanFreeSpinsCongratulations()
+    {
+        if (romanFreeSpinsCongratulationsEntry != null)
+            romanFreeSpinsCongratulationsEntry.Complete -= OnRomanFreeSpinsCongratulationsIntroComplete;
+        romanFreeSpinsCongratulationsEntry = null;
+        if (romanFreeSpinsCongratulationsGraphic == null) return;
+        if (romanFreeSpinsCongratulationsGraphic.IsValid)
+            romanFreeSpinsCongratulationsGraphic.AnimationState.ClearTracks();
+        romanFreeSpinsCongratulationsGraphic.gameObject.SetActive(false);
+    }
+
+    private void UpdateRomanFreeSpinsTakeButtons()
+    {
+        bool show = romanFreeSpinsCongratulationsPending && romanFreeSpinsTakeReady;
+        bool portrait = IsPortraitMode();
+        if (uwpTakeButton != null) uwpTakeButton.gameObject.SetActive(show && !portrait);
+        if (uwpTakeButtonPortrait != null) uwpTakeButtonPortrait.gameObject.SetActive(show && portrait);
+        SetButtonInteractable(uwpTakeButton, uwpTakeButtonPortrait, show);
+        if (show && uwpTakeButton == null && uwpTakeButtonPortrait == null)
+            Debug.LogError("[RomanFreeSpins] TAKE buttons are missing; Free Spins remain locked.", this);
+    }
+
+    internal void OnFreeSpinsEnded(double serverTotalRoundWin, int serverTotalSpinsUsed)
+    {
+        if (romanFreeSpinsCongratulationsPending) return;
+        romanFreeSpinsCongratulationsPending = true;
+        romanFreeSpinsTakeReady = false;
+        romanFreeSpinsConfirmedTotal = gameManager?.CurrentFreeSpinsState?.totalFreeSpinsWin;
+        if (!romanFreeSpinsConfirmedTotal.HasValue || double.IsNaN(romanFreeSpinsConfirmedTotal.Value) ||
+            double.IsInfinity(romanFreeSpinsConfirmedTotal.Value) || romanFreeSpinsConfirmedTotal.Value < 0d)
+        {
+            romanFreeSpinsConfirmedTotal = null;
+            Debug.LogWarning("[RomanFreeSpins] Final backend Free Spins session total is unavailable; amount hidden.", this);
+        }
+        SetSpinStopButtonStates(false, false);
+        if (isActiveAndEnabled)
+            romanFreeSpinsEndCoroutine = StartCoroutine(ShowRomanFreeSpinsCongratulations());
+    }
+
+    private void FinishRomanFreeSpinsOnTake()
+    {
+        if (!romanFreeSpinsCongratulationsPending || !romanFreeSpinsTakeReady) return;
+        romanFreeSpinsTakeReady = false;
+        romanFreeSpinsCongratulationsPending = false;
+        SetButtonActive(uwpTakeButton, uwpTakeButtonPortrait, false);
+        StopRomanFreeSpinsCongratulations();
+        gameManager?.CompleteFreeSpinPresentation();
+        orientationController?.SetFreeSpinsBackgroundActive(false);
+        romanFreeSpinsScreenActive = false;
+        if (gameLogo != null) gameLogo.SetActive(true);
+        ClearRomanFreeSpinsRemaining();
+        UpdateBalanceDisplay();
+        SetSpinStopButtonStates(isSpinningState: false, isInteractable: true);
+        SetButtonInteractable(settingsOpenButton, settingsOpenButtonPortrait, true);
+        SetBetControlsEnabled(true);
+
+        if (gameManager != null && gameManager.ShouldResumeAutoPlay())
+        {
+            gameManager.ResumeAutoPlay();
+        }
     }
 
     private void ShowFreeGamesEndScreen(double freeSpinWin)
@@ -1773,6 +2305,7 @@ public class UIManager : MonoBehaviour
     private void FinishFreeSpinsImmediately()
     {
         gameManager?.CompleteFreeSpinPresentation();
+        orientationController?.SetFreeSpinsBackgroundActive(false);
 
         // Take closes the feature directly. No black-film transition is needed.
         if (transitionBackFilm != null)
@@ -1809,6 +2342,7 @@ public class UIManager : MonoBehaviour
         UpdateWinDisplay(0);
 
         gameManager?.CompleteFreeSpinPresentation();
+        orientationController?.SetFreeSpinsBackgroundActive(false);
         SetSpinStopButtonStates(isSpinningState: false, isInteractable: true);
         SetButtonInteractable(settingsOpenButton, settingsOpenButtonPortrait, true);
         SetBetControlsEnabled(true);
@@ -1837,7 +2371,38 @@ public class UIManager : MonoBehaviour
         int remaining = gameManager != null && gameManager.isInFreeSpins
             ? gameManager.freeSpinsRemaining
             : Mathf.Max(0, totalFreeSpinsAwarded - playedSpins);
-        UpdateFreeGamesRemainingSprite(remaining);
+        UpdateRomanFreeSpinsRemaining(remaining);
+    }
+
+    private void UpdateRomanFreeSpinsRemaining(int remaining)
+    {
+        if (romanFreeSpinsRemainingText == null)
+        {
+            return;
+        }
+
+        romanFreeSpinsRemainingText.richText = true;
+        romanFreeSpinsRemainingText.text = FormatRomanFreeSpinInteger(remaining);
+    }
+
+    private void ClearRomanFreeSpinsRemaining()
+    {
+        if (romanFreeSpinsRemainingText != null)
+        {
+            romanFreeSpinsRemainingText.text = string.Empty;
+        }
+    }
+
+    private static string FormatRomanFreeSpinInteger(int value)
+    {
+        string digits = Mathf.Max(0, value).ToString(CultureInfo.InvariantCulture);
+        StringBuilder builder = new StringBuilder(digits.Length * 17);
+        foreach (char digit in digits)
+        {
+            builder.Append("<sprite name=\"").Append(digit).Append("\">");
+        }
+
+        return builder.ToString();
     }
 
     private void UpdateFreeGamesRemainingSprite(int remaining)
@@ -2052,6 +2617,12 @@ public class UIManager : MonoBehaviour
             });
     }
 
+    internal void PresentConfirmedPaidSpinWin(double total)
+    {
+        if (double.IsNaN(total) || double.IsInfinity(total) || total < 0d) return;
+        AnimateWinUpdate(total);
+    }
+
     #endregion
 
     #region Helper Methods
@@ -2174,6 +2745,8 @@ public class UIManager : MonoBehaviour
 
     private void OnDestroy()
     {
+        UnregisterRomanBonusGameListeners();
+        StopRomanBonusUiSequence();
         StopPortraitJackpotIconAnimations(true);
         if (balanceTween != null) balanceTween.Kill();
         if (winTween != null) winTween.Kill();
@@ -2200,6 +2773,746 @@ public class UIManager : MonoBehaviour
     #endregion
 
     #region Bonus Game
+
+    /// <summary>
+    /// Opens the existing Roman Bonus Game root. Results, rewards, and rounds
+    /// are supplied by a future backend adapter and are never generated here.
+    /// </summary>
+    public void OpenBonusGame()
+    {
+        if (romanBonusGameRoot == null)
+        {
+            Debug.LogWarning("[RomanBonusUI] Cannot open Bonus Game because its root reference is missing.");
+            return;
+        }
+
+        // Do not replace the pre-Bonus visibility snapshot or reset a round
+        // when a duplicate open request is received.
+        if (romanBonusScreenTransitionActive)
+        {
+            Debug.Log("[RomanBonusUI] Ignoring duplicate Bonus Game open request.");
+            return;
+        }
+
+        CaptureRomanBonusScreenTransition();
+        HideCapturedRomanBonusScreenObjects();
+        romanBonusScreenTransitionActive = true;
+
+        if (!romanBonusGameRoot.activeSelf)
+        {
+            romanBonusGameRoot.SetActive(true);
+        }
+
+        RomanBonusSelectedOptionIndex = -1;
+        RomanBonusRemainingLives = 0;
+        RomanBonusBackendConfirmedTotalWin = 0d;
+        romanBonusPendingPresentation = false;
+        EnsureRomanBonusThisWinText();
+        if (romanBonusThisWinText != null) romanBonusThisWinText.gameObject.SetActive(false);
+        romanBonusCollectContinueRequested = false;
+        CacheRomanBonusQuestionMarkSprites();
+        ResetRomanBonusMysteryOptionSprites();
+        SetRomanBonusOptionsVisible(false);
+        SetRomanBonusOptionButtonsInteractable(false);
+        SetRomanBonusStartButtonVisual(romanBonusOrangeStartSprite, "orange Start");
+        SetRomanBonusStartButtonInteractable(true);
+        SetRomanBonusState(RomanBonusGameUiState.Ready);
+    }
+
+    /// <summary>
+    /// Handles the orange Start click and presents one selection round. This
+    /// does not request or generate a Bonus outcome.
+    /// </summary>
+    public void BeginBackendConfirmedRound()
+    {
+        if (RomanBonusState != RomanBonusGameUiState.Ready)
+        {
+            return;
+        }
+
+        RomanBonusSelectedOptionIndex = -1;
+        romanBonusCollectContinueRequested = false;
+        ResetRomanBonusMysteryOptionSprites();
+        SetRomanBonusStartButtonVisual(romanBonusGreyButtonSprite, "grey disabled");
+        SetRomanBonusOptionsVisible(true);
+        SetRomanBonusStartButtonInteractable(false);
+        StartRomanBonusQuestionAnimations();
+        SetRomanBonusOptionButtonsInteractable(true);
+        SetRomanBonusState(RomanBonusGameUiState.AwaitingSelection);
+    }
+
+    /// <summary>
+    /// Accepts only a confirmation supplied by a future backend adapter. This
+    /// intentionally does not infer reveal artwork, rewards, or next rounds.
+    /// </summary>
+    public void ApplyConfirmedSelectionResult(int confirmedOptionIndex)
+    {
+        Debug.LogWarning("[RomanBonusUI] A confirmed selection requires explicit reveal artwork. " +
+            "Call ApplyConfirmedSelectionResult(optionIndex, revealArtwork) after the backend confirms the result.");
+    }
+
+    /// <summary>
+    /// Applies a backend-confirmed choice using explicit UI artwork supplied by
+    /// the future backend adapter. The selected option index is validated but
+    /// never used to infer a shield or sword outcome.
+    /// </summary>
+    public void ApplyConfirmedSelectionResult(int confirmedOptionIndex, RomanBonusRevealArtwork revealArtwork)
+    {
+        if (RomanBonusState != RomanBonusGameUiState.AwaitingBackendResult ||
+            confirmedOptionIndex != RomanBonusSelectedOptionIndex ||
+            romanBonusMysteryOptionImages == null ||
+            confirmedOptionIndex < 0 || confirmedOptionIndex >= romanBonusMysteryOptionImages.Length)
+        {
+            Debug.LogWarning("[RomanBonusUI] Ignored a confirmation that does not match the pending option.");
+            return;
+        }
+
+        Sprite revealSprite = GetRomanBonusRevealSprite(revealArtwork);
+        if (revealSprite == null || !HasRomanBonusRevealReferences())
+        {
+            Debug.LogWarning("[RomanBonusUI] Cannot reveal all three options because an Image or sword/shield sprite is missing.");
+            return;
+        }
+
+        StopRomanBonusQuestionAnimations();
+        SetRomanBonusState(RomanBonusGameUiState.Revealing);
+        int decorativeIndex = 0;
+        for (int index = 0; index < romanBonusMysteryOptionImages.Length; index++)
+        {
+            // Only the selected sprite reflects the backend outcome. The other
+            // two are a fixed decorative sword-then-shield arrangement.
+            romanBonusMysteryOptionImages[index].sprite = index == confirmedOptionIndex
+                ? revealSprite
+                : decorativeIndex++ == 0 ? romanBonusSwordFullSprite : romanBonusShieldFullSprite;
+        }
+        BonusGameConfirmedSelectionApplied?.Invoke(confirmedOptionIndex);
+        SetRomanBonusState(RomanBonusGameUiState.ReadyForNextRound);
+        SetRomanBonusStartButtonInteractable(true);
+    }
+
+    internal bool ApplyRomanBonusPick(int optionIndex, double prize, double total, bool gameOver)
+    {
+        RomanBonusRevealArtwork artwork = prize > 0 ? RomanBonusRevealArtwork.SwordFull : RomanBonusRevealArtwork.ShieldFull;
+        if (RomanBonusState != RomanBonusGameUiState.AwaitingBackendResult ||
+            optionIndex != RomanBonusSelectedOptionIndex || romanBonusMysteryOptionImages == null ||
+            optionIndex < 0 || optionIndex >= romanBonusMysteryOptionImages.Length ||
+            !HasRomanBonusRevealReferences() || GetRomanBonusRevealSprite(artwork) == null ||
+            romanBonusTotalWinAmountText == null || romanBonusStartButton == null)
+            return false;
+        ApplyConfirmedSelectionResult(optionIndex, artwork);
+        return true;
+    }
+
+    // Called only for a validated backend pick. Keep the authoritative total
+    // available immediately, without changing the amount visible on screen.
+    internal void StoreRomanBonusPendingPresentation(double prize, double total, bool gameOver)
+    {
+        romanBonusPendingPrize = prize;
+        romanBonusPendingTotal = total;
+        RomanBonusBackendConfirmedTotalWin = total;
+        romanBonusPendingPresentation = true;
+    }
+
+    internal void PresentRomanBonusPending(System.Action onComplete)
+    {
+        if (!romanBonusPendingPresentation || romanBonusUiSequenceCoroutine != null ||
+            RomanBonusState != RomanBonusGameUiState.AwaitingCollectConfirmation)
+            return;
+
+        romanBonusPendingPresentation = false;
+        EnsureRomanBonusThisWinText();
+        if (romanBonusThisWinText != null)
+        {
+            romanBonusThisWinText.text = "THIS WIN: " + romanBonusPendingPrize.ToString("0.00################", CultureInfo.InvariantCulture);
+            romanBonusThisWinText.gameObject.SetActive(true);
+        }
+        UpdateBackendConfirmedTotalWin(romanBonusPendingTotal);
+        if (romanBonusPendingPrize > 0)
+            PlayRomanBonusCoinShower();
+        romanBonusUiSequenceCoroutine = StartCoroutine(ShowRomanBonusPrizeThenContinue(onComplete));
+    }
+
+    private IEnumerator ShowRomanBonusPrizeThenContinue(System.Action onComplete)
+    {
+        float remaining = romanBonusCoinShower != null && romanBonusCoinShower.gameObject.activeSelf
+            ? Mathf.Max(0f, romanBonusCoinShowerEndTime - Time.realtimeSinceStartup) : 0f;
+        yield return new WaitForSecondsRealtime(Mathf.Max(2f, remaining));
+        if (romanBonusThisWinText != null) romanBonusThisWinText.gameObject.SetActive(false);
+        romanBonusUiSequenceCoroutine = null;
+        onComplete?.Invoke();
+    }
+
+    private void EnsureRomanBonusThisWinText()
+    {
+        if (romanBonusThisWinText != null || romanBonusTotalWinAmountText == null) return;
+        Transform parent = romanBonusTotalWinAmountText.transform.parent;
+        if (parent == null) return;
+        Transform existing = parent.Find("ThisWinAmount");
+        if (existing != null)
+        {
+            romanBonusThisWinText = existing.GetComponent<TMP_Text>();
+            if (romanBonusThisWinText == null)
+                Debug.LogWarning("[RomanBonusUI] ThisWinAmount exists but has no TMP text component.");
+            return;
+        }
+
+        // Reuse the existing Total Win font/material while keeping its display
+        // separate. This single runtime child is reused for every Bonus round.
+        romanBonusThisWinText = Instantiate(romanBonusTotalWinAmountText, parent);
+        romanBonusThisWinText.gameObject.name = "ThisWinAmount";
+        romanBonusThisWinText.raycastTarget = false;
+        romanBonusThisWinText.enableAutoSizing = false;
+        romanBonusThisWinText.fontSize = 26f;
+        romanBonusThisWinText.alignment = TextAlignmentOptions.Center;
+        RectTransform rect = romanBonusThisWinText.rectTransform;
+        rect.anchorMin = rect.anchorMax = new Vector2(0.5f, 0.5f);
+        rect.pivot = new Vector2(0.5f, 0.5f);
+        rect.anchoredPosition = new Vector2(147f, 90f);
+        rect.sizeDelta = new Vector2(320f, 42f);
+        romanBonusThisWinText.text = string.Empty;
+        romanBonusThisWinText.gameObject.SetActive(false);
+    }
+
+    private bool HasRomanBonusRevealReferences()
+    {
+        if (romanBonusMysteryOptionImages == null || romanBonusMysteryOptionImages.Length != 3 ||
+            romanBonusSwordFullSprite == null || romanBonusShieldFullSprite == null)
+            return false;
+
+        foreach (Image optionImage in romanBonusMysteryOptionImages)
+        {
+            if (optionImage == null)
+                return false;
+        }
+
+        return true;
+    }
+
+    internal void ShowRomanBonusPickAmount(double prize, bool gameOver)
+    {
+        if (romanBonusTotalWinAmountText != null)
+            romanBonusTotalWinAmountText.text = (gameOver ? RomanBonusBackendConfirmedTotalWin : prize)
+                .ToString("0.00################", CultureInfo.InvariantCulture);
+    }
+
+    /// <summary>
+    /// Called only after a backend-confirmed Collect/Continue result authorizes
+    /// another round. It never changes lives, wins, or outcomes locally.
+    /// </summary>
+    public void PrepareNextBonusRound()
+    {
+        if (RomanBonusState != RomanBonusGameUiState.AwaitingCollectConfirmation)
+        {
+            Debug.LogWarning("[RomanBonusUI] Ignored next-round preparation because Collect/Continue has not been requested.");
+            return;
+        }
+
+        RomanBonusSelectedOptionIndex = -1;
+        romanBonusCollectContinueRequested = false;
+        ResetRomanBonusMysteryOptionSprites();
+        SetRomanBonusOptionsVisible(true);
+        SetRomanBonusStartButtonVisual(romanBonusGreyButtonSprite, "grey disabled");
+        SetRomanBonusStartButtonInteractable(false);
+        StartRomanBonusQuestionAnimations();
+        SetRomanBonusOptionButtonsInteractable(true);
+        SetRomanBonusState(RomanBonusGameUiState.AwaitingSelection);
+    }
+
+    /// <summary>Stores a backend-confirmed remaining-lives value without local progression.</summary>
+    public void UpdateRemainingLives(int backendRemainingLives)
+    {
+        RomanBonusRemainingLives = Mathf.Max(0, backendRemainingLives);
+        if (romanBonusMultiplierText != null)
+        {
+            string digits = RomanBonusRemainingLives.ToString(CultureInfo.InvariantCulture);
+            var text = new System.Text.StringBuilder("×");
+            foreach (char digit in digits)
+                text.Append("<sprite name=\"").Append(digit).Append("\">");
+            romanBonusMultiplierText.text = text.ToString();
+        }
+    }
+
+    internal void BeginRomanBonusCompletion(System.Action onComplete)
+    {
+        StopRomanBonusUiSequence();
+        SetRomanBonusStartButtonInteractable(false);
+        romanBonusUiSequenceCoroutine = StartCoroutine(CompleteRomanBonusAfterDelay(onComplete));
+    }
+
+    private IEnumerator CompleteRomanBonusAfterDelay(System.Action onComplete)
+    {
+        float remaining = romanBonusCoinShower != null && romanBonusCoinShower.gameObject.activeSelf
+            ? Mathf.Max(0f, romanBonusCoinShowerEndTime - Time.realtimeSinceStartup) : 0f;
+        yield return new WaitForSecondsRealtime(Mathf.Max(2f, remaining));
+        romanBonusUiSequenceCoroutine = null;
+        onComplete?.Invoke();
+    }
+
+    private float romanBonusCoinShowerEndTime;
+
+    private void PlayRomanBonusCoinShower()
+    {
+        if (romanBonusCoinShower == null || romanBonusCoinShower.skeletonDataAsset == null)
+            return;
+
+        StopRomanBonusCoinShower();
+        try
+        {
+            romanBonusCoinShower.gameObject.SetActive(true);
+            romanBonusCoinShower.Initialize(false);
+            var data = romanBonusCoinShower.skeletonDataAsset.GetSkeletonData(false);
+            var animation = data?.FindAnimation("bonus_coin_shower");
+            if (animation == null || romanBonusCoinShower.AnimationState == null)
+            {
+                Debug.LogWarning("[RomanBonus] Coin shower animation is unavailable.");
+                StopRomanBonusCoinShower();
+                return;
+            }
+
+            var entry = romanBonusCoinShower.AnimationState.SetAnimation(0, animation, false);
+            romanBonusCoinShowerEndTime = Time.realtimeSinceStartup + animation.Duration;
+            entry.Complete += OnRomanBonusCoinShowerComplete;
+        }
+        catch (System.Exception exception)
+        {
+            Debug.LogWarning($"[RomanBonus] Coin shower could not play: {exception.Message}");
+            StopRomanBonusCoinShower();
+        }
+    }
+
+    private void OnRomanBonusCoinShowerComplete(Spine.TrackEntry entry)
+    {
+        entry.Complete -= OnRomanBonusCoinShowerComplete;
+        StopRomanBonusCoinShower();
+    }
+
+    private void StopRomanBonusCoinShower()
+    {
+        romanBonusCoinShowerEndTime = 0f;
+        if (romanBonusCoinShower == null) return;
+        if (romanBonusCoinShower.gameObject.activeSelf)
+        {
+            if (romanBonusCoinShower.IsValid)
+                romanBonusCoinShower.AnimationState.ClearTracks();
+            romanBonusCoinShower.gameObject.SetActive(false);
+        }
+    }
+
+    /// <summary>Displays a backend-confirmed accumulated Bonus win only.</summary>
+    public void UpdateBackendConfirmedTotalWin(double backendTotalWin)
+    {
+        RomanBonusBackendConfirmedTotalWin = System.Math.Max(0d, backendTotalWin);
+        if (romanBonusTotalWinAmountText != null)
+        {
+            romanBonusTotalWinAmountText.text = RomanBonusBackendConfirmedTotalWin.ToString(
+                "0.00", CultureInfo.InvariantCulture);
+        }
+    }
+
+    /// <summary>Ends the UI-only Bonus presentation and restores its normal inactive state.</summary>
+    public void EndBonusGame()
+    {
+        StopRomanBonusQuestionAnimations();
+        StopRomanBonusCoinShower();
+        if (!romanBonusScreenTransitionActive &&
+            (romanBonusGameRoot == null || !romanBonusGameRoot.activeSelf))
+        {
+            return;
+        }
+
+        StopRomanBonusUiSequence();
+        SetRomanBonusOptionButtonsInteractable(false);
+        SetRomanBonusStartButtonInteractable(false);
+        romanBonusCollectContinueRequested = false;
+        SetRomanBonusState(RomanBonusGameUiState.Completed);
+
+        if (romanBonusGameRoot != null)
+        {
+            romanBonusGameRoot.SetActive(false);
+        }
+
+        RestoreRomanBonusScreenTransition();
+    }
+
+    private void CaptureRomanBonusScreenTransition()
+    {
+        romanBonusVisibilitySnapshot.Clear();
+
+        // Scene-level roots. gameScreen is MainCanvas/BG/SlotBG and therefore
+        // hides the physical reels and the normal SlotObject/frame together.
+        CaptureRomanBonusVisibility(gameScreen, "SlotBG");
+        CaptureRomanBonusVisibility(romanBonusLandscapeBackground, "Landscape background");
+        CaptureRomanBonusVisibility(romanBonusPortraitBackground, "Portrait background");
+        CaptureRomanBonusVisibility(romanBonusFreeSpinsLandscapeBackground, "Free Spins landscape background");
+        CaptureRomanBonusVisibility(romanBonusFreeSpinsPortraitBackground, "Free Spins portrait background");
+        CaptureRomanBonusVisibility(romanBonusCurtains, "Curtains");
+        CaptureRomanBonusVisibility(gameLogo, "Game logo");
+
+        // Existing UIManager references cover normal-game controls and normal
+        // overlays without introducing hierarchy searches or new UI objects.
+        CaptureRomanBonusVisibility(betAmountText, "Bet amount");
+        CaptureRomanBonusVisibility(betAmountTextPortrait, "Portrait bet amount");
+        CaptureRomanBonusVisibility(betPlusButton, "Bet plus");
+        CaptureRomanBonusVisibility(betMinusButton, "Bet minus");
+        CaptureRomanBonusVisibility(betPlusButtonPortrait, "Portrait bet plus");
+        CaptureRomanBonusVisibility(betMinusButtonPortrait, "Portrait bet minus");
+        CaptureRomanBonusVisibility(balanceText, "Balance");
+        CaptureRomanBonusVisibility(balanceTextPortrait, "Portrait balance");
+        CaptureRomanBonusVisibility(winAmountText, "Win amount");
+        CaptureRomanBonusVisibility(winAmountTextPortrait, "Portrait win amount");
+        CaptureRomanBonusVisibility(winTextObject, "Win label");
+        CaptureRomanBonusVisibility(winTextObjectPortrait, "Portrait win label");
+        CaptureRomanBonusVisibility(goodLuckObject, "Good luck");
+        CaptureRomanBonusVisibility(goodLuckObjectPortrait, "Portrait good luck");
+        CaptureRomanBonusVisibility(spinButton, "Spin button");
+        CaptureRomanBonusVisibility(stopButton, "Stop button");
+        CaptureRomanBonusVisibility(spinButtonPortrait, "Portrait spin button");
+        CaptureRomanBonusVisibility(stopButtonPortrait, "Portrait stop button");
+        CaptureRomanBonusVisibility(autoSpinStopButton, "Autoplay stop");
+        CaptureRomanBonusVisibility(autoSpinStopButtonPortrait, "Portrait autoplay stop");
+        CaptureRomanBonusVisibility(autoPlayPanel, "Autoplay panel");
+        CaptureRomanBonusVisibility(autoPlayPanelPortrait, "Portrait autoplay panel");
+        CaptureRomanBonusVisibility(settingsPanel, "Settings panel");
+        CaptureRomanBonusVisibility(settingsPanelPortrait, "Portrait settings panel");
+        CaptureRomanBonusVisibility(settingsOpenButton, "Settings button");
+        CaptureRomanBonusVisibility(settingsOpenButtonPortrait, "Portrait settings button");
+        CaptureRomanBonusVisibility(soundPanel, "Sound panel");
+        CaptureRomanBonusVisibility(soundPanelOpenButton, "Sound button");
+        CaptureRomanBonusVisibility(soundPanelOpenButtonPortrait, "Portrait sound button");
+        CaptureRomanBonusVisibility(gameRulesPanel, "Rules panel");
+        CaptureRomanBonusVisibility(gameRulesOpenButton, "Rules button");
+        CaptureRomanBonusVisibility(gameRulesOpenButtonPortrait, "Portrait rules button");
+        CaptureRomanBonusVisibility(guidePanel, "Guide panel");
+        CaptureRomanBonusVisibility(guideOpenButton, "Guide button");
+        CaptureRomanBonusVisibility(guideOpenButtonPortrait, "Portrait guide button");
+        CaptureRomanBonusVisibility(universalWinPopup, "Universal win popup");
+        CaptureRomanBonusVisibility(cascadeJewelBar, "Cascade Jewel bar");
+        CaptureRomanBonusVisibility(romanFreeSpinsRemainingText, "Roman Free Spins counter");
+    }
+
+    private void CaptureRomanBonusVisibility(Object componentOrGameObject, string description)
+    {
+        GameObject target = componentOrGameObject switch
+        {
+            GameObject gameObject => gameObject,
+            Component component => component.gameObject,
+            _ => null
+        };
+
+        if (target == null)
+        {
+            Debug.LogWarning($"[RomanBonusUI] Transition reference is missing: {description}.");
+            return;
+        }
+
+        if (target == romanBonusGameRoot || romanBonusGameRoot.transform.IsChildOf(target.transform))
+        {
+            Debug.LogWarning($"[RomanBonusUI] Ignored invalid transition target '{description}' because it contains the Bonus Game root.");
+            return;
+        }
+
+        if (!romanBonusVisibilitySnapshot.ContainsKey(target))
+        {
+            romanBonusVisibilitySnapshot.Add(target, target.activeSelf);
+        }
+    }
+
+    private void HideCapturedRomanBonusScreenObjects()
+    {
+        foreach (KeyValuePair<GameObject, bool> visibility in romanBonusVisibilitySnapshot)
+        {
+            if (visibility.Key != null)
+            {
+                visibility.Key.SetActive(false);
+            }
+        }
+    }
+
+    private void RestoreRomanBonusScreenTransition()
+    {
+        if (!romanBonusScreenTransitionActive && romanBonusVisibilitySnapshot.Count == 0)
+        {
+            return;
+        }
+
+        foreach (KeyValuePair<GameObject, bool> visibility in romanBonusVisibilitySnapshot)
+        {
+            if (visibility.Key != null)
+            {
+                visibility.Key.SetActive(visibility.Value);
+            }
+        }
+
+        romanBonusVisibilitySnapshot.Clear();
+        romanBonusScreenTransitionActive = false;
+    }
+
+    private void RegisterRomanBonusGameListeners()
+    {
+        if (romanBonusListenersRegistered)
+        {
+            return;
+        }
+
+        if (romanBonusStartButton != null)
+        {
+            romanBonusStartButton.onClick.AddListener(OnRomanBonusStartButtonClicked);
+        }
+
+        if (romanBonusMysteryOptionButtons != null)
+        {
+            romanBonusOptionClickHandlers = new UnityEngine.Events.UnityAction[romanBonusMysteryOptionButtons.Length];
+            for (int index = 0; index < romanBonusMysteryOptionButtons.Length; index++)
+            {
+                int optionIndex = index;
+                Button optionButton = romanBonusMysteryOptionButtons[index];
+                if (optionButton == null)
+                {
+                    continue;
+                }
+
+                romanBonusOptionClickHandlers[index] = () => OnRomanBonusOptionSelected(optionIndex);
+                optionButton.onClick.AddListener(romanBonusOptionClickHandlers[index]);
+            }
+        }
+
+        romanBonusListenersRegistered = true;
+    }
+
+    private void UnregisterRomanBonusGameListeners()
+    {
+        if (!romanBonusListenersRegistered)
+        {
+            return;
+        }
+
+        if (romanBonusStartButton != null)
+        {
+            romanBonusStartButton.onClick.RemoveListener(OnRomanBonusStartButtonClicked);
+        }
+
+        if (romanBonusMysteryOptionButtons != null && romanBonusOptionClickHandlers != null)
+        {
+            for (int index = 0; index < romanBonusMysteryOptionButtons.Length &&
+                index < romanBonusOptionClickHandlers.Length; index++)
+            {
+                Button optionButton = romanBonusMysteryOptionButtons[index];
+                if (optionButton != null && romanBonusOptionClickHandlers[index] != null)
+                {
+                    optionButton.onClick.RemoveListener(romanBonusOptionClickHandlers[index]);
+                }
+            }
+        }
+
+        romanBonusOptionClickHandlers = null;
+        romanBonusListenersRegistered = false;
+    }
+
+    private void OnRomanBonusOptionSelected(int optionIndex)
+    {
+        if (RomanBonusState != RomanBonusGameUiState.AwaitingSelection ||
+            romanBonusMysteryOptionButtons == null || optionIndex < 0 ||
+            optionIndex >= romanBonusMysteryOptionButtons.Length)
+        {
+            return;
+        }
+
+        RomanBonusSelectedOptionIndex = optionIndex;
+        StopRomanBonusQuestionAnimations();
+        SetRomanBonusOptionButtonsInteractable(false);
+        SetRomanBonusState(RomanBonusGameUiState.SelectionPending);
+        SetRomanBonusState(RomanBonusGameUiState.AwaitingBackendResult);
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+        Debug.Log($"[RomanBonusQuestionSelected] optionIndex={optionIndex}");
+#endif
+        BonusGameSelectionRequested?.Invoke(optionIndex);
+    }
+
+    private void OnRomanBonusStartButtonClicked()
+    {
+        if (RomanBonusState == RomanBonusGameUiState.Ready)
+        {
+            BeginBackendConfirmedRound();
+            return;
+        }
+
+        if (RomanBonusState == RomanBonusGameUiState.ReadyForNextRound)
+        {
+            RequestRomanBonusCollectOrContinue();
+        }
+    }
+
+    private void RequestRomanBonusCollectOrContinue()
+    {
+        if (romanBonusCollectContinueRequested || RomanBonusState != RomanBonusGameUiState.ReadyForNextRound)
+        {
+            return;
+        }
+
+        romanBonusCollectContinueRequested = true;
+        SetRomanBonusStartButtonInteractable(false);
+        SetRomanBonusState(RomanBonusGameUiState.AwaitingCollectConfirmation);
+        BonusGameCollectContinueRequested?.Invoke(RomanBonusSelectedOptionIndex);
+    }
+
+    private void SetRomanBonusOptionsVisible(bool visible)
+    {
+        if (romanBonusMysteryOptionImages == null)
+        {
+            return;
+        }
+
+        foreach (Image optionImage in romanBonusMysteryOptionImages)
+        {
+            if (optionImage != null)
+            {
+                optionImage.gameObject.SetActive(visible);
+            }
+        }
+    }
+
+    private void SetRomanBonusOptionButtonsInteractable(bool interactable)
+    {
+        if (romanBonusMysteryOptionButtons == null)
+        {
+            return;
+        }
+
+        foreach (Button optionButton in romanBonusMysteryOptionButtons)
+        {
+            if (optionButton != null)
+            {
+                optionButton.transition = Selectable.Transition.None;
+                optionButton.interactable = interactable;
+            }
+        }
+    }
+
+    private void SetRomanBonusStartButtonInteractable(bool interactable)
+    {
+        if (romanBonusStartButton != null)
+        {
+            romanBonusStartButton.interactable = interactable;
+        }
+    }
+
+    private void SetRomanBonusStartButtonVisual(Sprite sprite, string stateDescription)
+    {
+        if (romanBonusStartButtonImage == null && romanBonusStartButton != null)
+        {
+            romanBonusStartButtonImage = romanBonusStartButton.GetComponent<Image>();
+        }
+
+        if (romanBonusStartButtonImage == null || sprite == null)
+        {
+            Debug.LogWarning($"[RomanBonusUI] Cannot show the {stateDescription} button visual because its Image or sprite reference is missing.");
+            return;
+        }
+
+        romanBonusStartButtonImage.sprite = sprite;
+        romanBonusStartButtonImage.color = Color.white;
+
+        // The grey artwork already represents its disabled state. Disable Color
+        // Tint so Unity does not additionally darken or fade that sprite.
+        if (romanBonusStartButton != null)
+        {
+            romanBonusStartButton.transition = Selectable.Transition.None;
+        }
+    }
+
+    private void StartRomanBonusQuestionAnimations()
+    {
+        if (romanBonusQuestionMarkAnimators == null || romanBonusQuestionMarkAnimators.Length != 3)
+            return;
+        foreach (Animator animator in romanBonusQuestionMarkAnimators)
+        {
+            if (animator == null || animator.runtimeAnimatorController == null) continue;
+            animator.enabled = true;
+            animator.Play("QuestionMarkLoop", 0, 0f);
+        }
+    }
+
+    private void StopRomanBonusQuestionAnimations()
+    {
+        if (romanBonusQuestionMarkAnimators == null) return;
+        for (int i = 0; i < romanBonusQuestionMarkAnimators.Length; i++)
+        {
+            Animator animator = romanBonusQuestionMarkAnimators[i];
+            if (animator == null || !animator.enabled) continue;
+            Image option = romanBonusMysteryOptionImages != null && i < romanBonusMysteryOptionImages.Length
+                ? romanBonusMysteryOptionImages[i] : null;
+            Sprite frame = option != null ? option.sprite : null;
+            animator.enabled = false;
+            if (option != null) option.sprite = frame;
+        }
+    }
+
+    private void CacheRomanBonusQuestionMarkSprites()
+    {
+        if (romanBonusMysteryOptionImages == null || romanBonusQuestionMarkSprites != null)
+        {
+            return;
+        }
+
+        romanBonusQuestionMarkSprites = new Sprite[romanBonusMysteryOptionImages.Length];
+        for (int index = 0; index < romanBonusMysteryOptionImages.Length; index++)
+        {
+            if (romanBonusMysteryOptionImages[index] != null)
+            {
+                romanBonusQuestionMarkSprites[index] = romanBonusMysteryOptionImages[index].sprite;
+            }
+        }
+    }
+
+    private void ResetRomanBonusMysteryOptionSprites()
+    {
+        CacheRomanBonusQuestionMarkSprites();
+        if (romanBonusMysteryOptionImages == null || romanBonusQuestionMarkSprites == null)
+        {
+            return;
+        }
+
+        int optionCount = Mathf.Min(romanBonusMysteryOptionImages.Length, romanBonusQuestionMarkSprites.Length);
+        for (int index = 0; index < optionCount; index++)
+        {
+            if (romanBonusMysteryOptionImages[index] != null && romanBonusQuestionMarkSprites[index] != null)
+            {
+                romanBonusMysteryOptionImages[index].sprite = romanBonusQuestionMarkSprites[index];
+            }
+        }
+    }
+
+    private Sprite GetRomanBonusRevealSprite(RomanBonusRevealArtwork revealArtwork)
+    {
+        switch (revealArtwork)
+        {
+            case RomanBonusRevealArtwork.SwordHalf:
+                return romanBonusSwordHalfSprite;
+            case RomanBonusRevealArtwork.SwordFull:
+                return romanBonusSwordFullSprite;
+            case RomanBonusRevealArtwork.ShieldHalf:
+                return romanBonusShieldHalfSprite;
+            case RomanBonusRevealArtwork.ShieldFull:
+                return romanBonusShieldFullSprite;
+            default:
+                return null;
+        }
+    }
+
+    private void SetRomanBonusState(RomanBonusGameUiState state)
+    {
+        RomanBonusState = state;
+        RomanBonusStateChanged?.Invoke(state);
+    }
+
+    private void StopRomanBonusUiSequence()
+    {
+        if (romanBonusUiSequenceCoroutine != null)
+        {
+            StopCoroutine(romanBonusUiSequenceCoroutine);
+            romanBonusUiSequenceCoroutine = null;
+        }
+    }
 
     internal void TriggerUSpinBonus(USpinResultData resultData, System.Action onComplete)
     {
@@ -2544,6 +3857,11 @@ public class UIManager : MonoBehaviour
 
     private void OnUniversalWinTakeButtonClicked()
     {
+        if (romanFreeSpinsCongratulationsPending)
+        {
+            FinishRomanFreeSpinsOnTake();
+            return;
+        }
         if (isFreeGamesEndScreenActive)
         {
             OnFreeGamesTakeButtonClicked();

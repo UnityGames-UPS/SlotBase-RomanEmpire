@@ -5,6 +5,7 @@ using UnityEngine;
 using Best.SocketIO;
 using Best.SocketIO.Events;
 using Newtonsoft.Json;
+using Newtonsoft.Json.Linq;
 using UnityEngine.UI;
 
 public class SocketIOManager : MonoBehaviour
@@ -44,12 +45,16 @@ public class SocketIOManager : MonoBehaviour
 
   [Header("Debug Settings")]
   [SerializeField] private bool enablePingDebug = false;
+  [SerializeField] private bool enableQualifiedFreeSpinsRawResponseLogging = false;
 
   private Coroutine pingCoroutine;
   private float lastPongTime;
   private float pingSendTime;
   private bool waitingForPong;
   private int missedPongs;
+  // Retains the most recently emitted diagnostic payload so a duplicated
+  // Socket.IO result event cannot produce duplicate qualifying-spin logs.
+  private string lastQualifiedFreeSpinsDiagnosticResponse;
   private const int MAX_MISSED_PONGS = 5;
   private const float PING_INTERVAL = 2f;
   private const float PONG_TIMEOUT = 5f;
@@ -193,6 +198,12 @@ public class SocketIOManager : MonoBehaviour
     socketManager = new SocketManager(new Uri(testSocketURL), options);
 #else
         socketManager = new SocketManager(new Uri(socketURL), options);
+#endif
+
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+    // Passive package callback invoked before Socket.IO routes the packet. It
+    // observes Bonus data only and does not acknowledge or consume messages.
+    socketManager.OnIncomingPacket += OnRomanBonusIncomingPacket;
 #endif
 
     gameSocket = string.IsNullOrEmpty(nameSpace)
@@ -349,11 +360,22 @@ public class SocketIOManager : MonoBehaviour
 
   private void OnResultReceived(string jsonData)
   {
-    Debug.Log($"[SocketIO] Result received: {jsonData}");
+    Debug.Log("[SocketIO] Result received.");
+
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+    Debug.Log($"[RomanBonusRawResult] {jsonData}");
+    LogRomanBonusData(jsonData);
+#endif
 
     try
     {
       var serverResponse = JsonConvert.DeserializeObject<ServerSpinResponse>(jsonData);
+
+      if (gameManager != null && gameManager.HandleRomanBonusResponse(serverResponse))
+        return;
+
+      Debug.Log($"[CascadeDebug] Backend cascade count: {serverResponse?.payload?.cascades?.Count ?? 0}, " +
+          $"combosCount: {serverResponse?.payload?.combosCount ?? 0}");
 
       if (serverResponse == null || !string.Equals(serverResponse.id, "ResultData", StringComparison.OrdinalIgnoreCase))
       {
@@ -366,6 +388,8 @@ public class SocketIOManager : MonoBehaviour
         Debug.LogError("[SocketIO] Spin failed");
         return;
       }
+
+      LogQualifiedPaidSpinFreeSpinsDiagnostic(serverResponse, jsonData);
 
       double currentBalance = gameManager.playerData.balance;
       GameConfig gameConfig = gameManager.gameConfig;
@@ -384,6 +408,157 @@ public class SocketIOManager : MonoBehaviour
     {
       Debug.LogError($"[SocketIO] Result parse failed: {e.Message}");
     }
+  }
+
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+  /// <summary>
+  /// Emits only the backend-provided Bonus Game object from a result envelope.
+  /// This is diagnostic-only and runs before normal result deserialization.
+  /// </summary>
+  private static void LogRomanBonusData(string jsonData)
+  {
+    try
+    {
+      JToken bonusGame = JObject.Parse(jsonData)["payload"]?["bonusGame"];
+      if (bonusGame == null || bonusGame.Type == JTokenType.Null)
+      {
+        return;
+      }
+
+      string rawBonusGame = bonusGame.ToString(Formatting.None);
+      Debug.Log($"[RomanBonusData] {rawBonusGame}");
+      Debug.Log($"[RomanBonusSelectionData] event=result payload={rawBonusGame}");
+    }
+    catch (JsonException)
+    {
+      // The normal result deserialization path reports malformed result JSON.
+    }
+  }
+
+  /// <summary>
+  /// Observes unhandled Bonus-named packets without registering an event
+  /// listener. Result packets are logged by LogRomanBonusData instead, so no
+  /// complete spin envelope is emitted here.
+  /// </summary>
+  private static void OnRomanBonusIncomingPacket(SocketManager _, IncomingPacket packet)
+  {
+    string eventName = packet.EventName ?? string.Empty;
+    if (string.Equals(eventName, "result", StringComparison.OrdinalIgnoreCase))
+    {
+      return;
+    }
+
+    string rawPayload = packet.Payload ?? string.Empty;
+    if (string.IsNullOrWhiteSpace(rawPayload))
+    {
+      return;
+    }
+
+    bool isBonusNamedEvent = eventName.IndexOf("bonus", StringComparison.OrdinalIgnoreCase) >= 0;
+    if (isBonusNamedEvent)
+    {
+      // The event itself identifies this payload as Bonus-specific. 
+      Debug.Log($"[RomanBonusSelectionData] event={eventName} payload={rawPayload}");
+      return;
+    }
+
+    try
+    {
+      JToken bonusGame = JToken.Parse(rawPayload).SelectToken("$..bonusGame");
+      if (bonusGame != null && bonusGame.Type != JTokenType.Null)
+      {
+        Debug.Log($"[RomanBonusSelectionData] event={eventName} payload={bonusGame.ToString(Formatting.None)}");
+      }
+    }
+    catch (JsonException)
+    {
+      // Non-JSON packets cannot carry the expected Bonus object safely.
+    }
+  }
+#endif
+
+  /// <summary>
+  /// Captures the complete result envelope only when a paid spin reaches a
+  /// backend-configured combo threshold. This is diagnostic-only: it neither
+  /// changes Free Spins state nor derives an award from the combo count.
+  /// </summary>
+  private void LogQualifiedPaidSpinFreeSpinsDiagnostic(ServerSpinResponse serverResponse, string rawResponse)
+  {
+    if (!enableQualifiedFreeSpinsRawResponseLogging || gameManager == null ||
+        gameManager.isInFreeSpins || serverResponse?.payload == null)
+    {
+      return;
+    }
+
+    int configuredMinimumCombo = gameManager.gameConfig?.MinimumComboThreshold ?? 0;
+    int combosCount = serverResponse.payload.combosCount;
+    if (configuredMinimumCombo <= 0 || combosCount < configuredMinimumCombo)
+    {
+      return;
+    }
+
+    if (string.Equals(lastQualifiedFreeSpinsDiagnosticResponse, rawResponse, StringComparison.Ordinal))
+    {
+      return;
+    }
+
+    lastQualifiedFreeSpinsDiagnosticResponse = rawResponse;
+    Debug.Log(
+      $"[FreeSpinsRaw] Qualifying paid-spin response: combosCount={combosCount}, " +
+      $"configuredMinimumCombo={configuredMinimumCombo}, raw={SanitizeSpinResponseForDiagnostic(rawResponse)}");
+  }
+
+  // Result messages should not normally include credentials, but redact any
+  // credential-like fields before a complete diagnostic envelope is logged.
+  private static string SanitizeSpinResponseForDiagnostic(string rawResponse)
+  {
+    try
+    {
+      JToken response = JToken.Parse(rawResponse);
+      RedactSensitiveDiagnosticFields(response);
+      return response.ToString(Formatting.None);
+    }
+    catch (Exception)
+    {
+      return "<raw response could not be parsed for safe diagnostic logging>";
+    }
+  }
+
+  private static void RedactSensitiveDiagnosticFields(JToken token)
+  {
+    if (token is JObject objectToken)
+    {
+      foreach (JProperty property in objectToken.Properties())
+      {
+        if (IsSensitiveDiagnosticField(property.Name))
+        {
+          property.Value = "<redacted>";
+        }
+        else
+        {
+          RedactSensitiveDiagnosticFields(property.Value);
+        }
+      }
+
+      return;
+    }
+
+    if (token is JArray arrayToken)
+    {
+      foreach (JToken child in arrayToken)
+      {
+        RedactSensitiveDiagnosticFields(child);
+      }
+    }
+  }
+
+  private static bool IsSensitiveDiagnosticField(string fieldName)
+  {
+    return !string.IsNullOrEmpty(fieldName) &&
+      (fieldName.IndexOf("token", StringComparison.OrdinalIgnoreCase) >= 0 ||
+       fieldName.IndexOf("authorization", StringComparison.OrdinalIgnoreCase) >= 0 ||
+       fieldName.IndexOf("password", StringComparison.OrdinalIgnoreCase) >= 0 ||
+       fieldName.IndexOf("secret", StringComparison.OrdinalIgnoreCase) >= 0);
   }
 
   private void OnAnotherDevice(string data)
@@ -599,6 +774,26 @@ public class SocketIOManager : MonoBehaviour
   #endregion
 
   #region Spin Request
+
+  /// <summary>
+  /// Receives a UI-validated Roman Bonus option selection. The live backend's
+  /// selection event and payload contract have not yet been supplied, so this
+  /// intentionally does not emit a speculative Socket.IO request.
+  /// </summary>
+  internal bool ForwardRomanBonusSelection(int optionIndex)
+  {
+    if (!isConnected || gameSocket == null || optionIndex < 0 || optionIndex > 2)
+    {
+      Debug.LogWarning("[RomanBonusSelectionTransport] Cannot send Bonus selection: socket disconnected or index invalid.");
+      return false;
+    }
+    string json = JsonConvert.SerializeObject(new { type = "BONUS", payload = new { index = optionIndex } });
+#if UNITY_EDITOR || DEVELOPMENT_BUILD
+    Debug.Log($"[RomanBonusSelectionSent] {json}");
+#endif
+    gameSocket.Emit("request", json);
+    return true;
+  }
 
   internal void SendSpinRequest(int betIndex, bool isFreeSpin)
   {

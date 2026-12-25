@@ -1,0 +1,16 @@
+congratulations.png
+size:2026,768
+filter:Linear,Linear
+pma:true
+Congratulations_Rays
+bounds:2,195,512,512
+Congratulations_Slash_Glow
+bounds:1512,254,512,512
+Congratulations_Star
+bounds:1512,2,250,250
+blastwave
+bounds:1764,52,200,200
+cong_badge
+bounds:565,133,945,633
+cong_text
+bounds:2,709,561,57

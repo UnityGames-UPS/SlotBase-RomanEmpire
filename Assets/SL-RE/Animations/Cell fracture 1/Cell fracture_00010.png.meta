@@ -1,0 +1,624 @@
+fileFormatVersion: 2
+guid: 7da2dea8443fa5e4cab3d8f6b077ca64
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3194429534222395895
+    second: Cell fracture_00010_0
+  - first:
+      213: 6122850914814712532
+    second: Cell fracture_00010_1
+  - first:
+      213: -6743481547302921946
+    second: Cell fracture_00010_2
+  - first:
+      213: -4840167105515428810
+    second: Cell fracture_00010_3
+  - first:
+      213: 8425586832926356864
+    second: Cell fracture_00010_4
+  - first:
+      213: 3072488996517727369
+    second: Cell fracture_00010_5
+  - first:
+      213: -6592822630519390370
+    second: Cell fracture_00010_6
+  - first:
+      213: 8941288586617186232
+    second: Cell fracture_00010_7
+  - first:
+      213: 8107100608967761192
+    second: Cell fracture_00010_8
+  - first:
+      213: 5183875851056586416
+    second: Cell fracture_00010_9
+  - first:
+      213: -1600345419633838442
+    second: Cell fracture_00010_10
+  - first:
+      213: -1202805759202441912
+    second: Cell fracture_00010_11
+  - first:
+      213: -4977294615898073403
+    second: Cell fracture_00010_12
+  - first:
+      213: -5284217527887833940
+    second: Cell fracture_00010_13
+  - first:
+      213: -446706290430528922
+    second: Cell fracture_00010_14
+  - first:
+      213: -3882079230917704948
+    second: Cell fracture_00010_15
+  - first:
+      213: -2696711376731791368
+    second: Cell fracture_00010_16
+  - first:
+      213: 5577373276050004203
+    second: Cell fracture_00010_17
+  - first:
+      213: 2395193474151533850
+    second: Cell fracture_00010_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Cell fracture_00010_0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 427
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90658a0734b1ba3d0800000000000000
+      internalID: -3194429534222395895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cell fracture_00010_1
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 294
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dad43e777cb8f450800000000000000
+      internalID: 6122850914814712532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cell fracture_00010_2
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 296
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6299b9fd2475a62a0800000000000000
+      internalID: -6743481547302921946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cell fracture_00010_3
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 242
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 634e83e69a544dcb0800000000000000
+      internalID: -4840167105515428810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cell fracture_00010_4
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 250
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 085b8c87592bde470800000000000000
+      internalID: 8425586832926356864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cell fracture_00010_5
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 247
+        width: 34
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98c4cbda67ca3aa20800000000000000
+      internalID: 3072488996517727369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cell fracture_00010_6
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 134
+        width: 131
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5f3cb07fb69184a0800000000000000
+      internalID: -6592822630519390370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cell fracture_00010_7
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 215
+        width: 32
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b76297b896d51c70800000000000000
+      internalID: 8941288586617186232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cell fracture_00010_8
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 164
+        width: 61
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82d50e3fc05328070800000000000000
+      internalID: 8107100608967761192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cell fracture_00010_9
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 188
+        width: 51
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0be14f50f93d0f740800000000000000
+      internalID: 5183875851056586416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cell fracture_00010_10
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 172
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6963dc0e15e6ac9e0800000000000000
+      internalID: -1600345419633838442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cell fracture_00010_11
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 152
+        width: 14
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 845c1f4e886ce4fe0800000000000000
+      internalID: -1202805759202441912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cell fracture_00010_12
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 82
+        width: 81
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c65eeceae81deab0800000000000000
+      internalID: -4977294615898073403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cell fracture_00010_13
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 79
+        width: 67
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca45a56c720baa6b0800000000000000
+      internalID: -5284217527887833940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cell fracture_00010_14
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 60
+        width: 51
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 662b4ffdefafcc9f0800000000000000
+      internalID: -446706290430528922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cell fracture_00010_15
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 83
+        width: 37
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c038a33f185102ac0800000000000000
+      internalID: -3882079230917704948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cell fracture_00010_16
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 14
+        width: 51
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ff95286a4b539ad0800000000000000
+      internalID: -2696711376731791368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cell fracture_00010_17
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 1
+        width: 38
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be897b2c17fc66d40800000000000000
+      internalID: 5577373276050004203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Cell fracture_00010_18
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 1
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1dc22346cf6d3120800000000000000
+      internalID: 2395193474151533850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Cell fracture_00010_0: -3194429534222395895
+      Cell fracture_00010_1: 6122850914814712532
+      Cell fracture_00010_10: -1600345419633838442
+      Cell fracture_00010_11: -1202805759202441912
+      Cell fracture_00010_12: -4977294615898073403
+      Cell fracture_00010_13: -5284217527887833940
+      Cell fracture_00010_14: -446706290430528922
+      Cell fracture_00010_15: -3882079230917704948
+      Cell fracture_00010_16: -2696711376731791368
+      Cell fracture_00010_17: 5577373276050004203
+      Cell fracture_00010_18: 2395193474151533850
+      Cell fracture_00010_2: -6743481547302921946
+      Cell fracture_00010_3: -4840167105515428810
+      Cell fracture_00010_4: 8425586832926356864
+      Cell fracture_00010_5: 3072488996517727369
+      Cell fracture_00010_6: -6592822630519390370
+      Cell fracture_00010_7: 8941288586617186232
+      Cell fracture_00010_8: 8107100608967761192
+      Cell fracture_00010_9: 5183875851056586416
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

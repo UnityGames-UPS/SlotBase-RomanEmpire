@@ -1,0 +1,1456 @@
+fileFormatVersion: 2
+guid: 3b791492570f566429344b56238e4a20
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8161048816948337376
+    second: Free_Spin_Text_0
+  - first:
+      213: -5808653199250958980
+    second: Free_Spin_Text_1
+  - first:
+      213: -6066397879124795582
+    second: Free_Spin_Text_2
+  - first:
+      213: 8583894964217689721
+    second: Free_Spin_Text_3
+  - first:
+      213: -1050927991909343974
+    second: Free_Spin_Text_4
+  - first:
+      213: -6926002456734497519
+    second: Free_Spin_Text_5
+  - first:
+      213: 6654138176242535972
+    second: Free_Spin_Text_6
+  - first:
+      213: 3937953962549078988
+    second: Free_Spin_Text_7
+  - first:
+      213: -1689243588534690126
+    second: Free_Spin_Text_8
+  - first:
+      213: 2081630755870986645
+    second: Free_Spin_Text_9
+  - first:
+      213: 1488267311910846626
+    second: Free_Spin_Text_10
+  - first:
+      213: 7952353283483296740
+    second: Free_Spin_Text_11
+  - first:
+      213: 656491862885884344
+    second: Free_Spin_Text_12
+  - first:
+      213: -5315713960867607666
+    second: Free_Spin_Text_13
+  - first:
+      213: -7016826489823868535
+    second: Free_Spin_Text_14
+  - first:
+      213: 5929645981309682021
+    second: Free_Spin_Text_15
+  - first:
+      213: -9024204288491070744
+    second: Free_Spin_Text_16
+  - first:
+      213: 5754703389394827097
+    second: Free_Spin_Text_17
+  - first:
+      213: -4687944755779008372
+    second: Free_Spin_Text_18
+  - first:
+      213: -4238176877877182418
+    second: Free_Spin_Text_19
+  - first:
+      213: 6968272379537675557
+    second: Free_Spin_Text_20
+  - first:
+      213: 1812152611519195433
+    second: Free_Spin_Text_21
+  - first:
+      213: -7806962076210348666
+    second: Free_Spin_Text_22
+  - first:
+      213: -2267583654647052299
+    second: Free_Spin_Text_23
+  - first:
+      213: -2242957991029601824
+    second: Free_Spin_Text_24
+  - first:
+      213: 4738519799934241358
+    second: Free_Spin_Text_25
+  - first:
+      213: -8770108732810682105
+    second: Free_Spin_Text_26
+  - first:
+      213: 380040877730024804
+    second: Free_Spin_Text_27
+  - first:
+      213: 5454685107722415988
+    second: Free_Spin_Text_28
+  - first:
+      213: 4615301014474597623
+    second: Free_Spin_Text_29
+  - first:
+      213: -3169261400481918646
+    second: Free_Spin_Text_30
+  - first:
+      213: 4991253613019364591
+    second: Free_Spin_Text_31
+  - first:
+      213: -527748156489945403
+    second: Free_Spin_Text_32
+  - first:
+      213: 4683431922455348201
+    second: Free_Spin_Text_33
+  - first:
+      213: -7630232857720169523
+    second: Free_Spin_Text_34
+  - first:
+      213: -3466792688718623171
+    second: Free_Spin_Text_35
+  - first:
+      213: 6742067949608361539
+    second: Free_Spin_Text_36
+  - first:
+      213: 2517609810159380330
+    second: Free_Spin_Text_37
+  - first:
+      213: -8049098142689889799
+    second: Free_Spin_Text_38
+  - first:
+      213: -8836751433303036918
+    second: Free_Spin_Text_39
+  - first:
+      213: -454905760657624738
+    second: Free_Spin_Text_40
+  - first:
+      213: -6750957542037363094
+    second: Free_Spin_Text_41
+  - first:
+      213: -3273037529283649205
+    second: Free_Spin_Text_42
+  - first:
+      213: 76426317470276732
+    second: Free_Spin_Text_43
+  - first:
+      213: 3799260569910835916
+    second: Free_Spin_Text_44
+  - first:
+      213: 7405537867325952282
+    second: Free_Spin_Text_45
+  - first:
+      213: 8198620023183966866
+    second: Free_Spin_Text_46
+  - first:
+      213: 8108832217939733533
+    second: Free_Spin_Text_47
+  - first:
+      213: 4234811507526970219
+    second: Free_Spin_Text_48
+  - first:
+      213: 1473098261482930221
+    second: Free_Spin_Text_49
+  - first:
+      213: -5403296884977866060
+    second: Free_Spin_Text_50
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 0
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Free_Spin_Text_0
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 583
+        width: 21
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0252c2f07512ebe80800000000000000
+      internalID: -8161048816948337376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_Text_1
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 565
+        width: 22
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c75d53bd0b4836fa0800000000000000
+      internalID: -5808653199250958980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_Text_2
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 565
+        width: 29
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24f55942543dfcba0800000000000000
+      internalID: -6066397879124795582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_Text_3
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 564
+        width: 27
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 976b5739dfe102770800000000000000
+      internalID: 8583894964217689721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_Text_4
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 563
+        width: 46
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1d9ab53f8a5a61f0800000000000000
+      internalID: -1050927991909343974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_Text_5
+      rect:
+        serializedVersion: 2
+        x: 1126
+        y: 567
+        width: 28
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1158bdc0675e1ef90800000000000000
+      internalID: -6926002456734497519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_Text_6
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 567
+        width: 43
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42e4d498a6f385c50800000000000000
+      internalID: 6654138176242535972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_Text_7
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 568
+        width: 46
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccb6497c34c66a630800000000000000
+      internalID: 3937953962549078988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_Text_8
+      rect:
+        serializedVersion: 2
+        x: 1239
+        y: 569
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2be984ef7e99e88e0800000000000000
+      internalID: -1689243588534690126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_Text_9
+      rect:
+        serializedVersion: 2
+        x: 489
+        y: 457
+        width: 62
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 591d73db42073ec10800000000000000
+      internalID: 2081630755870986645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_Text_10
+      rect:
+        serializedVersion: 2
+        x: 604
+        y: 457
+        width: 63
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a085492c3367a410800000000000000
+      internalID: 1488267311910846626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_Text_11
+      rect:
+        serializedVersion: 2
+        x: 719
+        y: 460
+        width: 62
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e3ee6e8d2f6c5e60800000000000000
+      internalID: 7952353283483296740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_Text_12
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 489
+        width: 59
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b16f3dfed35c1900800000000000000
+      internalID: 656491862885884344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_Text_13
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 389
+        width: 65
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8bc6e2015aca36b0800000000000000
+      internalID: -5315713960867607666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_Text_14
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 389
+        width: 65
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9894f77fb793f9e90800000000000000
+      internalID: -7016826489823868535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_Text_15
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 430
+        width: 63
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56149c77a955a4250800000000000000
+      internalID: 5929645981309682021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_Text_16
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 390
+        width: 64
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eadeeb030693c280800000000000000
+      internalID: -9024204288491070744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_Text_17
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 430
+        width: 64
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9577d903e30dcdf40800000000000000
+      internalID: 5754703389394827097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_Text_18
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 430
+        width: 62
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c880329151311feb0800000000000000
+      internalID: -4687944755779008372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_Text_19
+      rect:
+        serializedVersion: 2
+        x: 1612
+        y: 362
+        width: 177
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e204bda9598fe25c0800000000000000
+      internalID: -4238176877877182418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_Text_20
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 389
+        width: 63
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52552884fc644b060800000000000000
+      internalID: 6968272379537675557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_Text_21
+      rect:
+        serializedVersion: 2
+        x: 1805
+        y: 283
+        width: 172
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 929e560f23f062910800000000000000
+      internalID: 1812152611519195433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_Text_22
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 353
+        width: 67
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68d3980da5918a390800000000000000
+      internalID: -7806962076210348666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_Text_23
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 353
+        width: 67
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f7c7462eace780e0800000000000000
+      internalID: -2267583654647052299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_Text_24
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 354
+        width: 67
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e98e8247996fd0e0800000000000000
+      internalID: -2242957991029601824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_Text_25
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 372
+        width: 23
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4a4c3cf6aa92c140800000000000000
+      internalID: 4738519799934241358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_Text_26
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 373
+        width: 41
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 701a443d2905a4680800000000000000
+      internalID: -8770108732810682105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_Text_27
+      rect:
+        serializedVersion: 2
+        x: 1615
+        y: 242
+        width: 175
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46dc93d2a2d264500800000000000000
+      internalID: 380040877730024804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_Text_28
+      rect:
+        serializedVersion: 2
+        x: 1803
+        y: 213
+        width: 170
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47f686f843fe2bb40800000000000000
+      internalID: 5454685107722415988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_Text_29
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 162
+        width: 63
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f4224bd1d7dc0040800000000000000
+      internalID: 4615301014474597623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_Text_30
+      rect:
+        serializedVersion: 2
+        x: 1289
+        y: 161
+        width: 63
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a411be73c858404d0800000000000000
+      internalID: -3169261400481918646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_Text_31
+      rect:
+        serializedVersion: 2
+        x: 1404
+        y: 161
+        width: 64
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fec77eb57be744540800000000000000
+      internalID: 4991253613019364591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_Text_32
+      rect:
+        serializedVersion: 2
+        x: 1519
+        y: 167
+        width: 64
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ceac8909df0da8f0800000000000000
+      internalID: -527748156489945403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_Text_33
+      rect:
+        serializedVersion: 2
+        x: 1621
+        y: 113
+        width: 171
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e30da30584eef040800000000000000
+      internalID: 4683431922455348201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_Text_34
+      rect:
+        serializedVersion: 2
+        x: 1799
+        y: 101
+        width: 173
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcb531284a7fb1690800000000000000
+      internalID: -7630232857720169523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_Text_35
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 123
+        width: 60
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3e410fda6a73efc0800000000000000
+      internalID: -3466792688718623171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_Text_36
+      rect:
+        serializedVersion: 2
+        x: 1175
+        y: 121
+        width: 62
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34ed3f34413a09d50800000000000000
+      internalID: 6742067949608361539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_Text_37
+      rect:
+        serializedVersion: 2
+        x: 1290
+        y: 120
+        width: 62
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a67a69198c850f220800000000000000
+      internalID: 2517609810159380330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_Text_38
+      rect:
+        serializedVersion: 2
+        x: 1405
+        y: 138
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f176ba92ebdb4090800000000000000
+      internalID: -8049098142689889799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_Text_39
+      rect:
+        serializedVersion: 2
+        x: 1420
+        y: 139
+        width: 31
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0c6c89f36d8d5580800000000000000
+      internalID: -8836751433303036918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_Text_40
+      rect:
+        serializedVersion: 2
+        x: 1445
+        y: 140
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5139b1fe99dfa9f0800000000000000
+      internalID: -454905760657624738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_Text_41
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 80
+        width: 59
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a666e1532e7cf42a0800000000000000
+      internalID: -6750957542037363094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_Text_42
+      rect:
+        serializedVersion: 2
+        x: 1063
+        y: 80
+        width: 59
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b41a68a55b5d392d0800000000000000
+      internalID: -3273037529283649205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_Text_43
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 79
+        width: 60
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7c9e40b4558f0100800000000000000
+      internalID: 76426317470276732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_Text_44
+      rect:
+        serializedVersion: 2
+        x: 1298
+        y: 109
+        width: 23
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccafea6eb5fa9b430800000000000000
+      internalID: 3799260569910835916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_Text_45
+      rect:
+        serializedVersion: 2
+        x: 1335
+        y: 110
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a11daa04471c5c660800000000000000
+      internalID: 7405537867325952282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_Text_46
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 44
+        width: 57
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2920942197957c170800000000000000
+      internalID: 8198620023183966866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_Text_47
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 43
+        width: 58
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1c6a8590fb588070800000000000000
+      internalID: 8108832217939733533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_Text_48
+      rect:
+        serializedVersion: 2
+        x: 1065
+        y: 42
+        width: 58
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6ba1ec01a215ca30800000000000000
+      internalID: 4234811507526970219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_Text_49
+      rect:
+        serializedVersion: 2
+        x: 1627
+        y: 2
+        width: 167
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d208fe2601f717410800000000000000
+      internalID: 1473098261482930221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_Text_50
+      rect:
+        serializedVersion: 2
+        x: 1796
+        y: 2
+        width: 179
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ba6bea6c12a305b0800000000000000
+      internalID: -5403296884977866060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Free_Spin_Text_0: -8161048816948337376
+      Free_Spin_Text_1: -5808653199250958980
+      Free_Spin_Text_10: 1488267311910846626
+      Free_Spin_Text_11: 7952353283483296740
+      Free_Spin_Text_12: 656491862885884344
+      Free_Spin_Text_13: -5315713960867607666
+      Free_Spin_Text_14: -7016826489823868535
+      Free_Spin_Text_15: 5929645981309682021
+      Free_Spin_Text_16: -9024204288491070744
+      Free_Spin_Text_17: 5754703389394827097
+      Free_Spin_Text_18: -4687944755779008372
+      Free_Spin_Text_19: -4238176877877182418
+      Free_Spin_Text_2: -6066397879124795582
+      Free_Spin_Text_20: 6968272379537675557
+      Free_Spin_Text_21: 1812152611519195433
+      Free_Spin_Text_22: -7806962076210348666
+      Free_Spin_Text_23: -2267583654647052299
+      Free_Spin_Text_24: -2242957991029601824
+      Free_Spin_Text_25: 4738519799934241358
+      Free_Spin_Text_26: -8770108732810682105
+      Free_Spin_Text_27: 380040877730024804
+      Free_Spin_Text_28: 5454685107722415988
+      Free_Spin_Text_29: 4615301014474597623
+      Free_Spin_Text_3: 8583894964217689721
+      Free_Spin_Text_30: -3169261400481918646
+      Free_Spin_Text_31: 4991253613019364591
+      Free_Spin_Text_32: -527748156489945403
+      Free_Spin_Text_33: 4683431922455348201
+      Free_Spin_Text_34: -7630232857720169523
+      Free_Spin_Text_35: -3466792688718623171
+      Free_Spin_Text_36: 6742067949608361539
+      Free_Spin_Text_37: 2517609810159380330
+      Free_Spin_Text_38: -8049098142689889799
+      Free_Spin_Text_39: -8836751433303036918
+      Free_Spin_Text_4: -1050927991909343974
+      Free_Spin_Text_40: -454905760657624738
+      Free_Spin_Text_41: -6750957542037363094
+      Free_Spin_Text_42: -3273037529283649205
+      Free_Spin_Text_43: 76426317470276732
+      Free_Spin_Text_44: 3799260569910835916
+      Free_Spin_Text_45: 7405537867325952282
+      Free_Spin_Text_46: 8198620023183966866
+      Free_Spin_Text_47: 8108832217939733533
+      Free_Spin_Text_48: 4234811507526970219
+      Free_Spin_Text_49: 1473098261482930221
+      Free_Spin_Text_5: -6926002456734497519
+      Free_Spin_Text_50: -5403296884977866060
+      Free_Spin_Text_6: 6654138176242535972
+      Free_Spin_Text_7: 3937953962549078988
+      Free_Spin_Text_8: -1689243588534690126
+      Free_Spin_Text_9: 2081630755870986645
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

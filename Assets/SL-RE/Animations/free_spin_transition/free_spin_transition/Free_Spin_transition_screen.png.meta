@@ -1,0 +1,858 @@
+fileFormatVersion: 2
+guid: 1f7f45d8cd025dc478049ef9045f1987
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7406446231201665875
+    second: Free_Spin_transition_screen_0
+  - first:
+      213: 5182463673736612842
+    second: Free_Spin_transition_screen_1
+  - first:
+      213: 7125051981056237391
+    second: Free_Spin_transition_screen_2
+  - first:
+      213: 3676411603588041333
+    second: Free_Spin_transition_screen_3
+  - first:
+      213: -6411291029149323020
+    second: Free_Spin_transition_screen_4
+  - first:
+      213: -3604984233358534960
+    second: Free_Spin_transition_screen_5
+  - first:
+      213: -7615154010477940417
+    second: Free_Spin_transition_screen_6
+  - first:
+      213: 9219698857624433093
+    second: Free_Spin_transition_screen_7
+  - first:
+      213: -9006551866427412433
+    second: Free_Spin_transition_screen_8
+  - first:
+      213: -6339434796704013509
+    second: Free_Spin_transition_screen_9
+  - first:
+      213: -5395244985530824544
+    second: Free_Spin_transition_screen_10
+  - first:
+      213: 5793439220132790128
+    second: Free_Spin_transition_screen_11
+  - first:
+      213: -6851788967770778797
+    second: Free_Spin_transition_screen_12
+  - first:
+      213: 4095898333658287600
+    second: Free_Spin_transition_screen_13
+  - first:
+      213: -4774276603837776343
+    second: Free_Spin_transition_screen_14
+  - first:
+      213: 8023648169343594323
+    second: Free_Spin_transition_screen_15
+  - first:
+      213: -68604628927586843
+    second: Free_Spin_transition_screen_16
+  - first:
+      213: -5385764942406454345
+    second: Free_Spin_transition_screen_17
+  - first:
+      213: 9059274528339426295
+    second: Free_Spin_transition_screen_18
+  - first:
+      213: -114124956022318146
+    second: Free_Spin_transition_screen_19
+  - first:
+      213: -8568018648315184286
+    second: Free_Spin_transition_screen_20
+  - first:
+      213: 6569459181480379911
+    second: Free_Spin_transition_screen_21
+  - first:
+      213: -8199219875061577754
+    second: Free_Spin_transition_screen_22
+  - first:
+      213: -1877753625706046520
+    second: Free_Spin_transition_screen_23
+  - first:
+      213: -7044065557573962972
+    second: Free_Spin_transition_screen_24
+  - first:
+      213: -9175975177053020654
+    second: Free_Spin_transition_screen_25
+  - first:
+      213: -1414050570635350247
+    second: Free_Spin_transition_screen_26
+  - first:
+      213: -6430595450319917671
+    second: Free_Spin_transition_screen_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 0
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 0
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Free_Spin_transition_screen_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 657
+        width: 198
+        height: 363
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3535ec23b9bf8c660800000000000000
+      internalID: 7406446231201665875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_transition_screen_1
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 911
+        width: 164
+        height: 126
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aebcf6ed04fcbe740800000000000000
+      internalID: 5182463673736612842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_transition_screen_2
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 905
+        width: 160
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4fdc01d60541e260800000000000000
+      internalID: 7125051981056237391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_transition_screen_3
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 914
+        width: 157
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57a4dffffdc350330800000000000000
+      internalID: 3676411603588041333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_transition_screen_4
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 808
+        width: 92
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f0f7e707c48607a0800000000000000
+      internalID: -6411291029149323020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_transition_screen_5
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 909
+        width: 158
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d6d7c590f588fdc0800000000000000
+      internalID: -3604984233358534960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_transition_screen_6
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 909
+        width: 94
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f31329736c9815690800000000000000
+      internalID: -7615154010477940417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_transition_screen_7
+      rect:
+        serializedVersion: 2
+        x: 1005
+        y: 857
+        width: 225
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c177c05343f2ff70800000000000000
+      internalID: 9219698857624433093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_transition_screen_8
+      rect:
+        serializedVersion: 2
+        x: 1234
+        y: 839
+        width: 150
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f207676dbcc420380800000000000000
+      internalID: -9006551866427412433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_transition_screen_9
+      rect:
+        serializedVersion: 2
+        x: 1386
+        y: 839
+        width: 108
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b33e4b1e3adc508a0800000000000000
+      internalID: -6339434796704013509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_transition_screen_10
+      rect:
+        serializedVersion: 2
+        x: 1496
+        y: 834
+        width: 105
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a84a39554d3025b0800000000000000
+      internalID: -5395244985530824544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_transition_screen_11
+      rect:
+        serializedVersion: 2
+        x: 1603
+        y: 834
+        width: 97
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07fb4d7964e666050800000000000000
+      internalID: 5793439220132790128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_transition_screen_12
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 613
+        width: 351
+        height: 284
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35315147c3e89e0a0800000000000000
+      internalID: -6851788967770778797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_transition_screen_13
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 888
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fd01dd55dd87d830800000000000000
+      internalID: 4095898333658287600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_transition_screen_14
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 888
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92e7ac859bc5ebdb0800000000000000
+      internalID: -4774276603837776343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_transition_screen_15
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 755
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35f2078bf79b95f60800000000000000
+      internalID: 8023648169343594323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_transition_screen_16
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 716
+        width: 305
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5edd2d614744c0ff0800000000000000
+      internalID: -68604628927586843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_transition_screen_17
+      rect:
+        serializedVersion: 2
+        x: 1015
+        y: 610
+        width: 185
+        height: 228
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b37c14e15be145b0800000000000000
+      internalID: -5385764942406454345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_transition_screen_18
+      rect:
+        serializedVersion: 2
+        x: 1232
+        y: 608
+        width: 166
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fb7a687f2209bd70800000000000000
+      internalID: 9059274528339426295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_transition_screen_19
+      rect:
+        serializedVersion: 2
+        x: 1420
+        y: 646
+        width: 227
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebb584805fb8a6ef0800000000000000
+      internalID: -114124956022318146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_transition_screen_20
+      rect:
+        serializedVersion: 2
+        x: 1650
+        y: 626
+        width: 71
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26b30464f68481980800000000000000
+      internalID: -8568018648315184286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_transition_screen_21
+      rect:
+        serializedVersion: 2
+        x: 1718
+        y: 632
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 706019ea1586b2b50800000000000000
+      internalID: 6569459181480379911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_transition_screen_22
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 537
+        width: 1321
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e7c1a707f4863e80800000000000000
+      internalID: -8199219875061577754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_transition_screen_23
+      rect:
+        serializedVersion: 2
+        x: 1510
+        y: 456
+        width: 224
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cbd614b601e0f5e0800000000000000
+      internalID: -1877753625706046520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_transition_screen_24
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 312
+        width: 1504
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4237d3a42b37e3e90800000000000000
+      internalID: -7044065557573962972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_transition_screen_25
+      rect:
+        serializedVersion: 2
+        x: 1510
+        y: 233
+        width: 229
+        height: 163
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21ed3ff513368a080800000000000000
+      internalID: -9175975177053020654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_transition_screen_26
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 2
+        width: 1504
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91f67da7f78406ce0800000000000000
+      internalID: -1414050570635350247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free_Spin_transition_screen_27
+      rect:
+        serializedVersion: 2
+        x: 1510
+        y: 24
+        width: 228
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99d2079328fe1c6a0800000000000000
+      internalID: -6430595450319917671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Free_Spin_transition_screen_0: 7406446231201665875
+      Free_Spin_transition_screen_1: 5182463673736612842
+      Free_Spin_transition_screen_10: -5395244985530824544
+      Free_Spin_transition_screen_11: 5793439220132790128
+      Free_Spin_transition_screen_12: -6851788967770778797
+      Free_Spin_transition_screen_13: 4095898333658287600
+      Free_Spin_transition_screen_14: -4774276603837776343
+      Free_Spin_transition_screen_15: 8023648169343594323
+      Free_Spin_transition_screen_16: -68604628927586843
+      Free_Spin_transition_screen_17: -5385764942406454345
+      Free_Spin_transition_screen_18: 9059274528339426295
+      Free_Spin_transition_screen_19: -114124956022318146
+      Free_Spin_transition_screen_2: 7125051981056237391
+      Free_Spin_transition_screen_20: -8568018648315184286
+      Free_Spin_transition_screen_21: 6569459181480379911
+      Free_Spin_transition_screen_22: -8199219875061577754
+      Free_Spin_transition_screen_23: -1877753625706046520
+      Free_Spin_transition_screen_24: -7044065557573962972
+      Free_Spin_transition_screen_25: -9175975177053020654
+      Free_Spin_transition_screen_26: -1414050570635350247
+      Free_Spin_transition_screen_27: -6430595450319917671
+      Free_Spin_transition_screen_3: 3676411603588041333
+      Free_Spin_transition_screen_4: -6411291029149323020
+      Free_Spin_transition_screen_5: -3604984233358534960
+      Free_Spin_transition_screen_6: -7615154010477940417
+      Free_Spin_transition_screen_7: 9219698857624433093
+      Free_Spin_transition_screen_8: -9006551866427412433
+      Free_Spin_transition_screen_9: -6339434796704013509
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
